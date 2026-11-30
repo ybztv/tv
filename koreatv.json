@@ -279,77 +279,77 @@
 		"logo": "https://backup.760515.xyz/logo/KBS드라마.png",
 		"name": "KBS드라마",
 		"title": "KBS드라마",
-		"uris": ["https://kbsndrama.gscdn.kbs.co.kr/kbsndrama-01/kbsndrama-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNuZHJhbWEuZ3NjZG4ua2JzLmNvLmtyL2tic25kcmFtYS0wMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MTkxMTY3fX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=D2m4OBEngIdMGYr0lqLjFG1udxLCMcDrq8RtLzu~-njfGi2KTJWpz99t1wRf1lDda5ypBiCyxfH9FhFIeYHNMywvXh5jFoMcdS-5KkjjDTf62nLwweyBHHs6vujs0aGN5z7-3Rg6A8orE4yC3P68xNjFqSn6V7BPRdTjUuSeyLmGqpd1AtogfRXgTIzV1mBx5fA2M2ASukrlfWo9WBTSWUvS16Tb6fnFdIIz3nQvajb73FZotY-PmrcPyKIDBKpwJhQKTfgAyjdseBU-x~w-qopPRVaVQsKzaL1HtMGSVE2CDM2FB1qPulEU~n2OyGwB5I94qjMOysVNJVwin~dpQw__"]
+		"uris": ["https://kbsndrama.gscdn.kbs.co.kr/kbsndrama-01/kbsndrama-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNuZHJhbWEuZ3NjZG4ua2JzLmNvLmtyL2tic25kcmFtYS0wMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjM0MzU2fX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=lXxcPw1LTviXRmYpREkQO7BZGg4cuGXoUfi0n7MaYEzilIow2gWFtS3fwIXm1Lfc112q~6HvCOT~ssYo0~apozNmrZp8eTuWYxrhRMn8QV58W~NpfKAVNKszSRjy7LmpSiwmNPl8wyHQCe~zpghHZXZhbC~nWlRrF-iCba~wY19pW~5bflGrnH1LYwn-9dlSknPiRWeI21dfpB0rqb2H4MajfB5WJs0XeHfZvc7UNr~tAyM5A6~pAQoSkL~JB66pACMZJ4afX0qtsRyPbgoQvKprsD3N1FF~R3OMnPhDuMixAzq-m9E2EpikeKS1fkMOZLewXS255fwP-DaSjDzoWw__"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://backup.760515.xyz/logo/KBS조이.png",
 		"name": "KBS조이",
 		"title": "KBS조이",
-		"uris": ["https://kbsnjoy.gscdn.kbs.co.kr/kbsnjoy-02/kbsnjoy-02_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNuam95LmdzY2RuLmticy5jby5rci9rYnNuam95LTAyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTYxOTExNDR9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=l5h7mqMm9YWBglo1g1a~FK7iwfhTNTCNIwkzx13KPpCbcTvpJSatEEdcvVLXJY9vBng1RsYoTY0uyd566p9Ekk5mEf~EHhm-r4yZQuF6hg5ME4Sc8wBe1HfTcG4DD~FoqOsJTQHhqB57QL-meFZwosPaSE7E2St7CjQd4ZmWJ9iPfwxtQnf-LuqLRFJ68eQYoSNpoRE2x9aIS2gJcs94HfnLRd4Tb3UQAjpOYjiVdVCipbTsmRaF~pBHna5qZMLKyowJ36Tw6-kudWCNMinff5oM0Ll339IW5nVmTYiP7qfTAMEkB3-sB4F7A6s8YXyebZg5v24e-ONvT~DGJKmhag__"]
+		"uris": ["https://kbsnjoy.gscdn.kbs.co.kr/kbsnjoy-02/kbsnjoy-02_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNuam95LmdzY2RuLmticy5jby5rci9rYnNuam95LTAyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTYyMzQzNzl9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=mzURc5L4ma48o4VJxu60uF1xEYmZMJvMH6oHQFSwMFeye4-VvUKhkgaVFPYaV3uQIgVLCGyI-ZeFKmic7ejB2IaUdAm6MF~NYXZ64~7Rq-pGVTTrAlSpclklrmWhfKXIgiPaAjyheXxukunrU885-QZlxEKkAUiI2wFyapVj5jKE-3b-5PNR2VHLV0Uhcc9Xz63n0oG-34Rt~YsBC~LynuknpzGo4mMzyWuQTBnHFTIxMYLnJF0YazAnaKNLyB09t1uT5utnfpM2n8AFMGvxysBb3onLpe6-yEJcY5Kk5PU1vTWTqTbSazU7i-U1cRnOh87qx8Joor9hMSETkbtR6A__"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://backup.760515.xyz/logo/KBS키즈.png",
 		"name": "KBS키즈",
 		"title": "KBS키즈",
-		"uris": ["https://kbsnkids.gscdn.kbs.co.kr/kbsnkids-01/kbsnkids-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNua2lkcy5nc2Nkbi5rYnMuY28ua3Iva2JzbmtpZHMtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjE5MTE3NH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=XZk8fElbJ3mGtyxKRu9UTxawl~e~OjVPiXbfLTrbgNNzqyO3jQSHZgzvdvObJ5MsX3mnV68MYZ91N2SQ2bZFtXUe3hl1brfyA1jzHWKhBABJnRBctl9v6qGNJ~cO4suC8T6ZIq47u9dznrP7IRsZIrRhls3FIr44oShUqqveocXJoWrYqN80n~hQLLmWaCc1HyTQP5mywVmOWnyNRVI4VHa98zUTBywvk82blTBf1v91tiIjXqUPtPOULghuz1P5I2qqYYQaj94Tk4k0mKi13sL4UO1r6U2J6ed1sdL~bUgDSgJoh9IZbPlYqLn~H6FcMrMvuuM-UcurtWTOxQWbNw__"]
+		"uris": ["https://kbsnkids.gscdn.kbs.co.kr/kbsnkids-01/kbsnkids-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNua2lkcy5nc2Nkbi5rYnMuY28ua3Iva2JzbmtpZHMtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjIzNDM3Nn19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=kXf3ozw64EQDqLgkDxEegFcdIitDLVbra1iCUepLeOmLA0VjaqO8SFqcwUZGW7qlRP6U88IjcvxSgq~b-9RQn7SCSaTLkOOTanfZVkixQsja8vlC4UzPkDsK1eMeg-8I5VcRGtYfoQ-tZSvziiJ5FoYuFKACU71BUwx5LVmh5Cp0hdkQoVhS-MbMMIhVSGK3b9WQjQUNgkrOauMhedLftHa46j7NmkYtrgA8-WOJ0X0-oTt0Fp9u-TfWe7qIxcLMBcrbucUYrkotOP-uG-KlRR6pLIoWBIAQm9Wjkvl9EwkCWyGI2Xsp1LPMWF2DZHE0mey1pvToAGQdg2uLhNwD6g__"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://backup.760515.xyz/logo/KBS LIFE.png",
 		"name": "KBS LIFE",
 		"title": "KBS LIFE",
-		"uris": ["https://kbsnlife.gscdn.kbs.co.kr/kbsnlife-01/kbsnlife-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNubGlmZS5nc2Nkbi5rYnMuY28ua3Iva2JzbmxpZmUtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjE5MTE5Mn19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=kszmbngfK75vkHdOCBnqXWOysJXjefGQ9ZdJT1vfjjstI14fuATkT6oOxuXmCDU1UAJGPd9S4vZUqpfO01UwKnP9L5D-qMJ4o8SBx5049KzGs-9ZLBcKObXDb-tPBblq~SIlWt8jxR644cyN6T-sjFYTKM9-7Nl6uko-fTnbN3opuu4cz3YCVsHpNDViYdDeaai8YKNx3mlhsKVE6COw3TdllXVLJ0TSCh-2OcStIsfYbwJkj4Szwjp~CqG~zd2y-ZEggH7~EhCRY60Dw6grPMYbh-5-Io4Cfdbde0zJZ7D7dm~Lga~h~OBzCAdktDPwoMkfIWYhtPG~2iqUAqb34w__"]
+		"uris": ["https://kbsnlife.gscdn.kbs.co.kr/kbsnlife-01/kbsnlife-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNubGlmZS5nc2Nkbi5rYnMuY28ua3Iva2JzbmxpZmUtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjIzNDM0Nn19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=CB56oopGvsbRIEi3ICbVs5xjkIw2RgXvZ81hVzr4V-2M1BKK6uBCbtizqZG0as~l~Wrb7N0JExniVcl5Agg87FvJ7KekN-0SJiy3T4EeRFjJtkPikgxxKt5dEyqsQmGLau2I5cI0TLAbCBtUj~clPeqZ1SkhGfR5bD2D6SNqh6L7JPhcCgTLxCMc~Z~k5221A9ybLe61swfOYiQS6aq6T3Wisvn~29vob9crINOaKYn9Y~SZvyJ1Pqgx~A9Rp7ORqa00tT~BlTnEZfj4jBWvS6J4i4g2ZWP9FLP-6E8eIRFHHTlz3cmDpvkV6Ca~g--8TczOkMFrIY1F~VwZX8MGmg__"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://backup.760515.xyz/logo/KBS Story.png",
 		"name": "KBS Story",
 		"title": "KBS Story",
-		"uris": ["https://kbsnw.gscdn.kbs.co.kr/kbsnw-01/kbsnw-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudy5nc2Nkbi5rYnMuY28ua3Iva2JzbnctMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjE5MTEzNX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=ZLOE1Nzj9kWAFRZ0SGjgE~NGRbWMxwS-OeyJaWhp6BWhTh9rti3ESLAc-tiTjEXXcSAwZL1hXVyR5rNXRw2tBqYIDb5IitBSSBpPJtcKKNVwMhbaGpqJ4ybLS5e3pq-X-QapuaDn9fRvGO~rIhydxpUfTP5WADVemPB~ddZrK5fsog2NNL0CO~r9ZaJiZLBUHepjIYkHDZINWyujKj~oNScP5CN~NaO3hczoJlnTPsW1Yo3T1esxD~S4ac10vQKGWOOAv8FrIo08gmTXyCwUar9ccOyBTdKV5NOAwaqscaDF0ytzCHDla3JkOHU7F3kl095~m0vLCSQI~Tvfwpjc2g__"]
+		"uris": ["https://kbsnw.gscdn.kbs.co.kr/kbsnw-01/kbsnw-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudy5nc2Nkbi5rYnMuY28ua3Iva2JzbnctMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjIzNDM3N319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=e9S4~r7qMikVo1pjKZn~Ck1PBO5Gq1x8U~WHjJHw210SsRKZR-Lnb4k2FxjaKEjjzyW0ezv6aKCVhbYoG1CjoDhLeBVea7OJncB152X3EcFY-imGj8eJVhC0~3HyGkKuwI4cW5IyO1xgDZ~73R1XfDPn1U85HMTDyQi5nxPQ7miQy8sIHE~1PA4nCO9gMwZh0yX9yy2I2PnNLNEgy3E46BcNmG~rjLzAwmB-wXxw5RSMDpPCXYkmZkLHSPVWLXT4vLKPVkfnhQnWdtWe5AFEqAXtDzc~rpAiKcsmpYUnQAgt~5GX9nv0dlAVdxB92Rekx9W3nBSZ906jqPP3rWk2IQ__"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://backup.760515.xyz/logo/KBS WORLD.png",
 		"name": "KBS WORLD",
 		"title": "KBS WORLD",
-		"uris": ["https://world.gscdn.kbs.co.kr/world-01/world-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly93b3JsZC5nc2Nkbi5rYnMuY28ua3Ivd29ybGQtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjE5MTE1NH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=Hhyd2N6S6PoljVjQW1zwq1GY7p2dBl9Qp36zWxmtU3jqngNzyRah0MLRhn2N6vdLN97wsa~6ilXA6WcseKi1rSiRyTas7tAOACB4MuXJ8VYOgVWKoa6HiYWCe0Bc4sxdkSXjoAcu3TEeTHdLlvglOVQ3AxP~qlW2vtY5hYw2l~vbS6nq49HlpGbnfQOgDTf0NIUw2xq3qzFYIMlp8t8vuSnmNg4eLUV8kp6BxQMhsGtFJnF5hOfb-TcBJ13ovsDt4mIOembPSoEAzms8idyQ8XJMYlrVS8WL3LvjhMR1gsXMQZ1vORhVSr17lE0rYgiwrMDWDD3uAPaulUZFSG6KwQ__"]
+		"uris": ["https://world.gscdn.kbs.co.kr/world-01/world-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly93b3JsZC5nc2Nkbi5rYnMuY28ua3Ivd29ybGQtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjIzNDM3NX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=JLsEftBrdES5jdvDw7uzBu2wOCtkjPDLJDcZoLHoWW-Odb-PRGLteMi6ZvHz2N5ugYn0WkFmKRy5YH9fs5QzOmUDWJbd-VzE5n44nvQGxpDAjYPZQsloy97YBMd5-tfHgPFW8dt8uE5Es3C5MTMWOwe8WdfkQge9MW4~VXJutkPGfNh3zvDparB~U3~jG9sCDGBCEv8zTEbvKUEgcIYovQJVg9psK2TSY7WgsNmBEq0qgosy-07dHSvep4w9GXZccKbOM4knzf3KnlrKI-9kHs5vjKgvl~FnyVaY4AzC8FXPP7BHZsFRO3CS7cYyEkb3Cn0OeQq2-cq0uFvGfAWhkg__"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://backup.760515.xyz/logo/KBS뉴스.png",
 		"name": "KBS뉴스",
 		"title": "KBS뉴스",
-		"uris": ["https://news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9uZXdzMjQuZ3NjZG4ua2JzLmNvLmtyL25ld3MyNC0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MTkxMTU3fX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=hWUiiKDAGwa6Hq244NwIuYKA8r5xaxt-qms3mIfzu9I7O0Igf-zn1d5NRNARGMYJKbAoyUR-D2bY3cejxvseKGGtAUtL11Qb-zKT9DflS7gLoj~yCKlAr4YAi7L69ZzuR78p0Vhd0oNsh2QpAYAGj1GJc54o-ubF1N413Jv1AZKa1w3BfnlIDXzgg58b7AacptEOwDWzPgU6bHz7Hhdh1T2WWyF1eMsj8ORKnmEa3X98Y8QHn26t2CyRXHQCUpEOSovLreRxtXds-wLn--KenvgqdVLsRldm4GWB1wdLNKSv3WHn1lIEO8RI5tZ2uiTEJERLOo9bO0z~DzCJx554FQ__"]
+		"uris": ["https://news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9uZXdzMjQuZ3NjZG4ua2JzLmNvLmtyL25ld3MyNC0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjM0MzI1fX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=UwgKgusA392qRsIWjHZMv0BKg2bFL3hHchHPcBCE5z8Kb2v0M1N3023xNOySt6l1olJhOcIr6~JljF-25-ax8gsKkpXYEFCGwkRih8HI5qkgIZMe2eI~5oUY3oGo-3XoCz18oXNm268hoIdeB2JBMdVOAapfIplwvypd~KpdnoiVrUEY2mEy0J1RtS3QGOf5iqQ95jqCd-3Z0~tHrMKu07BKvQZYC4oIXqxVFZYurHo3WOHei0k-Xivfo~39U9dF66PxuCJ9lAxc1V4bPwqMCbxpl2G~gN-LkyroIRz2Oo1Dj3hojx5xuCw4VsZaM-ShndQ9y9Hhif~YGOYstzkYnA__"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://backup.760515.xyz/logo/SBS.png",
 		"name": "SBS",
 		"title": "SBS",
-		"uris": ["https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYwMjkyMDIsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImZjNWZiNTcyLWJkNjItNGZkMi1iNjJjLTZhYjcxYzg5MzdkZCIsImlhdCI6MTc5NjAyMjAwMn0.dxwEx1XKbiGzUbhu2yK7JosEz-HA5ykJaka9NxBkGhY"]
+		"uris": ["https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYwNzk2MDIsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjA4NTEyNzNhLTJjNTEtNDM4Zi1hZWQ0LTYyNmNmM2E2YzA2ZiIsImlhdCI6MTc5NjA3MjQwMn0.uP_2f5Kkw-9cuO7X2EFODFdIt6Re-3uzIov7AhzdkYY"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://backup.760515.xyz/logo/SBS플러스.png",
 		"name": "SBS플러스",
 		"title": "SBS플러스",
-		"uris": ["https://tvlive.sbs.co.kr/sbspluspc/sbsplus1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYwMjkyMDYsInBhdGgiOiIvc2JzcGx1czEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiIyYTI1MDU1MS02N2FkLTRlYzktYThlNS03ZDQ0ZjY5N2QwNTciLCJpYXQiOjE3OTYwMjIwMDZ9.jmIbV_g49Z_uRJ1iJfOCim2O3AOPTF6pxEk-vBKqmuI"]
+		"uris": ["https://tvlive.sbs.co.kr/sbspluspc/sbsplus1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYwNzk2MDYsInBhdGgiOiIvc2JzcGx1czEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJmMDU4ZWY0NS04ODczLTRmNDMtYmY0OS0yY2M0NjIwYWY5MzciLCJpYXQiOjE3OTYwNzI0MDZ9.GF-70F37j-fnHD_rqsZpgidqaZ6y1vGcVI4okzwzwVw"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://backup.760515.xyz/logo/SBS퍼니.png",
 		"name": "SBS퍼니",
 		"title": "SBS퍼니",
-		"uris": ["https://tvlive.sbs.co.kr/sbsetvpc/sbsetv1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYwMjkyMTMsInBhdGgiOiIvc2JzZXR2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImE2ZDRkYWM5LTIwZmQtNDdiNS04NjZlLTkyNDczYmI2Mjk3ZCIsImlhdCI6MTc5NjAyMjAxM30.y4bSo1gQZE5r5FLA7aLKGfJlpva3ZivJBb13lEU8U7M"]
+		"uris": ["https://tvlive.sbs.co.kr/sbsetvpc/sbsetv1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYwNzk2MTMsInBhdGgiOiIvc2JzZXR2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjFlNDg5Njg2LWE2YTgtNDhjZC05NjNhLTA5NWRmNTZmM2E2MCIsImlhdCI6MTc5NjA3MjQxM30.NgZsJuLzcYYI-NVRcqRJbi_g0tjxG3aO19RWIIdHQ1Q"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://backup.760515.xyz/logo/SBS LIFE.png",
 		"name": "SBS LIFE",
 		"title": "SBS LIFE",
-		"uris": ["https://tvlive.sbs.co.kr/sbsfil/sbsfil1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYwMjkyMTYsInBhdGgiOiIvc2JzZmlsMS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImEyYWNhZWRlLWIzMDUtNGM0Zi04ZGM0LTMyMTA0ZmNiMGQ3YSIsImlhdCI6MTc5NjAyMjAxNn0.NflZ1se2mAAzz-jfPoBvYaZmlfnq00PQdQLw6eUGUdg"]
+		"uris": ["https://tvlive.sbs.co.kr/sbsfil/sbsfil1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYwNzk2MTYsInBhdGgiOiIvc2JzZmlsMS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjM1ZWFkMDYwLWI1YTgtNDI2My1hZWIwLWVjY2U2NDc4NDdjZSIsImlhdCI6MTc5NjA3MjQxNn0.Ldo6TlPTcYPU7QjmYp35rnMLUyONyxLzL8ifndO9XX4"]
 	},
 	{
 		"group": "한국-지상파",
@@ -363,28 +363,28 @@
 		"logo": "https://backup.760515.xyz/logo/SBS골프.png",
 		"name": "SBS골프",
 		"title": "SBS골프",
-		"uris": ["https://tvlive.sbs.co.kr/sbsgolf/sbsgolf1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYwMjkyMjMsInBhdGgiOiIvc2JzZ29sZjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJiNzUwYWNmZi02OWNiLTQwMmEtOGYxMC00MWZmODcwODljZDMiLCJpYXQiOjE3OTYwMjIwMjN9.extkcKrU9BzUECOr7YvgkaC5S9YaPuTcW4bvWC_zeS0"]
+		"uris": ["https://tvlive.sbs.co.kr/sbsgolf/sbsgolf1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYwNzk2MjMsInBhdGgiOiIvc2JzZ29sZjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJiNTQ0ZTM5Mi0xMjNlLTQ1NjQtYjU5NC0yNTIyYjhjMjcwOTciLCJpYXQiOjE3OTYwNzI0MjN9.vx4FBLMq5yQybgSwGx1WbrSMUVQ6mh26HRgKBZzkZ8s"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://backup.760515.xyz/logo/SBS Golf2.png",
 		"name": "SBS Golf2",
 		"title": "SBS Golf2",
-		"uris": ["https://tvlive.sbs.co.kr/sbsgolf2/sbsgolf21.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYwMjkyMjcsInBhdGgiOiIvc2JzZ29sZjIxLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiMGY4NGMwNDUtOTFmMy00ZTEwLWJkY2MtYjlmYzRjN2JkNDZhIiwiaWF0IjoxNzk2MDIyMDI3fQ.y-zSZsP2t8mymI9vEgUJlsTgJewAQQUFR51euH_MJZQ"]
+		"uris": ["https://tvlive.sbs.co.kr/sbsgolf2/sbsgolf21.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYwNzk2MjcsInBhdGgiOiIvc2JzZ29sZjIxLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiZGIzNGQ5ODMtMWZlYi00MGFlLWEwNmEtMDg0NWIwMzZkMjY2IiwiaWF0IjoxNzk2MDcyNDI3fQ.wrpsERyVhFDwiOJyXijRUksEsokI28O8f0ajnFC1JDI"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://backup.760515.xyz/logo/SBS스포츠.png",
 		"name": "SBS스포츠",
 		"title": "SBS스포츠",
-		"uris": ["https://tvlive.sbs.co.kr/sbsespn/sbsespn1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYwMjkyMjAsInBhdGgiOiIvc2JzZXNwbjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiIxOWM4NzhjMS1mYzA4LTQxMTgtYmRlMS0zOTMwNDhhYzc1NmMiLCJpYXQiOjE3OTYwMjIwMjB9.u5TUSwnZ_h8cfbmjcjapLH6B5Kqd2oIZ3mThAzqfW2w"]
+		"uris": ["https://tvlive.sbs.co.kr/sbsespn/sbsespn1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYwNzk2MjAsInBhdGgiOiIvc2JzZXNwbjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJjOTAwNmM5Mi01NjEwLTQ5YTMtOWNjNS05Y2ZjYmVlOGRhMzIiLCJpYXQiOjE3OTYwNzI0MjB9.Fd8Bxt-G4qZ3kcfBolXC3obohf4KOym4hLhaiCR4gbg"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://backup.760515.xyz/logo/SBS Biz.png",
 		"name": "SBS Biz",
 		"title": "SBS Biz",
-		"uris": ["https://tvlive.sbs.co.kr/sbscnbc/sbscnbc1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYwMjkyMTAsInBhdGgiOiIvc2JzY25iYzEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJlMTUyMDE4My1kNTQzLTQyOWQtYmMwMC1jNjdmY2ExMzE5NGYiLCJpYXQiOjE3OTYwMjIwMTB9.7oalsHKO8m8069rHO93CJMz7ahjD_wCAa_oVa97ifKo"]
+		"uris": ["https://tvlive.sbs.co.kr/sbscnbc/sbscnbc1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYwNzk2MDksInBhdGgiOiIvc2JzY25iYzEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiIxYjViZGRiYi1hZDQ3LTRhMzYtOTJmNS03YTZiOGVkN2YyZjIiLCJpYXQiOjE3OTYwNzI0MDl9.keynQvNUShzdXKWJB_cfVBGUDRQtJmnq77bSgZv02Dk"]
 	},
 	{
 		"group": "한국-지상파",
@@ -398,35 +398,35 @@
 		"logo": "https://backup.760515.xyz/logo/MBC드라마넷.png",
 		"name": "MBC드라마넷",
 		"title": "MBC드라마넷",
-		"uris": ["https://dramaottsd.imbc.com/plus_drama_sd/_definst_/drama_sd.stream/chunklist.m3u8?_lsu_sa_=61510819830B30346D4E85383A11684E05A33795C105E2723B0082aB46AE3FE65DaE93AF3462454BF0193B11EEb6018D3C2EDA0584797AABBC26308732B9AC4E38CE6C3833927339C4F60709CC074BE9D7A9D313FF9D8C96E199FD3D1C3BA4C51ED7C5547E05CCCEFAB48F14377906DE2F5CA0DB959818B40C491396BD1C05C2&v=3"]
+		"uris": ["https://dramaottsd.imbc.com/plus_drama_sd/_definst_/drama_sd.stream/chunklist.m3u8?_lsu_sa_=6C413B1DF3D737F4664A25E83B41694165343345010F02213930DBaDB6743E169AaBC3D036F2754EB01E316183b5118B2B508610EF78DF87F58E49AF4A5C225CF3AC2988A24456C09B93493590184CDE8AD56FE007534A81A22C0F7A93E2185849A776F745CEEFB7D92799157D834AE75CA9F89B68157D34EFCD6F3835ABF39F&v=3"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://backup.760515.xyz/logo/MBC에브리원.png",
 		"name": "MBC에브리원",
 		"title": "MBC에브리원",
-		"uris": ["https://every1ottsd.imbc.com/plus_every1_sd/_definst_/every1_sd.stream/chunklist.m3u8?_lsu_sa_=6DC1531E932B32E4F74B054E3591F849C59238F52A07D2563250EFaEA6643656E2aE13903E62CE4460C630C129bB3156B4353841603ADCE535CB2B5807096B19DB4C6F36EDDD1B419C0AB44C958F564112C6452D4E9A99BDD3022E316603609A84FD5A81B5F089C3D2F9BDB8E526EC932A90E3A5EFA51670DAF557549207CB79&v=3"]
+		"uris": ["https://every1ottsd.imbc.com/plus_every1_sd/_definst_/every1_sd.stream/chunklist.m3u8?_lsu_sa_=6CF10C1043423ED41842C5BF3EA1D047F50C3B85610B52A234709Ba0F605379618a2338B38E23048D0EE3BC196bE91613AEDA140289F5795250D5341736622C27937C880FC812E5E5F964724248903CF258F777D3DA70D73DC8F4178220C3E206D99CBBE7A1DFE36486802CB167DDEA10C1EFAB712B18115DC29BE7F2490F600&v=3"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://backup.760515.xyz/logo/MBC M.png",
 		"name": "MBC M",
 		"title": "MBC M",
-		"uris": ["https://mbcmottsd.imbc.com/plus_mbcm_sd/_definst_/mbcm_sd.stream/chunklist.m3u8?_lsu_sa_=69213A19333C36246D4E056B3E61354A957130C51B04D2983D902Da1E6733506C9a5D3D73352A94210E635A144bEA1E6FC9FF1766274B068153FBB5FF9160414DA28B6AA4E1A3D9BBC79CE5EB9AAD9D468D0F81DEEE19A382A311394F666CD82F35DC70B5A0C63F1FFB1CAFEC7ECDA1D&v=3"]
+		"uris": ["https://mbcmottsd.imbc.com/plus_mbcm_sd/_definst_/mbcm_sd.stream/chunklist.m3u8?_lsu_sa_=60712C1893473144184B95323561584B35CD32A5D800A2B7344044aF26BE3E06BCa2436F37F24647007635311Fb6218520463561AEEFA9F959EE210EA24C799B6F4032440E1A457E9B092635C66B7630D692B99D3F66EFC375785AB4FC0627983F2AE9557D8A86CFE871781B7CBFA995&v=3"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://backup.760515.xyz/logo/MBC ON.png",
 		"name": "MBC ON",
 		"title": "MBC ON",
-		"uris": ["https://mbconottsd.imbc.com/plus_mbcon_sd/_definst_/mbcon_sd.stream/chunklist.m3u8?_lsu_sa_=6E112212237C3244C946C5153F212549B5D63C957B0A626E348044a756623B5663a833B33C02FC4010C93DE15AbA61AE3389ABCE5C3C6DB2EC87DC92B97D961E124FA0B1C1ADEF157A865BEFF93AAB03FFC0D27C23053BD1B2D6D2DAEEBFA7C5EDA692D7142AE28E61B95BCDC07D42FCAF16556287B487780D9B504C846063E0&v=3"]
+		"uris": ["https://mbconottsd.imbc.com/plus_mbcon_sd/_definst_/mbcon_sd.stream/chunklist.m3u8?_lsu_sa_=6A11791F532738E40045E56C35E1D34235BB3BE57E0342583C80B6aE96CB37D60Ea1A3943652FC4100B039D18Ab781B89BE9CDC98EEAEF71278D87A4F27D3F98AD39959091C8E9ED0A8BAEABA0714775436B67FE157D1F13A363C5CCA3B1225594284DC3503FA91CC02ABFE06089EDAF7FBFCA163E0E698D7E02FC7173D64A2C&v=3"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://backup.760515.xyz/logo/MBCNET.png",
 		"name": "MBCNET",
 		"title": "MBCNET",
-		"uris": ["https://m-mbcnetlive.imbc.com/mbcnet_onair/_definst_/mbcnet_500k.stream/chunklist.m3u8?_lsu_sa_=60D1A31BF3953D642B4005FC31F12E44E5E73A25D70492373B1078a7269635A6A7a2634730B2FF4FF0F939E13Cb6E13518A5E7916199C7D5CE67B20C0BDABD65574B0F37FADC61CB7347A86E85B78003F818A3166703B07431C86B4CFD77F61A36018CCCCFD0F72DAC4798595853C101DE6077AE546580065126D48898A06E28&v=3"]
+		"uris": ["https://m-mbcnetlive.imbc.com/mbcnet_onair/_definst_/mbcnet_500k.stream/chunklist.m3u8?_lsu_sa_=66918F19E36C3214064AE5973E91594B85613375710E32683E80BCaF36A13026AEa623713A12E24D00893D717Cb9D1C9579DCC31722E4355532603151309FB5C4C1BD3D0ED2CFDDA7D7495FDC01C1940A4707629BB6FD973AACF51134565D5C1C9EE46341F9C711BD5E60270F510D30ADBF12CE13DB3D8DF8BF5D3181B186275&v=3"]
 	},
 	{
 		"group": "한국-기타",

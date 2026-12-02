@@ -169,7 +169,7 @@
 		"name": "연합뉴스",
 		"title": "연합뉴스",
 		"uris": [
-			"https://tving-live-o2-xcdn.tving.com/o2/v1/019dd8deb9f5153d7865157cdbfbd6/019dd8df3d75153d7865157cdbfbd9/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYxOTk3MjEsInBhdGgiOiIvbzIifQ.2y-PLC6V77ssm-BdEy9IUCBWFhNOBktgXyjAeU7bFio"
+			"https://tving-live-o2-xcdn.tving.com/o2/v1/019dd8deb9f5153d7865157cdbfbd6/019dd8df3d75153d7865157cdbfbd9/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYyNjg0NDksInBhdGgiOiIvbzIifQ.r2W1FBOOJTfS_x4CzTJdMObg3Kv9djly2Zodh8328Eo"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -182,7 +182,7 @@
 		"name": "KBS뉴스24",
 		"title": "KBS뉴스24",
 		"uris": [
-			"https://tving-live-o2-xcdn.tving.com/o2/v1/019b91fde7c5153d78651307e41e2a/019b977c8b3a1eb80e79141423fc3b/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYxOTk5ODEsInBhdGgiOiIvbzIifQ.pU-jTIe5GTsvH2OWH6YDCx64uDbCcgR8_ZIayLYsG8g"
+			"https://tving-live-o2-xcdn.tving.com/o2/v1/019b91fde7c5153d78651307e41e2a/019b977c8b3a1eb80e79141423fc3b/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYyNjg3MTAsInBhdGgiOiIvbzIifQ.hb7e7N6QMxSKRlTZ0qqM0CUTa6nYLQGBiTVNrm9ZD9U"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -195,7 +195,7 @@
 		"name": "SBS 뉴스",
 		"title": "SBS 뉴스",
 		"uris": [
-			"https://tving-live-o2-xcdn.tving.com/o2/v1/019b974ed45e153d78651307e41e33/019b97555b3a153d78651307e41e38/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYxOTk0NzQsInBhdGgiOiIvbzIifQ.r33_pfxE-ZCRiryXUK3r4nsPhV4XXthApqg5bDjqWnQ"
+			"https://tving-live-o2-xcdn.tving.com/o2/v1/019b974ed45e153d78651307e41e33/019b97555b3a153d78651307e41e38/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYyNjgyMDMsInBhdGgiOiIvbzIifQ.kbOTSb6hZulDCXDjc51D36Kj9ktHU2rdvLjaWGLWQPQ"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -208,7 +208,7 @@
 		"name": "TV조선",
 		"title": "TV조선",
 		"uris": [
-			"https://tving-live-o2-xcdn.tving.com/o2/v1/019db8e33fa3153d7865047a0cd4/019dd8d81815153d7865157cdbfbd4/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYxOTk2MjgsInBhdGgiOiIvbzIifQ.z5VXnDMLwiN0VVo_qYYwYzxmnrHcBiHvlMMbG3bsn4I"
+			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019db8e33fa3153d7865047a0cd4/019dd8d81815153d7865157cdbfbd4/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjY4MzU2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=feuPdT-Lzn-5zNz4ZOdO04Rayb3rRI~1bxN3dlniyOcC85-ZEQLv89M-xYjnjICdvcbPbxb0AzOQVt8bCvVf2nYgHUkSvojuGCgeoWZBXOlClM5dBjImEKPy9csf9laovFQC2F2bfrVl0rFcAbQKH2hRYN6GuJLq1MN~85uZt2SpdZjaY~b5tfzzCTHIuvuAzSjqyq30vjNMqMGDTwaZevlx2X2~mfsvLSo-v7KsbeGShAC0TAYVLgAaW8GcQoYpZxpqGczQtGpf9FwoLJ4tBjm5AkxydEJz9anYghPa5M~x8xg7nOFFYrOgU1zba8qBfJGJj8~n-N748QD154BO6g__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -221,7 +221,7 @@
 		"name": "TV조선2",
 		"title": "TV조선2",
 		"uris": [
-			"https://tving-live-o2-xcdn.tving.com/o2/v1/019db8e5ba6c153d7865047a0cd7/019dd8e67247153d7865157cdbfbdc/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYxOTk2MzksInBhdGgiOiIvbzIifQ.kSJCwu36D-D8YmjPe2pYpEeTHO3KStJtxSme2b05Y48"
+			"https://tving-live-o2-xcdn.tving.com/o2/v1/019db8e5ba6c153d7865047a0cd7/019dd8e67247153d7865157cdbfbdc/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYyNjgzNjgsInBhdGgiOiIvbzIifQ.yKug7VZWPOB7b-bhRV13-JxSBwjKIKVT15hncfXBYS8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -234,7 +234,7 @@
 		"name": "JTBC",
 		"title": "JTBC",
 		"uris": [
-			"https://tving-live-o2-xcdn.tving.com/o2/v1/019db87e92691eb80e7942932b5bd/019db87f02501eb80e7942932b5c0/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYxOTk0ODYsInBhdGgiOiIvbzIifQ.aWddx2vCSgqaU-bhon5XViRNS4yl8QNBlWcY1tpieFg"
+			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019db87e92691eb80e7942932b5bd/019db87f02501eb80e7942932b5c0/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjY4MjE1fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=ArVzdPqDL3cuEL09D-eIHxzsFO7LVmJkgAhDo2lFXeFj-JP3lX8H82FempbQUaI~VIQOnlRNswVQKpX3TVJ15Snso5tJOdyoVYsIOewXZGYdFR0TpAM2DYuckjh8tyM8N-C5wSgI2oHAPAwqiNVWWGRiMXdJkOSIVfxsh~kPI8bXmUVBhXWneizorG5WIgxemG928UN18UZPv9Fl2YQaTYZN9WUvIObLm0quXL0PbMhBTQkCEPMnWLJG1QLSaz7MWUPAag0GfZNB-Qb62eoDvNsaH84NNUhPMxriiXCOi7JDBRMCnKHuAG8DCyURzUpwsXS2O139z8hJvJ2DWcwjjQ__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -247,7 +247,7 @@
 		"name": "JTBC2",
 		"title": "JTBC2",
 		"uris": [
-			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019d6c233d781eb80e796d9bd9cb7/019dd8d54768153d7865157cdbfbd3/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MTk5NDk4fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=DXAXaocnNYAU0NpDV1ddpFMQP1Qv95BvVoA~x2HX73nwKou-9qZdv13Y3v5Cp6k~Iom1ecAaP0zGgcuU4rysEA9JBtuNfuJoYumj4msphLV71vh1RhzYbtJJpnB~54Xd6w7qi8et97Y79Ikj2Mt5TaeLH8f1T86QBebeRenpHMfOGuOfMa6BmXMK3GPAkDDT0PyKBvBZ41g7~AQ4vUfDskmvlDTGxEKRzjfnyc56IHV-4nr4MGfd~gzZzxb96s6Ferx1gDgahZnmOWGaXf6ryQeiyJaN4Qeyc9-0RygK3aDTCqhcAN-AFL9spXR2lONTsJEp~VquPZabpXjkgr9r9w__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+			"https://tving-live-o2-xcdn.tving.com/o2/v1/019d6c233d781eb80e796d9bd9cb7/019dd8d54768153d7865157cdbfbd3/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYyNjgyMjcsInBhdGgiOiIvbzIifQ.j-jYdrmk3OGMaavHM4c1FuihrLT9AbU2e6tAG2_HAvg"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -260,7 +260,7 @@
 		"name": "JTBC4",
 		"title": "JTBC4",
 		"uris": [
-			"https://tving-live-o2-xcdn.tving.com/o2/v1/019dd2ee3a6f1eb80e7925af014fb7/019dd8e4b0c6153d7865157cdbfbdb/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYxOTk1MTAsInBhdGgiOiIvbzIifQ.WpTxEEMpk3P11aipMfphrJxwHpzQcQISmAw6HKMI9Q4"
+			"https://tving-live-o2-xcdn.tving.com/o2/v1/019dd2ee3a6f1eb80e7925af014fb7/019dd8e4b0c6153d7865157cdbfbdb/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYyNjgyMzgsInBhdGgiOiIvbzIifQ.KGSIaSKHHFYViEMEFVuDfcDJhG5BaUbUS3MeJn5CYhY"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -273,7 +273,7 @@
 		"name": "JTBC 뉴스",
 		"title": "JTBC 뉴스",
 		"uris": [
-			"https://tving-live-o2-xcdn.tving.com/o2/v1/019bf8af365e153d78652a264b9f3f/019bf8afd0fe153d78652a264b9f42/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYxOTk1MjIsInBhdGgiOiIvbzIifQ.7hUC6feuNfX71OFhjp6LFfOdso6O8y4q0izUcoKcOMk"
+			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019bf8af365e153d78652a264b9f3f/019bf8afd0fe153d78652a264b9f42/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjY4MjUxfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=HKmllHc5XVN5TlUsNuRcRCdXZiPlRWHEyvniylUSYQOXXm-V2UpFatnrtmRnFMoutzkDaVL53dZ7FUmOfWbp3XalXhkkAM5wBSv4Kz2bAqXMnnaNl6cihSX4rTU6ghIIJt~LEyHOzLSvQkPv4UnPeQeL6naz7GYkRYQVBloKTXRmQpesXbHaB1a1y4AuomSK8OW9~sxpvQ9~YgXVHPo7s14pkopRQleopJjn27DgnyA~LmuR5FgpYVtDjeufjXbEPD1GRPAuGNJKbT87XfRaXfpOgFs-2vAbjgmEMztt~Aq042GKOpwVIjI77aGoIlf5XIrM5pPhkX9gdDQv~FswqQ__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -286,7 +286,7 @@
 		"name": "YTN",
 		"title": "YTN",
 		"uris": [
-			"https://tving-live-o2-skcdn.tving.com/o2/v1/019db80595b1153d7865047a0ccd/019db8091f9d153d7865047a0cd0/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MTk5NTM0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=fLYvfA8q5Nps51BuEME0VBLMPVjWtIU~tsXjmMe2R6KsrTZqjg66s60ZXssXKG4pVk3K7imKuc~osw6P1s9leCdoAQRu~qu~gcPxtRNuhPuOzInMVWICYhmBw9NfOp2CKQ66DDP-V50TDZoeUTywZxyXp1pVNCq5GcCL4PZFwpP5~nMCRhzpGDu8up3VoAQ1UiAn32lKOzwoBGKhUqMIZU6UqfVVOn2OZ47NN2x4W-wVsG0WiuCBTnGUWfA8m--R8ecJcwW047Y590IrFmySP4SiFbCqzKx0G-74ViFyJDlvHMvBGp0EG3KlCKlxhXDrpn7hgEyaZCwR8hLNl4mHjw__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019db80595b1153d7865047a0ccd/019db8091f9d153d7865047a0cd0/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjY4MjYyfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=U4pd1coEf8FCKzG20JwPQU8OSTNu7-hDmyrw9f0mRlSdRMCiQAQsdBexki3nTTlSZ9~YOCGK09M06mUlaoJdXSGSkgcNgWRWeNhjAfgq77Q-k3qB0s-S7I1nWCfVACVvHxw7hSQr5UcqSMTWAnSEQ35Ak4f2oLGjwRpT1mcCL~m-IbrFFfgzZBB87O1iSWRPZS~W3uOQ4p8pvjf5-7Tjc2PJf9lP3r3pABS-F5E-hV87wLGd0fsdLBgQii0v9PN5MaB5xTaPeBKpuhK3BoMJ8qYgMyvzJDLgs1Sw2ftcFHv3~HEahO4tnzONBTDH-hP3s8wlRwcwdZjIvsP1PPd9eg__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -299,7 +299,7 @@
 		"name": "YTN2",
 		"title": "YTN2",
 		"uris": [
-			"https://tving-live-o2-ktcdn.tving.com/o2/v1/0198ee7226d21eb80e7929b1a2cc44/0198ef058f1b1eb80e7929b1a2cc4a/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MTk5NTQ1fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=hOFzfRgpbpCF6UJkt7yMVYMTYYXcNt-aFQ-pILEOyNLPZk~Fbhkak9kwPGXeAD78TWkXZPVeJRAoT2y1izjtdBV25bF9CFfBnuki0XKhgqj6h1bXrGmAsnCTxpozsc4z6ba-NVeWghgRNvVyvXs6JBBwroxhIwctuzqTHeZGVXLy4ZeZX5-zHwl~mAYnXC5AslbjEwZ7Aj9gwFT748jafwJZmjs5G7HUPcNOKclC33bAPHnyiQ~wBpuCMeP45YRqPY9cgv92Ba6T2kOOiCKuE-Ch~gK2oFD16eBV5G9m1BuRXVsc1oyxBx~kxAxFJ5N-PaE9bFpqfdepJDfVtuNJ8w__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+			"https://tving-live-o2-ktcdn.tving.com/o2/v1/0198ee7226d21eb80e7929b1a2cc44/0198ef058f1b1eb80e7929b1a2cc4a/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjY4Mjc0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=LpYVZVRkalfansQ6g8pwf2WDXwYhvediAKOpc7PIuwqZ83~FWtz62KunYppUIFb2O6hyTJ9WYODZA6REJ--8iBbEhndiAkkRxOEu25LkfXegCzQASLDs7OKs9BPuDKgFYtU8fIs0h8mtf2fv8vVmJ6hTUJ~y96Lix55sZ~s1a43qW9c-1hIjiR5ZO4opR0gd6SYP8DI6pBLdrOBFFbT3Uu3zbFDFq3DHKRmxHWClu6zomtMPoxWs3ejkQPsNnJQwVfIYNPMTOUleCF79Uaj~7oWrvTvmM3La2QjP7ZnIjO9ZPXzFIjKpP8U7Rd7yCGYJXS5BSRg4PdE1wbCdSUVhtA__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -312,7 +312,7 @@
 		"name": "YTN사이언스",
 		"title": "YTN사이언스",
 		"uris": [
-			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019dd8e7befe153d7865157cdbfbdd/019dd8e85ec7153d7865157cdbfbe0/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MTk5NTU3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=ZuyKrFhAEfQuvbMz4T6DLclERThiYIrGiTELeb~JqZOgdowWRJrwJhhFrongZjr7tVuZYDBGIzrFgFTh2J1i1~8KTksEnPkeyxHqTduglbGNHY8-GK-FE9Wcbmb~8bWy2xL-b-tA-ILNb7zgzsXNtfc3ycACWmgS3fplZZrnpwpnp6zArwnyZhgjoWANHLXjq--yRNzTLtRIXOu7XKriPy0o-U9umrtCa7mD589zOqf275-S5JVyWiT~q9xar~MtYV-IfrBFpOFMipFH~XyTs~k-psNe-QKAMZGM0wR5GPrlxWDFFdoGIzBRF0MwewAS5fLJlHdqH~ZyrsWTmd7QsQ__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+			"https://tving-live-o2-xcdn.tving.com/o2/v1/019dd8e7befe153d7865157cdbfbdd/019dd8e85ec7153d7865157cdbfbe0/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYyNjgyODYsInBhdGgiOiIvbzIifQ.eTbX2apPWCU4kcUO-xxXBj6kxdzjKFfTFoJQRvXvEeg"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -325,7 +325,7 @@
 		"name": "TVN",
 		"title": "TVN",
 		"uris": [
-			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019d66a3e87f153d786553381d0df/019d66a48657153d786553381d0e2/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MTk5NTY5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=YysLF-Wg1xK1KVnmPl9TihVgckVrR7ey3YgsCEnrvvdZ6CvfW3VYj4unwnBYvayRZx4lV6-2GZFTdBUBNyX3XWs4cIj4rELrsVdM3TzplyynEXlpkBHKonpyaRtSAA712dRxIMwctap5dAm583WCv5NXFcL5bf1HcP5jWBB-8cwULSso7YQ1jBysWeGiLsJ7FJuNCb4-QGFQC9pSUs9bU5uXGYkzeWiuqm7HCxSAesiBAt9L8FQ4Kz5ijVE~E2K~9rUYaraJqDD218rtcvHSxHBS151ajudTqrHAzuav7QSCx9MmOh3yhdGs3CLOikNUtTvE-ySnIstr895u3n-hNw__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019d66a3e87f153d786553381d0df/019d66a48657153d786553381d0e2/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjY4Mjk3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=KT30074gS4bKHcM7ZJrSZzhUBzYSeG2VXRh47QBBhkVeL5xCRrCHapGCCG3avPpoycRSThBrVt1NlWrgLiiaBdOOpktCG9Chdqv7yxuhRAJaiDBuIwYLLhhvaHyEwPuJV5XRawbsPcto9~~wpTr~otuyyJm3JlQHqcNQXwBgeOru2dA5983~EpG5OaOCcWJgjK4b~X4AL06AihUUf5yo0oai0hU0OY1B4SRs5HI8sOsM5DslR-YZKaJjCieq1EfQUdN~ksXKssoBKE8Rv8QUuFYBvC2RghD3g7XVjUOhzew8bQ7ySIUGloyO5XdFhwyGq4sDb~98TcmtwzI1iQP0EA__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -338,7 +338,7 @@
 		"name": "TVN드라마",
 		"title": "TVN드라마",
 		"uris": [
-			"https://tving-live-o2-xcdn.tving.com/o2/v1/019d663b5fa81eb80e796d9bd9ca6/019d6643c8aa153d786553381d0d3/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYxOTk2MDQsInBhdGgiOiIvbzIifQ.NwfIU5K7T5mLUKu6PKOUHpzMBuZ1q7Pvrcbh7nBigwM"
+			"https://tving-live-o2-xcdn.tving.com/o2/v1/019d663b5fa81eb80e796d9bd9ca6/019d6643c8aa153d786553381d0d3/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYyNjgzMzMsInBhdGgiOiIvbzIifQ.Gpz-maukNEtiAxPOP0w5OftxuvPaXsWJOe49uqcbukI"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -351,7 +351,7 @@
 		"name": "TVN쇼",
 		"title": "TVN쇼",
 		"uris": [
-			"https://tving-live-o2-xcdn.tving.com/o2/v1/019d663468df153d786553381d0cf/019d663eb5471eb80e796d9bd9cac/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYxOTk1ODEsInBhdGgiOiIvbzIifQ.aQTTZlwz7DkjJML8JcshkUtcULqr8AcAYOPopXCJWEw"
+			"https://tving-live-o2-xcdn.tving.com/o2/v1/019d663468df153d786553381d0cf/019d663eb5471eb80e796d9bd9cac/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYyNjgzMDksInBhdGgiOiIvbzIifQ.yRZUWMM7F42bkdIoso7pev6wd_vVdoNlTuqUkDZST8s"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -364,7 +364,7 @@
 		"name": "TVN스토리",
 		"title": "TVN스토리",
 		"uris": [
-			"https://tving-live-o2-xcdn.tving.com/o2/v1/019d6bc0c1ac153d786553381d0e9/019d6bc4668b153d786553381d0ec/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYxOTk1OTIsInBhdGgiOiIvbzIifQ.gwOmtIuVhHaFQJHxwM_0xIaGlFAkzSw46Lbrixwqlfc"
+			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019d6bc0c1ac153d786553381d0e9/019d6bc4668b153d786553381d0ec/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjY4MzIxfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=ivNaq7sldYgFhC87jpp92tPis91UITtVeu6qG60AqSnNx4a1I2XB5f2OuI2Rvz-M2uhg6hD1SWOzc2IaP2nu0lTW4PZAXzdhdltBYJ7XkAPLsDy3j1fx7YrrMqIRVOtRYAWQvRx~gNkQb0-XGhmE1mRgy7NR1o5fbnF3IifFNpBHBZ2zLYfd93VBvLMWa8XDHykXng~LhyaVEw34EcQbmNcbStK68xMv~TQeEHMHudFWoC4fQ1STukxuKVm3wm1Gl3ctbOoHvPI9tfl15DG6eK4MYYur4FNldbKsFwXX~X3dyg5uon7I63uWtugOPZ9uaTD-4bu9sAofA8UszmDqEQ__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -377,7 +377,7 @@
 		"name": "MBN",
 		"title": "MBN",
 		"uris": [
-			"https://tving-live-o2-xcdn.tving.com/o2/v1/019d8a6c2db1153d786553381d0f4/019dd8e5a2ec1eb80e7925af014fc1/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYxOTk2NjIsInBhdGgiOiIvbzIifQ.EefPSF9Shs-_h_18h90O0oEU6b2ohHB2_9Ht2iTRuP0"
+			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019d8a6c2db1153d786553381d0f4/019dd8e5a2ec1eb80e7925af014fc1/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjY4MzkxfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=DukWOc6VLj3aTNpf-HPJuEUYeNh4IpY2ODg4-cb9P6medN6RIwHwo1z8~Vjp73-TuGeBxV6CLrVPRoumTFRH99VKIXQZvrgZj4Fq6y6b5kvBBIQ6OH6suyy2e8syRMnU56jfwWnM5HlQtl5YkRssuFr5i69LWr2CWhhpUYg6zh1bpfIGEA5UDs~8Sx8bHQOiA7YBfmcwu15yFmaSSeqc1bM34VrZtiECC-qHd8gnEQmUX9~NOqtWvm-TzoorOcVKcDiM7fezRvTn0kN7hAlrQ3Mib9e~KWW9URwV8rsPWXOTv12hrSloSKN3ANDdJg58qGzX6pjc3eEwb0w85ERuIg__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -390,7 +390,7 @@
 		"name": "MBN플러스",
 		"title": "MBN플러스",
 		"uris": [
-			"https://tving-live-o2-skcdn.tving.com/o2/v1/019db8dc792a1eb80e7942932b5c1/019dd8e25eab153d7865157cdbfbda/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MTk5Njc0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=heOKPQQDnqE0J5v49AGGwDtEIk5Kj4eIUdq0CoJrej-VdaCDqnAWzM5Zav5YIuAY8~TkSnaiOvk9e~hMvIJvjWyUI19nhbuAyasOmhyxEApiRhnA7h5qC9Bk1cr11iKGtJDb8o6IzGyZE86e1O94yvaDu0gOsoIjjrIT0ypio6saUb~mTVeBMv0ccpjzVRCjN~3YXDYPTqZBjrpbZhBH9rhiP~4Ulq3UkLDrQVen0urudILXf3Y0fGgzMuzC7BNWPIOzZ4zQn7tYev01RuOGkXnTgRYZnOxOLJf5qcZuBt~Z91I5pHxR~H14EynxHuY6-dmhD3plHK2eQ3ovwv1VFw__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019db8dc792a1eb80e7942932b5c1/019dd8e25eab153d7865157cdbfbda/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjY4NDAyfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=fqNjwJ4jY1GFhCB4LKnxCVqLL7xqtVTuhFXOBRIpdsiNkxj~l8AfKp5eKJfHjfFGKHV8tSeCFy2WiD-usdnhLb6-0kx-qM4wEFd6ztucLgfJqwudkTSYGKPQ7uXyzVU2ohC3RgKgWhC5hX59aDt4GDZoCTjKj5FP8hBZ5P3UlwXf6fr4MZ-uJmcuHj6HokOo4LtJg2UVbm6N-NLMU8QAL~Ju7LHfJ8GWdq9OhbGZ-32YGBQT7ZEGl4eFsnibfU2vYkeZQnTcMPWJNQg3bIqZzK4Ycnfvp-buEiIDGR1I1UoZ7Mwv7rb5PXLbVPS~dwskcWXkeaj4~qY2elgp2UTQvQ__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -403,7 +403,7 @@
 		"name": "MBN뉴스",
 		"title": "MBN뉴스",
 		"uris": [
-			"https://tving-live-o2-skcdn.tving.com/o2/v1/019b8ccb7875153d78653848a01248/019b8cebaab8153d78653848a0124b/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MTk5Njg2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=jaYz2jVHLl7OIPuJktWLMXb0YTB8rUgjglKH8BI1kfmGLUeerIu4y6kPEciUSKLGgJX~D6jaCfT6Tkf6pjvXn7EVeWGdIuckzagchAad3BPnRiDQyTr~OIXM-VN9VEjNLIf6~bdbqkWW9MT9T5nBTgAKmshhNddMIyIBAijR~f5n2ImS8D7UrIcrMG0fxws2ynrBWz1tGfhov4UhWvMer0felolkalF7wOyRqqGUj2xLr9OlzbUxrzekoWqDlHRKzz05ZqJrIAElrhJhgiqKNiaD0ApIGOd8TP7DftgAEc0-AAMhK~0dvcQvnjQIJGIw17BRlFykE8TsxPdFXK3WDw__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+			"https://tving-live-o2-xcdn.tving.com/o2/v1/019b8ccb7875153d78653848a01248/019b8cebaab8153d78653848a0124b/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYyNjg0MTQsInBhdGgiOiIvbzIifQ.UPLBm0BplikEwxg3nSahT8tLn6KCCS5hZXaLdT38tcE"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -416,7 +416,7 @@
 		"name": "MNET",
 		"title": "MNET",
 		"uris": [
-			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019d66afd810153d786553381d0e3/019d719c3005153d786553381d0f0/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MTk5NzMzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=amAMjhHCuaALNjsIIo8VptmBA3ihg55PPA4hdb64maNKroXd4oeegYXgLNSsChnCvUOiiynwh2fYPZkMfTZvJwj0cZydUZTMKoQged7dR7cFXd2fnp42Aw1WT536yQyI8l8m2DE0SzotKw~iMGrLCXWDROcyNxaUttWy9YkWSwqaGWFMp1ZRvwhPfG-wYpDew79M9EMu4BaWVldHotF9LQ6tGLhLcikxjekBWmaGPsVGdN0CDtm8O0uWG86V5scUn5vv2Blq8iGWyBSmt0NGhYi0uwt4-2yAbX7~p2WtZOt9OKC6hU8rs2BMUubkxI1CgX6CgEXsylehclT5VweTDg__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019d66afd810153d786553381d0e3/019d719c3005153d786553381d0f0/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjY4NDYxfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=T7~ypI3MnedklL-6ni~8aapQopovlTrQaXMhXYJ4d21yeD70sjwIW96r5s4~x-3ey2d460XGtaPliqm0F6QeQND27ddhu4hdlCpBEiWNtB0WfVdaO-dumt1k6IjOQEKjk4MpCoX46LprwxNFcw-r60fCrCNOFRABctGVi5hvrZc7EryOxVQhHf~St20HZbNFcjK19zwMOnRGDouxqI6CqddkaDI6U9v4uoWDteLXDUzqN0nyATxcyjhpT49uy08vuJ9MRK27d5ExKxNht5JUhU0fOUc7dt64NGx6HsBAMV1fIhpPxP3jDYLQf3fpl04bJOWayJYKHHdRnyf6aC2DTg__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -429,7 +429,7 @@
 		"name": "채널A",
 		"title": "채널A",
 		"uris": [
-			"https://tving-live-o2-xcdn.tving.com/o2/v1/019ed8854c2c1eb80e79cd7979dc2/019ed88d352d153d78653cb4bf7bdc/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYxOTk2OTcsInBhdGgiOiIvbzIifQ.7zUYUpxyHFU0tSRRCRJ4UCVnPpIvnCVYsHbvfr_5yU0"
+			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019ed8854c2c1eb80e79cd7979dc2/019ed88d352d153d78653cb4bf7bdc/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjY4NDI2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=QC-QI8GVVh2BNeDEJ2fyqvR3NWCqZTImf852TaNP3l2W-Ynt5JzgORcheOymq5ZJNJV7y2qjQSpq6A1N1WyE9rxg4X3E7eKt74-4t7Nqi74FFtKDoaWs1Q~3a7Wx0h~v2BTvnFyliyLa1cUhUBV3~LMl4U8bxJmBxGGPrW0FmVXJ8yk7vxYm8LF3ypUPCX1J~KV6SKbV5tPesd3YfSEeLVOqKHLh~UFFCiWF~DU-KQ775VevyyG40tqZC9GSF1u8p4-EX-RmBSW5~07iZFSsI~BR4ripasxa-lAXuXpoQHkWwCZAltHW2f1-1ReuYKQa8NpcMjEEfRlbNYHVf-7cUQ__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -442,7 +442,7 @@
 		"name": "채널A Plus",
 		"title": "채널A Plus",
 		"uris": [
-			"https://tving-live-o2-xcdn.tving.com/o2/v1/019ed904d9651eb80e79cd7979dc5/019ed90583cd153d78653cb4bf7bdd/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYxOTk3MDksInBhdGgiOiIvbzIifQ.h7rd5j8b0C2G4EtHeVsGw2z5r7A7drUwJaFjGX2Ans8"
+			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019ed904d9651eb80e79cd7979dc5/019ed90583cd153d78653cb4bf7bdd/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjY4NDM3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=RPuyV3~h~rTW65khvsO~qLOrC3qDw2Zijf25M7tLPJCpQKWSSChiPEfnaY3lHIjuydgMJOclyH-2HtdrGPOW79pQjNQCTN8QyhUEhjoCdrWqxteObgDDQznhLvcg11Zh6c3sA8nzOc8YHcJrRyT8Xdxoajd0B3DotxDhA4ueKkOSB1aN71qmNHZ3Yq2hb5acvexzl6w2nPQZ9Reb~40dEuiFtFuY0PgvPBxswz2nkpOHczc9cb0E8~jOakjAS8FbdDmtpYpa4WMsHAoY4Lx~i49xYVfvUiK6CKj1L558RvcMLUX6WGsg8u~xd0wQ5MYqGhCt20mV1jIOB3WjSmP-kQ__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -455,7 +455,7 @@
 		"name": "애니맥스",
 		"title": "애니맥스",
 		"uris": [
-			"https://tving-live-o2-xcdn.tving.com/o2/v1/019dd8e9cdf51eb80e7925af014fc2/019dd8ea6ac81eb80e7925af014fc5/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYxOTk4MDMsInBhdGgiOiIvbzIifQ.Mexp-61tSBPkf13aDlGz8g4uPUKxmj81OKn_9YAc640"
+			"https://tving-live-o2-xcdn.tving.com/o2/v1/019dd8e9cdf51eb80e7925af014fc2/019dd8ea6ac81eb80e7925af014fc5/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYyNjg1MzEsInBhdGgiOiIvbzIifQ.caaCOAcsL05khc2vcMVG9cojnUov8iVxBALX6WvG-38"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -468,7 +468,7 @@
 		"name": "애니플러스",
 		"title": "애니플러스",
 		"uris": [
-			"https://tving-live-o2-xcdn.tving.com/o2/v1/019dd8e090841eb80e7925af014fbd/019dd8e1306f1eb80e7925af014fc0/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYxOTk4MjYsInBhdGgiOiIvbzIifQ.wQkegzBo1vfQL07Vlb5TbNkSzyC-5vvGTKTi0QF3hY8"
+			"https://tving-live-o2-xcdn.tving.com/o2/v1/019dd8e090841eb80e7925af014fbd/019dd8e1306f1eb80e7925af014fc0/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYyNjg1NTQsInBhdGgiOiIvbzIifQ.I99-rrj17zaztYUNFEEO44glst9rveK58BZ3wbju04c"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -481,7 +481,7 @@
 		"name": "ANIBOX",
 		"title": "ANIBOX",
 		"uris": [
-			"https://tving-live-o2-xcdn.tving.com/o2/v1/019dd8ef15b31eb80e7925af014fca/019dd8ef8adc1eb80e7925af014fcd/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYxOTk4MTQsInBhdGgiOiIvbzIifQ.2Vu8s3Nt_2yYFngYA-zMt9qF2oFR9_gyMYKQehZAA5s"
+			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019dd8ef15b31eb80e7925af014fca/019dd8ef8adc1eb80e7925af014fcd/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjY4NTQzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=TlH6VrHECP0NUS72XG65bRHXh4o6NiZtYNhc-3sBjWaZTGjLNoSELvqCdxREO9SsbcOT0AP0wAoLBIJWNut6NQ-UJhByMEjrKWKZYfhMJ5ktfVnD-2OkZtPKldHqLT7i5bTU99S0lltVRNOoSfFmk7KuVlb60~vZ2m9Y56WEGAKIP2Q3QXL109qVjhDrFH7xb2KKA2eZSDck3WUS4h~SUIpSXCY8lmug-nLaWkrqONwoYq0AG21lL-l~6Bjts4epP-K~-aBztTgbefdsFIKVeOyHRYWqHony3Bi69zxJ2zIahJMZoE1Q-6BIsGFU5nv2NCMGQPeGTeEQo8khIEbExg__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -494,7 +494,7 @@
 		"name": "EBS",
 		"title": "EBS",
 		"uris": [
-			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019dd8dcc9101eb80e7925af014fba/019dd8dd4784153d7865157cdbfbd5/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MTk5NzQ0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=UzpPr8n4PQN1jj0dGkAmBgBI460DgYfu5Mn9QkM1dWGE~OSGhesioK8DHktECix3w8oJ9Sbdm1FbziLciDbBzkKVDFoAUKxu9VePh3hpZS4J0QBosz2hZ7PrC5RzlaiGzCiBV10Z87LeWuhFjvSYE40SEBVBP~m80pd67LGYjbTicfLsMrLcCGHDB-8pVHjMBYLv~Qtf8V2Gn5XjUZa5wUeeq5NQ5P-RFcjggCUyrcA8xAWo-NgdKeW5UZaXYzkyqgJLv6pY3DmFCAEe-c8H~klXe4vuQlFXiH3ibbK7o8CNFM2g-Hj7v5Zd~ghjbA3KkNCJ4DEtqJhEZPcdJF9~hg__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+			"https://tving-live-o2-xcdn.tving.com/o2/v1/019dd8dcc9101eb80e7925af014fba/019dd8dd4784153d7865157cdbfbd5/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYyNjg0NzIsInBhdGgiOiIvbzIifQ.2EmfcMR9619VR4uKoSqWOUY6YFzmvB37kf3nF-wj5pI"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -507,7 +507,7 @@
 		"name": "국회방송",
 		"title": "국회방송",
 		"uris": [
-			"https://tving-live-o2-xcdn.tving.com/o2/v1/019dd8ed46d61eb80e7925af014fc7/019dd8edc8e7153d7865157cdbfbe1/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYxOTk3NjgsInBhdGgiOiIvbzIifQ.FHdhoJaxfOYZWuCthqxRSQ2f3JY0ajUu-dD5-_IM_DU"
+			"https://tving-live-o2-xcdn.tving.com/o2/v1/019dd8ed46d61eb80e7925af014fc7/019dd8edc8e7153d7865157cdbfbe1/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYyNjg0OTYsInBhdGgiOiIvbzIifQ.0Ee7TUrLxnynwpIq1RpJ3L-dlBL9BnIJ7V8Nwaexvac"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -520,7 +520,7 @@
 		"name": "중화TV",
 		"title": "중화TV",
 		"uris": [
-			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019ed3e5e210153d78653cb4bf7bd9/019ed3e6c4931eb80e79cd7979dc1/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MTk5NzU2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=cwXetzgfpt~WHMS657e1u4nFHwaH2vdHo0dKQRILBtO4mC0qafhRGhufXtmcGnm03thtzBD9VEowDyTAuoapm9TqErXHlckrX3Q7LqpXNGtUMxl4l~syJ86eJDOaWNc3Ey80AcG7ipkjgnvDotEqUDafGekwxA7hG8ZEiZyzq3l8jp1CKRQdg3rUgCsG5cc5fjzzK3~yBS5mOzIppXKXMvERykBgk5xdMG645xhBs0l4FZ1rNj76hJT50~CLrqbS~FtQMnlBgveUJdl3hO9W1fkBUcdeOX4rpqJzqUtMpXmBgQN-epdUWv~0JB6ToeDwzXha1ZWgBziuvz8qPPka1w__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019ed3e5e210153d78653cb4bf7bd9/019ed3e6c4931eb80e79cd7979dc1/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjY4NDg0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=Bi~OWObvz-vnGRpe7bqJj5JqfK6R42O8TVVGvAkbCNqwW8-G4WFxVl2PNNh01nafbNSghatlIs49oIUI2-mnfMX9f1Kt1SkeCDFUAB8-zrXjMT4CQnvRkDKHZrC1uN4oCso3BHMsutX6gje--MlTOFUt97Q-BXyQ9h5PA1jtCfPxA9V-F~PgSObDgSdSllizYykNsBn1KbUZsZ2fWF5oiaPvCYuFZgW59JNHXhXaz4vQZid4Ap9QIh-4Djdd2MTxgNZPBfdUh8Sj~i8frK6LESCVmM0ch7NLRmXe2KdE-PIWhL7EkOEenGZQTgxGtNONk-s1-f55PjnqTKwKM2eC1g__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -533,7 +533,7 @@
 		"name": "히스토리",
 		"title": "히스토리",
 		"uris": [
-			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019d668d94731eb80e796d9bd9cae/019d668e57a61eb80e796d9bd9cb1/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MTk5Nzc5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=khuPGEXZ65xcgI6ACNSWPkN1dnNXKOVqJUWBEa8nPnTVZP9~nrFegHn0ikIBfg5gHbdcRLxSf1G9o3nXpN50YOwOjpTFGpoQEltseNEHXIJyKMlaeP9~YywgWmSo0songXYTGWw7OakMLR6PYPj809MFjRYQZ6JgelIm~pN0OHVfx9rviB2foSwTB7zrvh-XnFUqVezEbzhesLAWXDeTcFERtWa2auXWUVYOoUDAhvt3dGFf2wHhFxuoOrE0ohKiw73FRi9Th7C7X0Ja0Uo9u5Awg44S0XBmRs~6BcR2I4GzaKay347DHuTIILbfyTGjjkO2wm2LJn9OWq8C8yAkNg__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+			"https://tving-live-o2-xcdn.tving.com/o2/v1/019d668d94731eb80e796d9bd9cae/019d668e57a61eb80e796d9bd9cb1/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYyNjg1MDgsInBhdGgiOiIvbzIifQ.ZpZUTsIaKqLj3ppSKLrOXLzw1BGLIZpe5IYzVUkAN_0"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -546,7 +546,7 @@
 		"name": "LIFETIME",
 		"title": "LIFETIME",
 		"uris": [
-			"https://tving-live-o2-xcdn.tving.com/o2/v1/019d668fbfde153d786553381d0db/019d669072be153d786553381d0de/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTYxNjg2OTYsInBhdGgiOiIvbzIifQ.UhBlURmBwjSoa01K10ZWGKlnmhWBRqLr1nyfr91U7a8"
+			"https://tving-live-o2-ktcdn.tving.com/o2/v1/019d668fbfde153d786553381d0db/019d669072be153d786553381d0de/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjMyNjAxfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=DvjD~KY67WxfggnDs61SvasJoa2ikAIW52EtqfcJkfh1J8VY0XE~-VRl4nGXhsoYFGBWqXSE~Qnmd48tk7nm0mW9UWt-5MuS3Pi2IpuRDfgBTMxCPC~rYs5BsZQ5Mu2cfLzWVBRgqT4PysjvQnxUxVe65btG7zoaTmyDL6UiXzY97icKsv~0mJbJiUgR0XCdalAEibvvAMoZmZhY1WBZSFcL1bBuVgE7ZNMd4rXtb4PeYf7Jh6usCIS4-cVIYwZZiOc2Qz5LiJ2IAgvDfB17I3NZYpO-YO5Gskidz78eBIPg7AOspAi7Q-Gao~7-i1atYoisSmFqKPTU0sF9z-rRzw__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
@@ -599,6 +599,292 @@
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/EBS2.png",
+		"name": "EBS2",
+		"title": "EBS2",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/2I/0000000E07/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMkkvMDAwMDAwMEUwNy8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NTQ4fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=FDBFmzY8PBjEVEFye8d1W7XvUhsgWKeLRYwDGjwXMyDmaklm~RgxMsAj5UQ2eWXKVYI1jPjmgzaRnY4EAS775MJQox~71TyVwJfLwx96rS-5yXHqHW2wh49zwRQfyCbJ6cJeouPgsCY5dpAFhKTdyYFZUZkGz0MLBPLaD7q-4p8_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/MBCDrama.png",
+		"name": "MBCDrama",
+		"title": "MBCDrama",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M02/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NTc5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=EjeJUULkX83WiE1UWq7bEJAC~8pMqS31WhM5r4uulmEO6Hg3RbAmhJJIicKt-FMFrrYX4qUX1880ZJL~6Ksp~-~uEktU-V6hhc2waLKzlwPdCAEz~5xmhzHkH5xRiTWIUCgiTDem0dL26tl2Mo9a8rVgZ6yVo2a6e12JCCptbT0_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/MBCEvery1.jpg",
+		"name": "MBCEvery1",
+		"title": "MBCEvery1",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M03/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0wMy8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NTgxfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=lFXaTv-GaG189iIPEGM5FCijnakD1arXYLGA0M0-up-Pdjs9Q08-PkAVzuN31Pbu~af5Ghgj~3W3FT4UgN1EHkkdAIm3LGG90wdbqRQkmnxhEd3OgANoY~WMCO42HNmXlYkY8ffCPDBI3A~Riu4c5aI2vcfWlRt34AbWs4Q6FfU_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/MBCM.png",
+		"name": "MBCM",
+		"title": "MBCM",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M06/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0wNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NTg0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=SEgeHo54ozb8RNAgw0Wl0GcelkEJRwUC38GB0BiasIHeHPeHFMzL7MlkpD4voi2qh-G1rMdaolR~KgkeoO9uIXEvqh0v0MZWUSGaMIwBG0cvZ4OS~pnqO2hS9uOBqG2oKqZKyf04C7QVcg4mPbg1sY9SR0IN3wNkTu1I7w0q4fI_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/MBCON.png",
+		"name": "MBCON",
+		"title": "MBCON",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M14/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0xNC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NTg2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=BpzOjiJvW9DneFk1vyGOISRZngbomB-z2bY~MuTV9QdKTUGIEIllOa~GapiED-bLkJ7em1Pz8NUDp5BP1JJKktY8z2JN2rKOCoJvbA5Zm7441RlBLuPFcou4dq~Ce5Av9SFgQAsTVo3a4VjMgH3VSDcipUQ~E3CxaQWKSeqJ-ps_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/Thekpop.jpg",
+		"name": "TheKPop",
+		"title": "TheKPop",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/5L/0000000S14/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNUwvMDAwMDAwMFMxNC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NTkzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=rnQvLbmID9tJ~JaRa3eeCrx6F92S5FiLeJeLkAw1N9vLsE6SHcs~3oXrKrYdGIqeQrIzYgPTqUze~rVRtI0HUZWDVywssBXmOAtu9Bzn8OcdW~kJXwG-fM1R28LBCqkYVhOd0pUuG4PTR1ae~5TkWHEh-vdk4buq2yyb33yB20c_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/Kstar.png",
+		"name": "K-STAR",
+		"title": "K-STAR",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/40/00000F6301/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNDAvMDAwMDBGNjMwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NTk1fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=R-twQO38hlGdN~cRPE0j5FA5-NKp6nrs5TKHnEnSYQfk6~oLnpRlK-yWafu3WWmIjhQsY1awCSZQIZPOzfYmsayBB~jZwPGVS9N9ir~U8OjVxjDDO~TP-tPAsoZ6XFbgvvFMGBTTALvWyipQoayM3Dt4stbkoBFyOeU-fGF-qZA_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/EBSKids.png",
+		"name": "EBS 키즈",
+		"title": "EBS 키즈",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/2I/0000000E05/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMkkvMDAwMDAwMEUwNS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NjAzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=unf8QI1my1zfq1oFNpEZ61dB6ZrDx9ASwDCI4rBDg~4YeWsywhJi8YXf51YWyYhM0v9uMxN1Qpy9n2JfoiffuhKFnx32scnuicV2F4d3NqXiX9nighh0TRE8kCOg~rl-t43o6Vcqb-4raOCG0xmFwAwGEwhyfPP1618U4O33gaM_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/Anione.png",
+		"name": "ANIONE",
+		"title": "ANIONE",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/6F/00000C4402/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNkYvMDAwMDBDNDQwMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NjA1fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=lHE1Ydp4hFh0tLiSIpa1LabLE5nZpPhKmSBxvzLGo9v8b2cxjZ0bj3icQMttLOmyp-HoHdSaEO3O5aKR2SeMEwSiyVP5CQzYWZ0b3pEDgs3KULqu4h~YcriDvvCAoNekt4hioaNQPxOrB5S5Rc7Ii1zj89M83nhgoyWAN7i769Y_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/bravokids.png",
+		"name": "브라보키즈",
+		"title": "브라보키즈",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/11/00000C6802/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMTEvMDAwMDBDNjgwMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NjA3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=OocoaWogJrYUT3R~-MsY-fE782s7BI3TTh9T49pfCu6-Gp1rUHxnA~3dwkneZ3AHc0ekCU4s0CQG25rTc7Qk8E9YHrDp0UX5dOTVrIFqAAnNNOdSmH1HnnhDtIXJCntGd5eL17goOJFXv4VK67Me-7EE2VMKH9TOYQj9XYRa~2o_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/CARTOONITO.png",
+		"name": "CARTOONITO",
+		"title": "CARTOONITO",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/HL/00000J2801/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvSEwvMDAwMDBKMjgwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NjEwfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=QKEL7LQJzdM3-GBdqpAwvvpDeCOLAzgVwWmeQ6C1CB4QbbYEIcEn-9NIl4-JJC1mhAb7bbt7MqPWSFSJwPhdN~0eWvBvT7mxlIWX6EM2Atb~rWQzf0-Toz71lJtevpoxTYCV-s~YG9Og4A~fWvwgXa7V50-jB-JTFiRhm9KRAcU_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/SBSBiz.png",
+		"name": "SBSBiz",
+		"title": "SBSBiz",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/5L/0000000S06/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNUwvMDAwMDAwMFMwNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NjEyfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=FOXB5FTS1xrcCrE43xwf741yLtN0RR6DX~YfTe90MuNAdQ~d09EjvqMOf5Qkdg5ynbwKAKVz-hdTNj-z4RMbPoIBcDE~xRpKhXF39tlaIXEbFJSeMhfVULCz6QyAyxyIPvkQWKOotHNQiDUPOkhqQ6~1yRnLhAyxwwlZpUDeNI8_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%EB%A7%A4%EC%9D%BC%EA%B2%BD%EC%A0%9CTV.png",
+		"name": "매일경제TV",
+		"title": "매일경제TV",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/61/00000F2001/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjEvMDAwMDBGMjAwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NjE0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=umz8vYT6vnGhohuooocFDQ~aMAg6JXJkGKCYcJaxbEbhB09rIFpSHbp8RKHp5MUCgGQ2gbOdQyg~Eqk5GJhLxc26c6m0rPpQSb-e6FxdTYjumF7BF4xRk~2v-WfGy4Wk6OTjwQDefInHwYlBruayNmVhRxoWlY~~vxQi3IUbnJY_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9CTV.png",
+		"name": "한국경제TV",
+		"title": "한국경제TV",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/33/00000F2101/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMzMvMDAwMDBGMjEwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NjE3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=kcGydkoDpBsa8i~foeOkWO-PmqtIvJcRjIoRZC~mNh1KjvETI02sMG5Hu5~5qbqicmj3MrxAYaq~iLq~2nlFcaGfcsmMH6fMne42yJvezvO7FD~A3AMv9qeX2KKbvT5JpuOp5zkd1uOthXRk2T0H~0eusg144hvNGr2WiyQNHQw_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%EB%A8%B8%EB%8B%88%ED%88%AC%EB%8D%B0%EC%9D%B4%EB%B0%A9%EC%86%A1.jpg",
+		"name": "머니투데이방송",
+		"title": "머니투데이방송",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/6F/00000C4401/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNkYvMDAwMDBDNDQwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NjE5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=tHl7Gx41wDb0xXgobMHOh8nrwCjm26OgvGEkHMTYKk4~~gmcY-o0BtsZtwFWsfHYVf8itDMy48dD7rPAA7MukvRiNSu68PGSGqc8kHkVSiGDhQstQe6o0sbtJbgCreZWIgdulJUke4Evym4-MemnJamkb2urThSO2UtAwf0H1Dc_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%ED%98%84%EB%8C%80%ED%99%88%EC%87%BC%ED%95%91.png",
+		"name": "현대홈쇼핑",
+		"title": "현대홈쇼핑",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/64/00000C4101/SDR_AVC-HD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjQvMDAwMDBDNDEwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NjIyfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=LQPr-uR4qAl9XAqbrLd1ZaSdj0rrFWillUEmGfSQzzHrHKBQtVMJzVgFF82mChtS2qqy2RM4jHHDsndJe-rc1~m9z4myHdkvRkhD07GlDxMMZyt3Es6JieFGnno~YSB5wgK93wNQkZaV8~U05X5DJ~UGBTjH85cZsDx4jUcX65M_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%EB%A1%AF%EB%8D%B0%ED%99%88%EC%87%BC%ED%95%91.png",
+		"name": "롯데홈쇼핑",
+		"title": "롯데홈쇼핑",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/66/00000C5601/SDR_AVC-HD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjYvMDAwMDBDNTYwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NjI0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=a70z9CXBoiqAZDs16JJFIe0qVwr7QtIe9zXrBcGPhdrEPcNHKJlnpDVHIrloL5M3kbfoc-64VtWiYGxEa1xji~i9gxkzIaHX-1jUT5BptONGiyqm4bUdb4h020UsgT1eSwwBa5O4XCZiP2qolEmPvZd7O7XYIAe~DySIBnhNgSY_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/GS%20SHOP.png",
+		"name": "GS SHOP",
+		"title": "GS SHOP",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/63/00000C4201/SDR_AVC-HD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjMvMDAwMDBDNDIwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NjI2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=bU~e6VMiDbiKJJIKPkaqwavo3FftO9oEi48BOeCSl42J6qaRTI6vPhy4mWZs5YJzPMMQf7jMcyEVyykKX4D70D7gN-kknDx1KJM6AjPmyo4392iMVwskanKV2M5QFtzmMEDEnFwSwm0SUCKHGpohVAq9kvVKaIfGYDRFqH4HVIg_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/NS%ED%99%88%EC%87%BC%ED%95%91.png",
+		"name": "NS홈쇼핑",
+		"title": "NS홈쇼핑",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/65/00000C8301/SDR_AVC-FHD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjUvMDAwMDBDODMwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NjI5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=PfPe4SxON1wmBOtoM99gkxWsSyyLpLNB-YM8NuOpFM9Oepe0triKsePkFYCNnCsGyYc9NhQmnWBNj6DpA0wNoSxPftmmNzO5IPduCAXu~Y8hxZkO3axdOPFGDGk9TLsPuzeaTn8jT5HfpMrLQUT--~836ikaZR6UNMKuJlOrqLE_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/1%EB%B0%95%202%EC%9D%BC.png",
+		"name": "1박 2일",
+		"title": "1박 2일",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/4Y/0000000K15/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNFkvMDAwMDAwMEsxNS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NjMzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=OTrI5l7IXKYkxKXCoJkkqDfgFx8T6j8t3HSM6e1wkx~b2AAGvQopNqHTs8OlJcBD1NNwbaQXYlbguTtyqRh5PWKHhSfI-E-DROVsT15sL-7Xsswobtdp5sZWr3hNbsNHeJ-QYXnUa-7884wsBAXfvB1BKl1eeZZWpl53VwXErhw_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%EB%9D%BC%EB%94%94%EC%98%A4%EC%8A%A4%ED%83%80.png",
+		"name": "라디오스타",
+		"title": "라디오스타",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M12/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0xMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NjM2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=DStOxxhdf~nFw5w1tHsGME~70JRt7mfvY-Kk2V2McNuXKNmqxsgMCb7IUEBRKdlgGYPRgYRwN9OHEAcBNP2Gh8q7GHxbs~Yp5grX~xNjPgT6dl-qoDgWLdQ6dgTglqBO6Arl7s7GjsDkCj0ttIXkoP5rwsNW3QEvevfzSaZ4Kl0_; Key-Pair-Id=pub_wavve.skcdn.net"
+		}
+	},
+	{
+		"group": "한국-생방송",
+		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%EB%82%98%20%ED%98%BC%EC%9E%90%20%EC%82%B0%EB%8B%A4.png",
+		"name": "나 혼자 산다",
+		"title": "나 혼자 산다",
+		"uris": [
+			"https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000PM2/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
+			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwMFBNMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MjU5NjM4fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=Y0ENkQXiCbvAQQKpFrFrBr89BiFRoA4oo6XIQIZ-nw4IOIbmHq0fu1MDQyLjwPAOoId1lfi39XIOmnTIso6CBo7T3ygNi1pLAXowtlw9BPyy7LWldzwKzl~z4Yzh6-eYasXmyK3LnE~dnqLoqnBArw8yLhVzMvrikIcPz7jk-gA_; Key-Pair-Id=pub_wavve.skcdn.net"
 		}
 	},
 	{
@@ -1216,10 +1502,46 @@
 	{
 		"group": "드라마(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/52224.jpg",
-		"name": "크래시2 : 분노의 도로 제5회 26/12/01",
-		"title": "크래시2 : 분노의 도로 제5회 26/12/01",
+		"name": "크래시2 : 분노의 도로 제6회 26/12/02",
+		"title": "크래시2 : 분노의 도로 제6회 26/12/02",
 		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/크래시2 _ 분노의 도로_제5회 26_12_01.m3u8"
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/크래시2 _ 분노의 도로_제6회 26_12_02.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/51899.jpg",
+		"name": "욕망의 덫 제69회 26/12/01",
+		"title": "욕망의 덫 제69회 26/12/01",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/욕망의 덫_제69회 26_12_01.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52003.jpg",
+		"name": "엄마가 미쳤어요 제47회 26/12/01",
+		"title": "엄마가 미쳤어요 제47회 26/12/01",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/엄마가 미쳤어요_제47회 26_12_01.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/51816.jpg",
+		"name": "가족관계증명서 제92회 26/12/01",
+		"title": "가족관계증명서 제92회 26/12/01",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/가족관계증명서_제92회 26_12_01.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -1232,42 +1554,6 @@
 		"title": "유일무이 로맨스 제8회 26/12/01",
 		"uris": [
 			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/유일무이 로맨스_제8회 26_12_01.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52003.jpg",
-		"name": "엄마가 미쳤어요 제46회 26/11/30",
-		"title": "엄마가 미쳤어요 제46회 26/11/30",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/엄마가 미쳤어요_제46회 26_11_30.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/51816.jpg",
-		"name": "가족관계증명서 제91회 26/11/30",
-		"title": "가족관계증명서 제91회 26/11/30",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/가족관계증명서_제91회 26_11_30.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/51899.jpg",
-		"name": "욕망의 덫 제68회 26/11/30",
-		"title": "욕망의 덫 제68회 26/11/30",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/욕망의 덫_제68회 26_11_30.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -1816,10 +2102,46 @@
 	{
 		"group": "드라마(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/52224.jpg",
-		"name": "크래시2 : 분노의 도로 제4회 26/11/25",
-		"title": "크래시2 : 분노의 도로 제4회 26/11/25",
+		"name": "크래시2 : 분노의 도로 제5회 26/12/01",
+		"title": "크래시2 : 분노의 도로 제5회 26/12/01",
 		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/크래시2 _ 분노의 도로_제4회 26_11_25.m3u8"
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/크래시2 _ 분노의 도로_제5회 26_12_01.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/51899.jpg",
+		"name": "욕망의 덫 제68회 26/11/30",
+		"title": "욕망의 덫 제68회 26/11/30",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/욕망의 덫_제68회 26_11_30.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52003.jpg",
+		"name": "엄마가 미쳤어요 제46회 26/11/30",
+		"title": "엄마가 미쳤어요 제46회 26/11/30",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/엄마가 미쳤어요_제46회 26_11_30.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/51816.jpg",
+		"name": "가족관계증명서 제91회 26/11/30",
+		"title": "가족관계증명서 제91회 26/11/30",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/가족관계증명서_제91회 26_11_30.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -1832,42 +2154,6 @@
 		"title": "유일무이 로맨스 제7회 26/11/30",
 		"uris": [
 			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/유일무이 로맨스_제7회 26_11_30.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52003.jpg",
-		"name": "엄마가 미쳤어요 제45회 26/11/27",
-		"title": "엄마가 미쳤어요 제45회 26/11/27",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/엄마가 미쳤어요_제45회 26_11_27.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/51816.jpg",
-		"name": "가족관계증명서 제90회 26/11/27",
-		"title": "가족관계증명서 제90회 26/11/27",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/가족관계증명서_제90회 26_11_27.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/51899.jpg",
-		"name": "욕망의 덫 제67회 26/11/27",
-		"title": "욕망의 덫 제67회 26/11/27",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/욕망의 덫_제67회 26_11_27.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -2396,6 +2682,138 @@
 		"title": "오싹한 연애 제11회 26/08/22",
 		"uris": [
 			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/오싹한 연애_제11회 26_08_22.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52237.jpg",
+		"name": "미스틱 제3회 26/12/02",
+		"title": "미스틱 제3회 26/12/02",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/미스틱_제3회 26_12_02.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52232.jpg",
+		"name": "연애기숙학교 2기 돌싱N모솔 제5회 26/12/02",
+		"title": "연애기숙학교 2기 돌싱N모솔 제5회 26/12/02",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/연애기숙학교 2기 돌싱N모솔_제5회 26_12_02.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/38433.jpg",
+		"name": "동상이몽 2 - 너는 내 운명 제469회 26/12/02",
+		"title": "동상이몽 2 - 너는 내 운명 제469회 26/12/02",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/동상이몽 2 - 너는 내 운명_제469회 26_12_02.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/51986.jpg",
+		"name": "천만기인쇼 26/09/26",
+		"title": "천만기인쇼 26/09/26",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/천만기인쇼_26_09_26.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/49287.jpg",
+		"name": "틈만나면, 제68회 26/12/01",
+		"title": "틈만나면, 제68회 26/12/01",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/틈만나면,_제68회 26_12_01.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/51860.jpg",
+		"name": "전설의 사내 제18회 26/12/01",
+		"title": "전설의 사내 제18회 26/12/01",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/전설의 사내_제18회 26_12_01.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/41479.jpg",
+		"name": "옥탑방의 문제아들 제336회 26/12/01",
+		"title": "옥탑방의 문제아들 제336회 26/12/01",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/옥탑방의 문제아들_제336회 26_12_01.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/51446.jpg",
+		"name": "히든에이지: 시간도둑을 찾아라 제32회 26/12/01",
+		"title": "히든에이지: 시간도둑을 찾아라 제32회 26/12/01",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/히든에이지_ 시간도둑을 찾아라_제32회 26_12_01.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/28094.jpg",
+		"name": "엄지의 제왕 제449회 26/12/01",
+		"title": "엄지의 제왕 제449회 26/12/01",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/엄지의 제왕_제449회 26_12_01.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/50362.jpg",
+		"name": "몸신의 탄생 제111회 26/12/01",
+		"title": "몸신의 탄생 제111회 26/12/01",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/몸신의 탄생_제111회 26_12_01.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/51313.jpg",
+		"name": "이호선 상담소 제43회 26/12/01",
+		"title": "이호선 상담소 제43회 26/12/01",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/이호선 상담소_제43회 26_12_01.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -3387,35 +3805,11 @@
 	},
 	{
 		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52237.jpg",
-		"name": "미스틱 제2회 26/11/25",
-		"title": "미스틱 제2회 26/11/25",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/미스틱_제2회 26_11_25.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/52272.jpg",
 		"name": "데블스 플랜: 데드 어게인 최종회 26/11/24",
 		"title": "데블스 플랜: 데드 어게인 최종회 26/11/24",
 		"uris": [
 			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/데블스 플랜_ 데드 어게인_최종회 26_11_24.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/49287.jpg",
-		"name": "틈만나면, 제67회 26/11/24",
-		"title": "틈만나면, 제67회 26/11/24",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/틈만나면,_제67회 26_11_24.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -3435,107 +3829,11 @@
 	},
 	{
 		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52232.jpg",
-		"name": "연애기숙학교 2기 돌싱N모솔 제4회 26/11/25",
-		"title": "연애기숙학교 2기 돌싱N모솔 제4회 26/11/25",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/연애기숙학교 2기 돌싱N모솔_제4회 26_11_25.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/51986.jpg",
-		"name": "천만기인쇼 26/09/26",
-		"title": "천만기인쇼 26/09/26",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/천만기인쇼_26_09_26.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/38433.jpg",
-		"name": "동상이몽 2 - 너는 내 운명 제468회 26/11/25",
-		"title": "동상이몽 2 - 너는 내 운명 제468회 26/11/25",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/동상이몽 2 - 너는 내 운명_제468회 26_11_25.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/51313.jpg",
-		"name": "이호선 상담소 제42회 26/11/24",
-		"title": "이호선 상담소 제42회 26/11/24",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/이호선 상담소_제42회 26_11_24.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/41479.jpg",
-		"name": "옥탑방의 문제아들 제335회 26/11/24",
-		"title": "옥탑방의 문제아들 제335회 26/11/24",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/옥탑방의 문제아들_제335회 26_11_24.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/28094.jpg",
-		"name": "엄지의 제왕 제448회 26/11/24",
-		"title": "엄지의 제왕 제448회 26/11/24",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/엄지의 제왕_제448회 26_11_24.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/50362.jpg",
-		"name": "몸신의 탄생 제110회 26/11/24",
-		"title": "몸신의 탄생 제110회 26/11/24",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/몸신의 탄생_제110회 26_11_24.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/50358.jpg",
 		"name": "ENA 케이팝업 차트쇼 제26회 26/11/24",
 		"title": "ENA 케이팝업 차트쇼 제26회 26/11/24",
 		"uris": [
 			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/ENA 케이팝업 차트쇼_제26회 26_11_24.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/51446.jpg",
-		"name": "히든에이지: 시간도둑을 찾아라 제31회 26/11/24",
-		"title": "히든에이지: 시간도둑을 찾아라 제31회 26/11/24",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/히든에이지_ 시간도둑을 찾아라_제31회 26_11_24.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -3591,11 +3889,131 @@
 	},
 	{
 		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52242.jpg",
-		"name": "영민씨와 대단한 친구들 시즌2 제6회 26/11/21",
-		"title": "영민씨와 대단한 친구들 시즌2 제6회 26/11/21",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52237.jpg",
+		"name": "미스틱 제2회 26/11/25",
+		"title": "미스틱 제2회 26/11/25",
 		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/영민씨와 대단한 친구들 시즌2_제6회 26_11_21.m3u8"
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/미스틱_제2회 26_11_25.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52232.jpg",
+		"name": "연애기숙학교 2기 돌싱N모솔 제4회 26/11/25",
+		"title": "연애기숙학교 2기 돌싱N모솔 제4회 26/11/25",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/연애기숙학교 2기 돌싱N모솔_제4회 26_11_25.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/38433.jpg",
+		"name": "동상이몽 2 - 너는 내 운명 제468회 26/11/25",
+		"title": "동상이몽 2 - 너는 내 운명 제468회 26/11/25",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/동상이몽 2 - 너는 내 운명_제468회 26_11_25.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/51986.jpg",
+		"name": "천만기인쇼 최종회 26/12/02",
+		"title": "천만기인쇼 최종회 26/12/02",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/천만기인쇼_최종회 26_12_02.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/49287.jpg",
+		"name": "틈만나면, 제67회 26/11/24",
+		"title": "틈만나면, 제67회 26/11/24",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/틈만나면,_제67회 26_11_24.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/51860.jpg",
+		"name": "전설의 사내 제17회 26/11/05",
+		"title": "전설의 사내 제17회 26/11/05",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/전설의 사내_제17회 26_11_05.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/41479.jpg",
+		"name": "옥탑방의 문제아들 제335회 26/11/24",
+		"title": "옥탑방의 문제아들 제335회 26/11/24",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/옥탑방의 문제아들_제335회 26_11_24.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/51446.jpg",
+		"name": "히든에이지: 시간도둑을 찾아라 제31회 26/11/24",
+		"title": "히든에이지: 시간도둑을 찾아라 제31회 26/11/24",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/히든에이지_ 시간도둑을 찾아라_제31회 26_11_24.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/28094.jpg",
+		"name": "엄지의 제왕 제448회 26/11/24",
+		"title": "엄지의 제왕 제448회 26/11/24",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/엄지의 제왕_제448회 26_11_24.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/50362.jpg",
+		"name": "몸신의 탄생 제110회 26/11/24",
+		"title": "몸신의 탄생 제110회 26/11/24",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/몸신의 탄생_제110회 26_11_24.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/51313.jpg",
+		"name": "이호선 상담소 제42회 26/11/24",
+		"title": "이호선 상담소 제42회 26/11/24",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/이호선 상담소_제42회 26_11_24.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -4515,35 +4933,11 @@
 	},
 	{
 		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52237.jpg",
-		"name": "미스틱 제1회 26/11/17",
-		"title": "미스틱 제1회 26/11/17",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/미스틱_제1회 26_11_17.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/52272.jpg",
 		"name": "데블스 플랜: 데드 어게인 제13회 26/11/24",
 		"title": "데블스 플랜: 데드 어게인 제13회 26/11/24",
 		"uris": [
 			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/데블스 플랜_ 데드 어게인_제13회 26_11_24.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/49287.jpg",
-		"name": "틈만나면, 제66회 26/11/17",
-		"title": "틈만나면, 제66회 26/11/17",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/틈만나면,_제66회 26_11_17.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -4563,107 +4957,11 @@
 	},
 	{
 		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52232.jpg",
-		"name": "연애기숙학교 2기 돌싱N모솔 제3회 26/11/18",
-		"title": "연애기숙학교 2기 돌싱N모솔 제3회 26/11/18",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/연애기숙학교 2기 돌싱N모솔_제3회 26_11_18.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/51986.jpg",
-		"name": "천만기인쇼 제10회 26/11/25",
-		"title": "천만기인쇼 제10회 26/11/25",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/천만기인쇼_제10회 26_11_25.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/38433.jpg",
-		"name": "동상이몽 2 - 너는 내 운명 제467회 26/11/18",
-		"title": "동상이몽 2 - 너는 내 운명 제467회 26/11/18",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/동상이몽 2 - 너는 내 운명_제467회 26_11_18.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/51313.jpg",
-		"name": "이호선 상담소 제41회 26/11/17",
-		"title": "이호선 상담소 제41회 26/11/17",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/이호선 상담소_제41회 26_11_17.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/41479.jpg",
-		"name": "옥탑방의 문제아들 제334회 26/11/17",
-		"title": "옥탑방의 문제아들 제334회 26/11/17",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/옥탑방의 문제아들_제334회 26_11_17.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/28094.jpg",
-		"name": "엄지의 제왕 제447회 26/11/17",
-		"title": "엄지의 제왕 제447회 26/11/17",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/엄지의 제왕_제447회 26_11_17.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/50362.jpg",
-		"name": "몸신의 탄생 제109회 26/11/17",
-		"title": "몸신의 탄생 제109회 26/11/17",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/몸신의 탄생_제109회 26_11_17.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/50358.jpg",
 		"name": "ENA 케이팝업 차트쇼 제25회 26/10/27",
 		"title": "ENA 케이팝업 차트쇼 제25회 26/10/27",
 		"uris": [
 			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/ENA 케이팝업 차트쇼_제25회 26_10_27.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/51446.jpg",
-		"name": "히든에이지: 시간도둑을 찾아라 제30회 26/11/17",
-		"title": "히든에이지: 시간도둑을 찾아라 제30회 26/11/17",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/히든에이지_ 시간도둑을 찾아라_제30회 26_11_17.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -4700,18 +4998,6 @@
 		"title": "도라이버 시즌6 제15회 26/11/14",
 		"uris": [
 			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/도라이버 시즌6_제15회 26_11_14.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52242.jpg",
-		"name": "영민씨와 대단한 친구들 시즌2 제5회 26/11/14",
-		"title": "영민씨와 대단한 친구들 시즌2 제5회 26/11/14",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/영민씨와 대단한 친구들 시즌2_제5회 26_11_14.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"

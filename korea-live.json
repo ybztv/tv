@@ -1320,10 +1320,10 @@
 	{
 		"group": "드라마(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/52221.jpg",
-		"name": "뜨거운 안녕 제11회 26/12/17",
-		"title": "뜨거운 안녕 제11회 26/12/17",
+		"name": "뜨거운 안녕 최종회 26/12/18",
+		"title": "뜨거운 안녕 최종회 26/12/18",
 		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/뜨거운 안녕_제11회 26_12_17.m3u8"
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/뜨거운 안녕_최종회 26_12_18.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -1332,10 +1332,10 @@
 	{
 		"group": "드라마(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/52222.jpg",
-		"name": "보스의 노골적 취향 제11회 26/12/16",
-		"title": "보스의 노골적 취향 제11회 26/12/16",
+		"name": "보스의 노골적 취향 최종회 26/12/17",
+		"title": "보스의 노골적 취향 최종회 26/12/17",
 		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/보스의 노골적 취향_제11회 26_12_16.m3u8"
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/보스의 노골적 취향_최종회 26_12_17.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -1344,46 +1344,10 @@
 	{
 		"group": "드라마(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/52225.jpg",
-		"name": "KBS 드라마스페셜 2026 사운드:트랙 제8회 26/12/16",
-		"title": "KBS 드라마스페셜 2026 사운드:트랙 제8회 26/12/16",
+		"name": "KBS 드라마스페셜 2026 사운드:트랙 최종회 26/12/16",
+		"title": "KBS 드라마스페셜 2026 사운드:트랙 최종회 26/12/16",
 		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/KBS 드라마스페셜 2026 사운드_트랙_제8회 26_12_16.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52314.jpg",
-		"name": "나인 투 식스 제7회 26/12/16",
-		"title": "나인 투 식스 제7회 26/12/16",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/나인 투 식스_제7회 26_12_16.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52003.jpg",
-		"name": "엄마가 미쳤어요 제57회 26/12/16",
-		"title": "엄마가 미쳤어요 제57회 26/12/16",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/엄마가 미쳤어요_제57회 26_12_16.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/51899.jpg",
-		"name": "욕망의 덫 제80회 26/12/16",
-		"title": "욕망의 덫 제80회 26/12/16",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/욕망의 덫_제80회 26_12_16.m3u8"
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/KBS 드라마스페셜 2026 사운드_트랙_최종회 26_12_16.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -1392,10 +1356,46 @@
 	{
 		"group": "드라마(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/51816.jpg",
-		"name": "가족관계증명서 제102회 26/12/16",
-		"title": "가족관계증명서 제102회 26/12/16",
+		"name": "가족관계증명서 제103회 26/12/17",
+		"title": "가족관계증명서 제103회 26/12/17",
 		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/가족관계증명서_제102회 26_12_16.m3u8"
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/가족관계증명서_제103회 26_12_17.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/51899.jpg",
+		"name": "욕망의 덫 제81회 26/12/17",
+		"title": "욕망의 덫 제81회 26/12/17",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/욕망의 덫_제81회 26_12_17.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52003.jpg",
+		"name": "엄마가 미쳤어요 제58회 26/12/17",
+		"title": "엄마가 미쳤어요 제58회 26/12/17",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/엄마가 미쳤어요_제58회 26_12_17.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52314.jpg",
+		"name": "나인 투 식스 제8회 26/12/17",
+		"title": "나인 투 식스 제8회 26/12/17",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/나인 투 식스_제8회 26_12_17.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -1920,10 +1920,10 @@
 	{
 		"group": "드라마(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/52221.jpg",
-		"name": "뜨거운 안녕 제10회 26/12/11",
-		"title": "뜨거운 안녕 제10회 26/12/11",
+		"name": "뜨거운 안녕 제11회 26/12/17",
+		"title": "뜨거운 안녕 제11회 26/12/17",
 		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/뜨거운 안녕_제10회 26_12_11.m3u8"
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/뜨거운 안녕_제11회 26_12_17.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -1932,10 +1932,10 @@
 	{
 		"group": "드라마(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/52222.jpg",
-		"name": "보스의 노골적 취향 제10회 26/12/10",
-		"title": "보스의 노골적 취향 제10회 26/12/10",
+		"name": "보스의 노골적 취향 제11회 26/12/16",
+		"title": "보스의 노골적 취향 제11회 26/12/16",
 		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/보스의 노골적 취향_제10회 26_12_10.m3u8"
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/보스의 노골적 취향_제11회 26_12_16.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -1944,46 +1944,10 @@
 	{
 		"group": "드라마(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/52225.jpg",
-		"name": "KBS 드라마스페셜 2026 사운드:트랙 제7회 26/12/10",
-		"title": "KBS 드라마스페셜 2026 사운드:트랙 제7회 26/12/10",
+		"name": "KBS 드라마스페셜 2026 사운드:트랙 제8회 26/12/16",
+		"title": "KBS 드라마스페셜 2026 사운드:트랙 제8회 26/12/16",
 		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/KBS 드라마스페셜 2026 사운드_트랙_제7회 26_12_10.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52314.jpg",
-		"name": "나인 투 식스 제6회 26/12/10",
-		"title": "나인 투 식스 제6회 26/12/10",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/나인 투 식스_제6회 26_12_10.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52003.jpg",
-		"name": "엄마가 미쳤어요 제56회 26/12/15",
-		"title": "엄마가 미쳤어요 제56회 26/12/15",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/엄마가 미쳤어요_제56회 26_12_15.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/51899.jpg",
-		"name": "욕망의 덫 제79회 26/12/15",
-		"title": "욕망의 덫 제79회 26/12/15",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/욕망의 덫_제79회 26_12_15.m3u8"
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/KBS 드라마스페셜 2026 사운드_트랙_제8회 26_12_16.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -1992,10 +1956,46 @@
 	{
 		"group": "드라마(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/51816.jpg",
-		"name": "가족관계증명서 제101회 26/12/15",
-		"title": "가족관계증명서 제101회 26/12/15",
+		"name": "가족관계증명서 제102회 26/12/16",
+		"title": "가족관계증명서 제102회 26/12/16",
 		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/가족관계증명서_제101회 26_12_15.m3u8"
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/가족관계증명서_제102회 26_12_16.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/51899.jpg",
+		"name": "욕망의 덫 제80회 26/12/16",
+		"title": "욕망의 덫 제80회 26/12/16",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/욕망의 덫_제80회 26_12_16.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52003.jpg",
+		"name": "엄마가 미쳤어요 제57회 26/12/16",
+		"title": "엄마가 미쳤어요 제57회 26/12/16",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/엄마가 미쳤어요_제57회 26_12_16.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52314.jpg",
+		"name": "나인 투 식스 제7회 26/12/16",
+		"title": "나인 투 식스 제7회 26/12/16",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/나인 투 식스_제7회 26_12_16.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -2500,6 +2500,78 @@
 		"title": "유부녀 킬러 제13회 26/09/11",
 		"uris": [
 			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/유부녀 킬러_제13회 26_09_11.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52437.jpg",
+		"name": "끼리끼리2 제1회 26/12/17",
+		"title": "끼리끼리2 제1회 26/12/17",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/끼리끼리2_제1회 26_12_17.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52106.jpg",
+		"name": "티처스3 : 재수전쟁 제10회 26/12/18",
+		"title": "티처스3 : 재수전쟁 제10회 26/12/18",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/티처스3 _ 재수전쟁_제10회 26_12_18.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/42092.jpg",
+		"name": "구해줘! 홈즈 제384회 26/12/18",
+		"title": "구해줘! 홈즈 제384회 26/12/18",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/구해줘! 홈즈_제384회 26_12_18.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/49668.jpg",
+		"name": "이혼숙려캠프 제113회 26/12/18",
+		"title": "이혼숙려캠프 제113회 26/12/18",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/이혼숙려캠프_제113회 26_12_18.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/45578.jpg",
+		"name": "꼬리에 꼬리를 무는 이야기 시즌3 제253회 26/12/18",
+		"title": "꼬리에 꼬리를 무는 이야기 시즌3 제253회 26/12/18",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/꼬리에 꼬리를 무는 이야기 시즌3_제253회 26_12_18.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52240.jpg",
+		"name": "무쇠소녀단3 제4회 26/12/17",
+		"title": "무쇠소녀단3 제4회 26/12/17",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/무쇠소녀단3_제4회 26_12_17.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -3347,30 +3419,6 @@
 	},
 	{
 		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/45578.jpg",
-		"name": "꼬리에 꼬리를 무는 이야기 시즌3 제252회 26/12/11",
-		"title": "꼬리에 꼬리를 무는 이야기 시즌3 제252회 26/12/11",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/꼬리에 꼬리를 무는 이야기 시즌3_제252회 26_12_11.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52106.jpg",
-		"name": "티처스3 : 재수전쟁 제9회 26/12/11",
-		"title": "티처스3 : 재수전쟁 제9회 26/12/11",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/티처스3 _ 재수전쟁_제9회 26_12_11.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/51690.jpg",
 		"name": "미스트롯 포유 제27회 26/12/04",
 		"title": "미스트롯 포유 제27회 26/12/04",
@@ -3659,11 +3707,11 @@
 	},
 	{
 		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52361.jpg",
-		"name": "2026 천하장사 씨름대축제 금강장사 26/12/05",
-		"title": "2026 천하장사 씨름대축제 금강장사 26/12/05",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52106.jpg",
+		"name": "티처스3 : 재수전쟁 제9회 26/12/11",
+		"title": "티처스3 : 재수전쟁 제9회 26/12/11",
 		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/2026 천하장사 씨름대축제_금강장사 26_12_05.m3u8"
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/티처스3 _ 재수전쟁_제9회 26_12_11.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -3671,11 +3719,11 @@
 	},
 	{
 		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/51220.jpg",
-		"name": "금타는 금요일 제47회 26/11/28",
-		"title": "금타는 금요일 제47회 26/11/28",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/42092.jpg",
+		"name": "구해줘! 홈즈 제383회 26/12/11",
+		"title": "구해줘! 홈즈 제383회 26/12/11",
 		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/금타는 금요일_제47회 26_11_28.m3u8"
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/구해줘! 홈즈_제383회 26_12_11.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -3683,11 +3731,11 @@
 	},
 	{
 		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/43990.jpg",
-		"name": "비긴어게인 오픈마이크 제50회 26/12/04",
-		"title": "비긴어게인 오픈마이크 제50회 26/12/04",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/49668.jpg",
+		"name": "이혼숙려캠프 제112회 26/12/11",
+		"title": "이혼숙려캠프 제112회 26/12/11",
 		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/비긴어게인 오픈마이크_제50회 26_12_04.m3u8"
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/이혼숙려캠프_제112회 26_12_11.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -3695,11 +3743,23 @@
 	},
 	{
 		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/42935.jpg",
-		"name": "이십세기 힛-트쏭 제342회 26/12/04",
-		"title": "이십세기 힛-트쏭 제342회 26/12/04",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/45578.jpg",
+		"name": "꼬리에 꼬리를 무는 이야기 시즌3 제252회 26/12/11",
+		"title": "꼬리에 꼬리를 무는 이야기 시즌3 제252회 26/12/11",
 		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/이십세기 힛-트쏭_제342회 26_12_04.m3u8"
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/꼬리에 꼬리를 무는 이야기 시즌3_제252회 26_12_11.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52240.jpg",
+		"name": "무쇠소녀단3 제3회 26/12/10",
+		"title": "무쇠소녀단3 제3회 26/12/10",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/무쇠소녀단3_제3회 26_12_10.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -4487,30 +4547,6 @@
 	},
 	{
 		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/45578.jpg",
-		"name": "꼬리에 꼬리를 무는 이야기 시즌3 제251회 26/12/04",
-		"title": "꼬리에 꼬리를 무는 이야기 시즌3 제251회 26/12/04",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/꼬리에 꼬리를 무는 이야기 시즌3_제251회 26_12_04.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52106.jpg",
-		"name": "티처스3 : 재수전쟁 제8회 26/12/03",
-		"title": "티처스3 : 재수전쟁 제8회 26/12/03",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/티처스3 _ 재수전쟁_제8회 26_12_03.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/51690.jpg",
 		"name": "미스트롯 포유 제26회 26/11/20",
 		"title": "미스트롯 포유 제26회 26/11/20",
@@ -4774,36 +4810,24 @@
 		}
 	},
 	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/51220.jpg",
-		"name": "금타는 금요일 제46회 26/11/21",
-		"title": "금타는 금요일 제46회 26/11/21",
+		"group": "영화",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52415.jpg",
+		"name": "여전히 찬란하게 본편",
+		"title": "여전히 찬란하게 본편",
 		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/금타는 금요일_제46회 26_11_21.m3u8"
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/여전히 찬란하게_본편.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
 		}
 	},
 	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/43990.jpg",
-		"name": "비긴어게인 오픈마이크 제49회 26/11/07",
-		"title": "비긴어게인 오픈마이크 제49회 26/11/07",
+		"group": "영화",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52416.jpg",
+		"name": "미하엘 콜하스의 선택 본편",
+		"title": "미하엘 콜하스의 선택 본편",
 		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/비긴어게인 오픈마이크_제49회 26_11_07.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/42935.jpg",
-		"name": "이십세기 힛-트쏭 제341회 26/11/27",
-		"title": "이십세기 힛-트쏭 제341회 26/11/27",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/이십세기 힛-트쏭_제341회 26_11_27.m3u8"
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/미하엘 콜하스의 선택_본편.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -5980,18 +6004,6 @@
 		"title": "블랙 하이웨이 본편",
 		"uris": [
 			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/블랙 하이웨이_본편.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "영화",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52013.jpg",
-		"name": "모아나 본편",
-		"title": "모아나 본편",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/모아나_본편.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"

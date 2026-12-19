@@ -1319,6 +1319,54 @@
 	},
 	{
 		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52316.jpg",
+		"name": "신의 구슬 제5회 26/12/20",
+		"title": "신의 구슬 제5회 26/12/20",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/신의 구슬_제5회 26_12_20.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52226.jpg",
+		"name": "굿파트너2 제10회 26/12/19",
+		"title": "굿파트너2 제10회 26/12/19",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/굿파트너2_제10회 26_12_19.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52223.jpg",
+		"name": "문무 제11회 26/12/12",
+		"title": "문무 제11회 26/12/12",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/문무_제11회 26_12_12.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52315.jpg",
+		"name": "기프트 제5회 26/12/19",
+		"title": "기프트 제5회 26/12/19",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/기프트_제5회 26_12_19.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/51865.jpg",
 		"name": "사랑이 온다 제40회 26/12/19",
 		"title": "사랑이 온다 제40회 26/12/19",
@@ -1336,18 +1384,6 @@
 		"title": "천천히 강렬하게 제15회 26/12/18",
 		"uris": [
 			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/천천히 강렬하게_제15회 26_12_18.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52226.jpg",
-		"name": "굿파트너2 제9회 26/12/18",
-		"title": "굿파트너2 제9회 26/12/18",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/굿파트너2_제9회 26_12_18.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -1492,42 +1528,6 @@
 		"title": "밑도 끝도 없이, 너다 최종회 26/12/13",
 		"uris": [
 			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/밑도 끝도 없이, 너다_최종회 26_12_13.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52316.jpg",
-		"name": "신의 구슬 제4회 26/12/14",
-		"title": "신의 구슬 제4회 26/12/14",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/신의 구슬_제4회 26_12_14.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52223.jpg",
-		"name": "문무 제11회 26/12/12",
-		"title": "문무 제11회 26/12/12",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/문무_제11회 26_12_12.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52315.jpg",
-		"name": "기프트 제4회 26/12/13",
-		"title": "기프트 제4회 26/12/13",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/기프트_제4회 26_12_13.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -1919,6 +1919,54 @@
 	},
 	{
 		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52316.jpg",
+		"name": "신의 구슬 제4회 26/12/14",
+		"title": "신의 구슬 제4회 26/12/14",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/신의 구슬_제4회 26_12_14.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52226.jpg",
+		"name": "굿파트너2 제9회 26/12/18",
+		"title": "굿파트너2 제9회 26/12/18",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/굿파트너2_제9회 26_12_18.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52223.jpg",
+		"name": "문무 제11회 26/12/19",
+		"title": "문무 제11회 26/12/19",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/문무_제11회 26_12_19.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52315.jpg",
+		"name": "기프트 제4회 26/12/13",
+		"title": "기프트 제4회 26/12/13",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/기프트_제4회 26_12_13.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "드라마(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/51865.jpg",
 		"name": "사랑이 온다 제39회 26/12/13",
 		"title": "사랑이 온다 제39회 26/12/13",
@@ -1936,18 +1984,6 @@
 		"title": "천천히 강렬하게 제14회 26/12/18",
 		"uris": [
 			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/천천히 강렬하게_제14회 26_12_18.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52226.jpg",
-		"name": "굿파트너2 제8회 26/12/12",
-		"title": "굿파트너2 제8회 26/12/12",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/굿파트너2_제8회 26_12_12.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -2092,42 +2128,6 @@
 		"title": "밑도 끝도 없이, 너다 제15회 26/12/13",
 		"uris": [
 			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/밑도 끝도 없이, 너다_제15회 26_12_13.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52316.jpg",
-		"name": "신의 구슬 제3회 26/12/13",
-		"title": "신의 구슬 제3회 26/12/13",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/신의 구슬_제3회 26_12_13.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52223.jpg",
-		"name": "문무 제10회 26/12/13",
-		"title": "문무 제10회 26/12/13",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/문무_제10회 26_12_13.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "드라마(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52315.jpg",
-		"name": "기프트 제3회 26/12/12",
-		"title": "기프트 제3회 26/12/12",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/기프트_제3회 26_12_12.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -2500,6 +2500,150 @@
 		"title": "유부녀 킬러 제13회 26/09/11",
 		"uris": [
 			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/유부녀 킬러_제13회 26_09_11.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52230.jpg",
+		"name": "언포게터블 듀엣2 제8회 26/12/19",
+		"title": "언포게터블 듀엣2 제8회 26/12/19",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/언포게터블 듀엣2_제8회 26_12_19.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52444.jpg",
+		"name": "셰프들의 겨울방학 제1회 26/12/20",
+		"title": "셰프들의 겨울방학 제1회 26/12/20",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/셰프들의 겨울방학_제1회 26_12_20.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/37682.jpg",
+		"name": "살림하는 남자들 시즌2 제442회 26/12/20",
+		"title": "살림하는 남자들 시즌2 제442회 26/12/20",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/살림하는 남자들 시즌2_제442회 26_12_20.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/50482.jpg",
+		"name": "속풀이쇼 동치미 제88회 26/12/20",
+		"title": "속풀이쇼 동치미 제88회 26/12/20",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/속풀이쇼 동치미_제88회 26_12_20.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52163.jpg",
+		"name": "지구마불 세계여행4 제9회 26/12/19",
+		"title": "지구마불 세계여행4 제9회 26/12/19",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/지구마불 세계여행4_제9회 26_12_19.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/28083.jpg",
+		"name": "강적들 제444회 26/12/19",
+		"title": "강적들 제444회 26/12/19",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/강적들_제444회 26_12_19.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/46068.jpg",
+		"name": "아는 형님 제246회 26/12/19",
+		"title": "아는 형님 제246회 26/12/19",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/아는 형님_제246회 26_12_19.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52229.jpg",
+		"name": "니가 내라 독박투어 제8회 26/12/19",
+		"title": "니가 내라 독박투어 제8회 26/12/19",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/니가 내라 독박투어_제8회 26_12_19.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/44738.jpg",
+		"name": "차트를 달리는 남자 제235회 25/12/20",
+		"title": "차트를 달리는 남자 제235회 25/12/20",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/차트를 달리는 남자_제235회 25_12_20.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52322.jpg",
+		"name": "스파크업:모두의 에너지 제3회 26/12/19",
+		"title": "스파크업:모두의 에너지 제3회 26/12/19",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/스파크업_모두의 에너지_제3회 26_12_19.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/49454.jpg",
+		"name": "강철지구 제107회 26/12/19",
+		"title": "강철지구 제107회 26/12/19",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/강철지구_제107회 26_12_19.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/42290.jpg",
+		"name": "놀면 뭐하니? 제371회 26/12/19",
+		"title": "놀면 뭐하니? 제371회 26/12/19",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/놀면 뭐하니__제371회 26_12_19.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -3515,18 +3659,6 @@
 	},
 	{
 		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/50482.jpg",
-		"name": "속풀이쇼 동치미 제87회 26/12/13",
-		"title": "속풀이쇼 동치미 제87회 26/12/13",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/속풀이쇼 동치미_제87회 26_12_13.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/39834.jpg",
 		"name": "전지적 참견 시점 제431회 26/12/13",
 		"title": "전지적 참견 시점 제431회 26/12/13",
@@ -3539,11 +3671,71 @@
 	},
 	{
 		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/51690.jpg",
+		"name": "미스트롯 포유 제27회 26/12/04",
+		"title": "미스트롯 포유 제27회 26/12/04",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/미스트롯 포유_제27회 26_12_04.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/51985.jpg",
+		"name": "직장인들 시즌3 제9회",
+		"title": "직장인들 시즌3 제9회",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/직장인들 시즌3_제9회.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/51487.jpg",
+		"name": "용감한 형사들 5 제33회 26/12/11",
+		"title": "용감한 형사들 5 제33회 26/12/11",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/용감한 형사들 5_제33회 26_12_11.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52230.jpg",
+		"name": "언포게터블 듀엣2 제7회 26/12/12",
+		"title": "언포게터블 듀엣2 제7회 26/12/12",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/언포게터블 듀엣2_제7회 26_12_12.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/37682.jpg",
 		"name": "살림하는 남자들 시즌2 제441회 26/12/13",
 		"title": "살림하는 남자들 시즌2 제441회 26/12/13",
 		"uris": [
 			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/살림하는 남자들 시즌2_제441회 26_12_13.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/50482.jpg",
+		"name": "속풀이쇼 동치미 제87회 26/12/13",
+		"title": "속풀이쇼 동치미 제87회 26/12/13",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/속풀이쇼 동치미_제87회 26_12_13.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -3599,11 +3791,23 @@
 	},
 	{
 		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52230.jpg",
-		"name": "언포게터블 듀엣2 제7회 26/12/12",
-		"title": "언포게터블 듀엣2 제7회 26/12/12",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/44738.jpg",
+		"name": "차트를 달리는 남자 제234회 25/12/13",
+		"title": "차트를 달리는 남자 제234회 25/12/13",
 		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/언포게터블 듀엣2_제7회 26_12_12.m3u8"
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/차트를 달리는 남자_제234회 25_12_13.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52322.jpg",
+		"name": "스파크업:모두의 에너지 제2회 26/12/12",
+		"title": "스파크업:모두의 에너지 제2회 26/12/12",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/스파크업_모두의 에너지_제2회 26_12_12.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -3623,83 +3827,11 @@
 	},
 	{
 		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/51690.jpg",
-		"name": "미스트롯 포유 제27회 26/12/04",
-		"title": "미스트롯 포유 제27회 26/12/04",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/42290.jpg",
+		"name": "놀면 뭐하니? 제370회 26/12/12",
+		"title": "놀면 뭐하니? 제370회 26/12/12",
 		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/미스트롯 포유_제27회 26_12_04.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/51985.jpg",
-		"name": "직장인들 시즌3 제9회",
-		"title": "직장인들 시즌3 제9회",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/직장인들 시즌3_제9회.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/51487.jpg",
-		"name": "용감한 형사들 5 제33회 26/12/11",
-		"title": "용감한 형사들 5 제33회 26/12/11",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/용감한 형사들 5_제33회 26_12_11.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/51813.jpg",
-		"name": "전현무계획4 제24회 26/12/11",
-		"title": "전현무계획4 제24회 26/12/11",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/전현무계획4_제24회 26_12_11.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52309.jpg",
-		"name": "깡촌캉스2 제4회 26/12/12",
-		"title": "깡촌캉스2 제4회 26/12/12",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/깡촌캉스2_제4회 26_12_12.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/44738.jpg",
-		"name": "차트를 달리는 남자 제235회 25/12/20",
-		"title": "차트를 달리는 남자 제235회 25/12/20",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/차트를 달리는 남자_제235회 25_12_20.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52322.jpg",
-		"name": "스파크업:모두의 에너지 제2회 26/12/12",
-		"title": "스파크업:모두의 에너지 제2회 26/12/12",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/스파크업_모두의 에너지_제2회 26_12_12.m3u8"
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/놀면 뭐하니__제370회 26_12_12.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -4595,107 +4727,11 @@
 	},
 	{
 		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/50482.jpg",
-		"name": "속풀이쇼 동치미 제86회 26/12/06",
-		"title": "속풀이쇼 동치미 제86회 26/12/06",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/속풀이쇼 동치미_제86회 26_12_06.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/39834.jpg",
 		"name": "전지적 참견 시점 제430회 26/12/06",
 		"title": "전지적 참견 시점 제430회 26/12/06",
 		"uris": [
 			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/전지적 참견 시점_제430회 26_12_06.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/37682.jpg",
-		"name": "살림하는 남자들 시즌2 제440회 26/12/06",
-		"title": "살림하는 남자들 시즌2 제440회 26/12/06",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/살림하는 남자들 시즌2_제440회 26_12_06.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52163.jpg",
-		"name": "지구마불 세계여행4 제7회 26/12/05",
-		"title": "지구마불 세계여행4 제7회 26/12/05",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/지구마불 세계여행4_제7회 26_12_05.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/28083.jpg",
-		"name": "강적들 제442회 26/12/05",
-		"title": "강적들 제442회 26/12/05",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/강적들_제442회 26_12_05.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/46068.jpg",
-		"name": "아는 형님 제244회 26/12/05",
-		"title": "아는 형님 제244회 26/12/05",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/아는 형님_제244회 26_12_05.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52229.jpg",
-		"name": "니가 내라 독박투어 제6회 26/12/05",
-		"title": "니가 내라 독박투어 제6회 26/12/05",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/니가 내라 독박투어_제6회 26_12_05.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52230.jpg",
-		"name": "언포게터블 듀엣2 제6회 26/12/05",
-		"title": "언포게터블 듀엣2 제6회 26/12/05",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/언포게터블 듀엣2_제6회 26_12_05.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/49454.jpg",
-		"name": "강철지구 제105회 26/12/05",
-		"title": "강철지구 제105회 26/12/05",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/강철지구_제105회 26_12_05.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
@@ -4732,54 +4768,6 @@
 		"title": "용감한 형사들 5 제32회 26/12/04",
 		"uris": [
 			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/용감한 형사들 5_제32회 26_12_04.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/51813.jpg",
-		"name": "전현무계획4 제23회 26/12/04",
-		"title": "전현무계획4 제23회 26/12/04",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/전현무계획4_제23회 26_12_04.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52309.jpg",
-		"name": "깡촌캉스2 제3회 26/12/05",
-		"title": "깡촌캉스2 제3회 26/12/05",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/깡촌캉스2_제3회 26_12_05.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/44738.jpg",
-		"name": "차트를 달리는 남자 제234회 25/12/13",
-		"title": "차트를 달리는 남자 제234회 25/12/13",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/차트를 달리는 남자_제234회 25_12_13.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52322.jpg",
-		"name": "스파크업:모두의 에너지 제1회 26/12/05",
-		"title": "스파크업:모두의 에너지 제1회 26/12/05",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/스파크업_모두의 에너지_제1회 26_12_05.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"

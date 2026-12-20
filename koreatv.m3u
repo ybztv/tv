@@ -1,52 +1,52 @@
 #EXTM3U url-tvg="https://kenpark76.github.io/koreatvEPG.xml" x-tvg-url="https://kenpark76.github.io/koreatvEPG.xml"
-#EXTINF:-1 tvg-id="814574.naver" tvg-name="KBS1" tvg-logo="https://backup.760515.xyz/logo/KBS1.png" group-title="한국-지상파",KBS1
+#EXTINF:-1 tvg-id="814574.naver" tvg-name="KBS1" tvg-logo="https://test.760515.xyz/logo/KBS1.png" group-title="한국-지상파",KBS1
 https://backup.760515.xyz/playlist/KBS1-playlist.m3u8
-#EXTINF:-1 tvg-id="814582.naver" tvg-name="KBS2" tvg-logo="https://backup.760515.xyz/logo/KBS2.png" group-title="한국-지상파",KBS2
+#EXTINF:-1 tvg-id="814582.naver" tvg-name="KBS2" tvg-logo="https://test.760515.xyz/logo/KBS2.png" group-title="한국-지상파",KBS2
 https://backup.760515.xyz/playlist/KBS2-playlist.m3u8
-#EXTINF:-1 tvg-name="KBS드라마" tvg-logo="https://backup.760515.xyz/logo/KBS드라마.png" group-title="한국-지상파",KBS드라마
-https://kbsndrama.gscdn.kbs.co.kr/kbsndrama-01/kbsndrama-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNuZHJhbWEuZ3NjZG4ua2JzLmNvLmtyL2tic25kcmFtYS0wMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk3ODk3NjExfX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=eQHS99Iu-D76sjFRtA1r-CssF-pX0Y7dtY4qMxqJIhszE6WYBGL44rcFur1rvYw-1~Pao77wkk-IdYss5PUosJnHdqzlVJBDkYt3TjxHNZ-GxuljzLxOy4I0CCH3COjLlkFZBJX52I0JOj6lw3w45VXPUhp1XQl2KrKPppNTpHO~0pY5LZzaOkcAoMb80C8Ex3Y5RwTcJQuAONmk~MhCjkibD~ndFjQozDPwXmFHWb-PcF25XOK-dT2sH48oPgrF7XikjCNen-TkSWPSoWDV-3E6rLnVzvr9Stp-tgbICUjKiwzAijfKVdApXUDg3uMfU9dVDXGPx1u-0RuYmtbMeg__
-#EXTINF:-1 tvg-name="KBS조이" tvg-logo="https://backup.760515.xyz/logo/KBS조이.png" group-title="한국-지상파",KBS조이
-https://kbsnjoy.gscdn.kbs.co.kr/kbsnjoy-02/kbsnjoy-02_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNuam95LmdzY2RuLmticy5jby5rci9rYnNuam95LTAyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTc4OTc1NjJ9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=RUMex-kEf1~9d91R53twD6X6R1UKeE~-aF4cQQcDZuwSiXRRddLFdPhTch8OWdMYeEXAy~fB5FFl8OxZ4TiS1ITu3OON2gzPt~Cqwy8TCX~V~hMQdHy~Bzp~8s~T~B6oaeBumLXUIPz8q-Or2nwmtJgP4Xk4rWUpbX3Z1eQORXE05FTdNz~PfW6H88wJpoKvwaY9n0JU3KhE3yX6IC6hlZUh7lLTOw84YOwJDSnwRNq-OYbC~ypAQorPnuZaHkHyythDFfFN9CaBe51rouv1GU-7dLvOq7kjCE0QCjoZc00ahRbvjpJUELezFWeBpOVMdtsG24GQZaGh1RY4wN5Low__
-#EXTINF:-1 tvg-name="KBS키즈" tvg-logo="https://backup.760515.xyz/logo/KBS키즈.png" group-title="한국-지상파",KBS키즈
-https://kbsnkids.gscdn.kbs.co.kr/kbsnkids-01/kbsnkids-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNua2lkcy5nc2Nkbi5rYnMuY28ua3Iva2JzbmtpZHMtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzg5NzU2NX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=a1IKhWxAsU0KquHJQB7aBAxdJELBsSkUO-oIyAwEtXxuS6lYnIz69PWKR3fG3iiJCU8~DtUgQBSbVJ5GSYX8cim-Ih7fRqr3KHPmYBgBy6v5S9N4SysfVrv9EbShaidsLT3b6mVY9d2g4h9i18yuHNRmqZoZx8Zgv2I7OH8cnZfPIYnGEJQG5Oi36V~r1DBeskvlJbdN~Dw2HYJCq2T1dcWw3Ksu0tko-MLp9IvuHj0gZteZbUQeaqkpPBPcQ98LUABv7nyyC3taVzWMLB64YrARsx-bMF8DcwomS8LoVRDbWEWwqHBMWoOVkkSI6-lhlJT3ouumbJOF82JZHgGK0g__
-#EXTINF:-1 tvg-id="814942.naver" tvg-name="KBS LIFE" tvg-logo="https://backup.760515.xyz/logo/KBS LIFE.png" group-title="한국-지상파",KBS LIFE
-https://kbsnlife.gscdn.kbs.co.kr/kbsnlife-01/kbsnlife-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNubGlmZS5nc2Nkbi5rYnMuY28ua3Iva2JzbmxpZmUtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzg5NzU3NX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=RM6SXMdHozomhU0qm8P3-A6iEaAi0siZiqoNtOEAse6nqH0wnU1KryfR2o6FnrnV9diFU1GZHT0lg80ZOY0ny39l27Jl9lFsFB0xUds3C4MpGT1DYAPbZ0R5ePESimFSoTiDUDDIa8CsPlvZ0QT~2OABYdxmdJFFQy01iqyn16CCkGwmeHmmr0pR7moD27huDI-m8XLfk~gyHKWOqMhW1lTPvDcRgzp~atRJ5mxpXaHhpS1kHEWzBzSyFCjGdAgADwlU5T7Wm709QsOHQzoFhunDabvIRD42F0As1YsWrXH0YyYt0Xfx2jYYzrSjExduZBsXLRdl7uwuxhwx~Ujucg__
-#EXTINF:-1 tvg-id="815555.naver" tvg-name="KBS Story" tvg-logo="https://backup.760515.xyz/logo/KBS Story.png" group-title="한국-지상파",KBS Story
-https://kbsnw.gscdn.kbs.co.kr/kbsnw-01/kbsnw-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudy5nc2Nkbi5rYnMuY28ua3Iva2JzbnctMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzg5NzU3M319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=WqxK1Z6jR67yyk7iVBUUGWtlzdxlyJYFoiTmUxDLc8IGf9elDuuxu8sn3WQ-YXiujG1EJF-LAJSVeLRH0oH43QOFcuVTtSCeGxpGKEZVXXe55MVH45X7D9T7wIUvcIrv52dOrjiIbSPwdW4M2DshgARWnxev59U-JFQ9TBtRbrE7IFQ43Fm7YMjH0dIuhuW2ItxNyaCGEP66ZxHC8s1Gsg335cC2BkB-~fIAq7vJzRqd5EQfIj67FMD3VRrzuWRFWf6yTEpd-BmB7NAUsAs4~iqGtXj2yCp7HfXEc-LhIasXFL0dzJovXU1guI-SnDBLUREMfpVUibOc9SZALVTvzA__
-#EXTINF:-1 tvg-name="KBS WORLD" tvg-logo="https://backup.760515.xyz/logo/KBS WORLD.png" group-title="한국-지상파",KBS WORLD
-https://world.gscdn.kbs.co.kr/world-01/world-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly93b3JsZC5nc2Nkbi5rYnMuY28ua3Ivd29ybGQtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzg5NzU3N319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=CcCjDyjn2ain4f30yNamXhxknw5U2-XOJjt-2R44Zb8Nue-fpXAFSZjJ8YLYxRFsmXaCzfCGyvomOFPFxiV6wtCm4tVikWQURLmgsBaLIAVFRa7jZmlWOE6QLox3dMiy9fEZ5b0A6FNWWBw8xSlEtyg6wvFZIvLaFtmaRJgT0DEO4zJ7r2LGdgrRrqpXcae9pgE4ZazZyZhnx8V5bhynS8PLKQM~ROquA88iVeoLUyoh4PhFKG~SWvSZrTs3cgxlFHlaaJF1fBYirNOli-JyObe4knK~mcMLtCpN16yI6cSUqIpwszz0LprBkbXSZkDBlExnQgQhhxLcdO5irpkdpw__
-#EXTINF:-1 tvg-name="KBS뉴스" tvg-logo="https://backup.760515.xyz/logo/KBS뉴스.png" group-title="한국-지상파",KBS뉴스
-https://news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9uZXdzMjQuZ3NjZG4ua2JzLmNvLmtyL25ld3MyNC0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk3ODk3NTQ3fX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=i1reb~XHR6tQDItPKWdv9PhseEIKduS-H8nUkKbfADn31shHSl2xc4MZgqbmiQEYepynxYip9Ni42wRB9cqocuNLHNQQLpm83jhphUjSKC6bS8QZOlFu9FhAqMUA0gKg7mSxqJ-0~ZMzENQ4ZbW8OW0Y4pBMKqEpORJnQq8gzS6AK9dsBXJrpNxicUpOwTgQzR6aArerki645IRmuJN4RwaR1G9Q5MScdT6TQpzkvQ8hxzhYI7LI0yi4xYwLGlvdkEANSV3ugXw~AZqoNpwElNo5p4nYPkoSTCTDsbwo26quCgecfLPbp~WP1SSzauXGljcP8356zdGrmXSAQzG4YA__
-#EXTINF:-1 tvg-id="814592.naver" tvg-name="SBS" tvg-logo="https://backup.760515.xyz/logo/SBS.png" group-title="한국-지상파",SBS
-https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NTAwMDIsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImRlMTYzMmI5LWNiMGQtNDIyMC04NDcwLTA3MzE0ZTAwZDNjYSIsImlhdCI6MTc5Nzc0MjgwMn0.tOE0abMLgO11qWPBM6i0N3-KYHgA3ofkXo0ahSiUgl0
-#EXTINF:-1 tvg-name="SBS플러스" tvg-logo="https://backup.760515.xyz/logo/SBS플러스.png" group-title="한국-지상파",SBS플러스
-https://tvlive.sbs.co.kr/sbspluspc/sbsplus1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NTAwMDUsInBhdGgiOiIvc2JzcGx1czEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiIzZjc3NTUzNi1jMmRkLTQxOTYtYjljMC0yY2FlZGZkYjk0NWYiLCJpYXQiOjE3OTc3NDI4MDV9.AoSk5lJrRK9OoMDIGHFPVOB2Wy4byiHs8CHEYlST8MA
-#EXTINF:-1 tvg-name="SBS퍼니" tvg-logo="https://backup.760515.xyz/logo/SBS퍼니.png" group-title="한국-지상파",SBS퍼니
-https://tvlive.sbs.co.kr/sbsetvpc/sbsetv1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NTAwMTMsInBhdGgiOiIvc2JzZXR2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImYwNjE1OWE2LWU2YzItNDY1MC05ZjlkLTMwNDMwNWI0YWZiMSIsImlhdCI6MTc5Nzc0MjgxM30.QyV2Y6Y9L6tdmVU4rxqKrAhkKf-MW3SF3QtnQsWAxiY
-#EXTINF:-1 tvg-id="10252080.naver" tvg-name="SBS LIFE" tvg-logo="https://backup.760515.xyz/logo/SBS LIFE.png" group-title="한국-지상파",SBS LIFE
-https://tvlive.sbs.co.kr/sbsfil/sbsfil1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NTAwMTYsInBhdGgiOiIvc2JzZmlsMS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImEyYTIyMzBlLTljM2MtNDZiMi04NDQwLTA1ZTdiOWMxYmNmNyIsImlhdCI6MTc5Nzc0MjgxNn0.qUnhrpE8nxIyXTloSz66P7Rhh4beluJH7PIxCU4LuUY
-#EXTINF:-1 tvg-name="SBS KPOP" tvg-logo="https://backup.760515.xyz/logo/SBS KPOP.png" group-title="한국-지상파",SBS KPOP
+#EXTINF:-1 tvg-name="KBS드라마" tvg-logo="https://test.760515.xyz/logo/KBS드라마.png" group-title="한국-지상파",KBS드라마
+https://kbsndrama.gscdn.kbs.co.kr/kbsndrama-01/kbsndrama-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNuZHJhbWEuZ3NjZG4ua2JzLmNvLmtyL2tic25kcmFtYS0wMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk3OTE5MTk0fX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=cSFJL32NT7Bkhb03fgz54FTi~3BkLfbzTFdndS1xN1CHQY~eCO6vFAlSFRyucO~fLzCi~6I46obf8FvZig42fI2JsNC-AgEcWrAxkT71HjWDDmfowLMuc92ihiCbmGYPgZuj59zmBSYXoip6hS83RGXaRxtWKnkmS1yFsAx07wWcTa~tTHyKBikgtpSaEDJErI-wD3xmy7sZwKGfbMVBHBxmRAlU4nMUUpqAWLGwOvPhA7yzKvPoYhnJxoA5xTrUK7tHgsoDZbG-fIcwVpmHcYkt6akIMYPiJYJl6~sr9KI705aW~X~wX7vIRydZ3BARIzUU4PUmCDMYD1eF3H9hBA__
+#EXTINF:-1 tvg-name="KBS조이" tvg-logo="https://test.760515.xyz/logo/KBS조이.png" group-title="한국-지상파",KBS조이
+https://kbsnjoy.gscdn.kbs.co.kr/kbsnjoy-02/kbsnjoy-02_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNuam95LmdzY2RuLmticy5jby5rci9rYnNuam95LTAyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTc5MTkxNjZ9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=Zb~0a7teWp7uZEzh40m~Prx36xGru-i2lkSvc5BtzGHZhPjXU2NzG0o6d8Hhvh637gs6HFQv0EXtMZCr6LvCNZNhp~OSSYwEW39Hn33qXzgIgnPTzffUS0-ZCXlLAPYfoMrFxH7petOjSEVpslAu87NkqGOgLw6OpCZzTsmlZGxCVP81Q1CgRKjO9jR8gmnF0nlv77Y~pH8enfnP2NjdTf10rlh6W2652cGeZAzrVELyy04Bfu2jNSf~jkp70Nb8-IicP7TOs9Ha9KSqVQ4DJYChbjthJBLpSlAJope2B0lPulEV32hI4FvR90SNUxJae3pb7pqiNgAP4BxGShQ0~w__
+#EXTINF:-1 tvg-name="KBS키즈" tvg-logo="https://test.760515.xyz/logo/KBS키즈.png" group-title="한국-지상파",KBS키즈
+https://kbsnkids.gscdn.kbs.co.kr/kbsnkids-01/kbsnkids-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNua2lkcy5nc2Nkbi5rYnMuY28ua3Iva2JzbmtpZHMtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzkxOTIxMn19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=NBQl7MS15FjrQHMUf5JgmocoQES22ZoLIZnYnHVIR2VIF8QJTAOyDOuJg08Fjr89XIInWqfEba1xUCOGk3KNIjwj-HWb6nx6dyXf-Cd9ikRo0xa63BiRemy~FRLjhP4zKeHfv-MMxsENcQ-yl3y8UmM3ANJLR2dR-WOPPynQlteV2scqwUbuO6LoOun2iiG~b9~gSyp6PI-ODFvkc~03KWkyKskXEcEhaPpZ4pwCO7BR9xxaN2mzalOp8WCU25NTPMpoVMnI~oGaw7MOi0HHqlTgDIuZfy14pL1ohjdtGx3BDXW1kM8F0-di2CAN-rueEex7U1OZPNs7IY6fklZifg__
+#EXTINF:-1 tvg-id="814942.naver" tvg-name="KBS LIFE" tvg-logo="https://test.760515.xyz/logo/KBS LIFE.png" group-title="한국-지상파",KBS LIFE
+https://kbsnlife.gscdn.kbs.co.kr/kbsnlife-01/kbsnlife-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNubGlmZS5nc2Nkbi5rYnMuY28ua3Iva2JzbmxpZmUtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzkxOTE4Nn19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=iH48inoLMmql~VXiqiTwkPYcxyXLNnb6QhWHoL2hB0nOmFWzu7ssD8tiOk8gUnZm4hkk~Xsjomj4XTrSWVBbLD5Gf7~QCe9CrRvewpPSxnqUD9letuzXudVbt3JsqQlHFTRKAmMZvS6oj0cf5-ii2t9fngYEghyO4K3r9Trb1H4U8I3-4B0egoVpSWClH2jgxNHAUOKLbNz14OKAV5fdIOsGjZ1l7RzmzHogWoW2-pxjTsJucBURE57Ge-18pX9aysuU4Q0yv8LSAZKGttwF0mYUGxI1kWlN8S5y03MYKSPk6BpHeClnb3qNsrMXiP6qhodSsjR-bKckUQW1vBS6rg__
+#EXTINF:-1 tvg-id="815555.naver" tvg-name="KBS Story" tvg-logo="https://test.760515.xyz/logo/KBS Story.png" group-title="한국-지상파",KBS Story
+https://kbsnw.gscdn.kbs.co.kr/kbsnw-01/kbsnw-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudy5nc2Nkbi5rYnMuY28ua3Iva2JzbnctMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzkxOTIyMn19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=I6yWH7DjVC8Nk1ceF0Xcl3zG0fvikFpFxuF79fX8tp0X7rITE3u4yIfgwuiqKfK2Dxw~Z0Wpa~23NDNlq1IucR6W~oA8kroRomTscMQLMgae9hObHoO4HhH4Q0p-akuMUygHpv9DQkTT~6F-oBfLczhnGmoRCTOlRTWHVeqzbQugHG21K7c1iDPl5w0C~LR6jjHfgXfhbdqLh964ptxARzAsTq-Cpt2HOeYsYzWj2SSCfNOQaU2T1IcjiWiq4uUUymjkij~bfIhH~N1YTK4dJTs3MXYqv-J9xeSZx5e1IgwfcuEvKdm4hEPr10eWxyxiSBtA38JtdEoPJf7VCavV7A__
+#EXTINF:-1 tvg-name="KBS WORLD" tvg-logo="https://test.760515.xyz/logo/KBS WORLD.png" group-title="한국-지상파",KBS WORLD
+https://world.gscdn.kbs.co.kr/world-01/world-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly93b3JsZC5nc2Nkbi5rYnMuY28ua3Ivd29ybGQtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzkxOTEzNH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=FxdSjmZ4ZDKyvvW6jV~z~H2NMFVznwDsBEsmOpurr7ogwrc2O54oXn596QMDF8LMnKaoXOHjFKB0YO8mPXTiT8PWLh8-EmPYG6OgnObcBiG6IVChHvesgUZRt3Yi8HtHwHv5AN~TgygPnQN~AGfY~olbdNzyuNqaL9ix2kZl8NIKcmQOdGCXDQYkAS1g1xrZeQ7E9AUk~SGq66hdeNHZ5AMpuiglE6WdTd4BuaA3suVs06IE-FN3QNWmPiJJIjjOKAcYp4DVBfguCZmPyg5SG88GvW29eu4xAJyz8fY~ELlovhMskcOfPybVLqtZPhW9GQY92RaQdqXuKHCL4VRPzQ__
+#EXTINF:-1 tvg-name="KBS뉴스" tvg-logo="https://test.760515.xyz/logo/KBS뉴스.png" group-title="한국-지상파",KBS뉴스
+https://news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9uZXdzMjQuZ3NjZG4ua2JzLmNvLmtyL25ld3MyNC0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk3OTE5MTk3fX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=B1y0MkBgvrCmPZuuAhXUdpGOqEvY0xFR9mkF9kPeycQX2WytHuPEtSVYka~AmUuQSW8yuWqGQmSZH5CyKRwXMXDX~3x2cOrRpk4fuja4vyVvFgVdn6AaYOtPr~yYyyOVC51CUGLVUDY4T0mGkYZ2vSrNjTY67ZpTN~17rEVPzDLT9kfcqbsXtpzRs9x3j1aGBbR7Ae6vv9Mdl2zDKthLqiIaqKzKH4pBXBtfGcRg-7D2nv1WxYVZuj4VTFs7Ne1uY3zBEZwmplhTMtpO9IXtaRup-rQs2JS8NPfX88LSKwz7ncniKjAHWFDD~NeYL~4awCCzbHIF-Qp0BYNTU4VIRA__
+#EXTINF:-1 tvg-id="814592.naver" tvg-name="SBS" tvg-logo="https://test.760515.xyz/logo/SBS.png" group-title="한국-지상파",SBS
+https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NzE2MDIsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjVjNjAzNjdlLTBjNjgtNDk5OC1hYzZhLWJlOTY1OGY0MmY1MyIsImlhdCI6MTc5Nzc2NDQwMn0.j3a6PQepgYoxGtntzXG9SZI8XNSJdcAHbGvr2_4eQKY
+#EXTINF:-1 tvg-name="SBS플러스" tvg-logo="https://test.760515.xyz/logo/SBS플러스.png" group-title="한국-지상파",SBS플러스
+https://tvlive.sbs.co.kr/sbspluspc/sbsplus1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NzE2MDUsInBhdGgiOiIvc2JzcGx1czEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJjZTgzMDc4Ni0xYzhlLTRiYjEtOGRjOC05ZDg4ZjEyZmFmNDciLCJpYXQiOjE3OTc3NjQ0MDV9.L4PrL_FOmHYrv3abmUfyL1a0AdNzS4c3SExvnj6Pc9k
+#EXTINF:-1 tvg-name="SBS퍼니" tvg-logo="https://test.760515.xyz/logo/SBS퍼니.png" group-title="한국-지상파",SBS퍼니
+https://tvlive.sbs.co.kr/sbsetvpc/sbsetv1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NzE2MTEsInBhdGgiOiIvc2JzZXR2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjJmZDg1ZTUwLThhZDAtNDQ5NC05NGNjLThmZTNkZjlhMThkMCIsImlhdCI6MTc5Nzc2NDQxMX0.-PEubJezjPvBHWwB4vFfLKSZONAhGFvNtJdHC5EnkJw
+#EXTINF:-1 tvg-id="10252080.naver" tvg-name="SBS LIFE" tvg-logo="https://test.760515.xyz/logo/SBS LIFE.png" group-title="한국-지상파",SBS LIFE
+https://tvlive.sbs.co.kr/sbsfil/sbsfil1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NzE2MTUsInBhdGgiOiIvc2JzZmlsMS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjJmYWYxNDVhLTliMjAtNDU0MS05ZDE0LTQyNDUzMzQ4MzYxZiIsImlhdCI6MTc5Nzc2NDQxNX0.gI2R5c885hIEf4X7Wl7FNCYUtxFrnGnJb8mhnhQeViw
+#EXTINF:-1 tvg-name="SBS KPOP" tvg-logo="https://test.760515.xyz/logo/SBS KPOP.png" group-title="한국-지상파",SBS KPOP
 https://tvlive.sbs.co.kr/sbskpop/sbskpop1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTA3NTUyNzcsInBhdGgiOiIvc2Jza3BvcDEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI2YWNiOTJkNC05OGE0LTQ3NmUtODZlMC0wM2QzOTEwYjMwMmYiLCJpYXQiOjE3OTA3NDgwNzd9.8VWWfCCv2KNbqSzOX2r7gSnQAH7VeDeHijaL2lysBKk
-#EXTINF:-1 tvg-name="SBS골프" tvg-logo="https://backup.760515.xyz/logo/SBS골프.png" group-title="한국-지상파",SBS골프
-https://tvlive.sbs.co.kr/sbsgolf/sbsgolf1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NTAwMjMsInBhdGgiOiIvc2JzZ29sZjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI1Njk5YjAzZS0zMWI5LTQxN2UtYWQ4Yi04M2E5N2UzNGRkMzkiLCJpYXQiOjE3OTc3NDI4MjN9.U9g3Zk5LPbNEjHR8WRHdiQcZtqdh5pWANdUWYyqxXpY
-#EXTINF:-1 tvg-id="815006.naver" tvg-name="SBS Golf2" tvg-logo="https://backup.760515.xyz/logo/SBS Golf2.png" group-title="한국-지상파",SBS Golf2
-https://tvlive.sbs.co.kr/sbsgolf2/sbsgolf21.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NTAwMjYsInBhdGgiOiIvc2JzZ29sZjIxLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiNjc5ZjhlNjctZTllMi00NDMzLWFkMGItZThhNmUxNGUzZTc2IiwiaWF0IjoxNzk3NzQyODI2fQ.IrAx44JVMepVRrszBf9q-mO6Z9egA1Qz3AFLYcqnt74
-#EXTINF:-1 tvg-name="SBS스포츠" tvg-logo="https://backup.760515.xyz/logo/SBS스포츠.png" group-title="한국-지상파",SBS스포츠
-https://tvlive.sbs.co.kr/sbsespn/sbsespn1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NTAwMjAsInBhdGgiOiIvc2JzZXNwbjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJmMWU3OTExYy0xZjlmLTQ5NmUtYWM5ZS0yOWFiNGM5YzFmYmUiLCJpYXQiOjE3OTc3NDI4MjB9.zPkAO8JyGp8l0IaoMjWq7wiZfjm7D2306L4Kd68Uh9A
-#EXTINF:-1 tvg-id="814910.naver" tvg-name="SBS Biz" tvg-logo="https://backup.760515.xyz/logo/SBS Biz.png" group-title="한국-지상파",SBS Biz
-https://tvlive.sbs.co.kr/sbscnbc/sbscnbc1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NTAwMDksInBhdGgiOiIvc2JzY25iYzEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJhZjA2NTQ4MS02ZWU3LTQxYzgtYTlkNC0xZDA4OTE2NTgxNzUiLCJpYXQiOjE3OTc3NDI4MDl9.8e6VlWXcD_KmkuOHTceNA7rAtCn33WONS8d6Aph4mk0
-#EXTINF:-1 tvg-id="814588.naver" tvg-name="MBC" tvg-logo="https://backup.760515.xyz/logo/MBC.png" group-title="한국-지상파",MBC
+#EXTINF:-1 tvg-name="SBS골프" tvg-logo="https://test.760515.xyz/logo/SBS골프.png" group-title="한국-지상파",SBS골프
+https://tvlive.sbs.co.kr/sbsgolf/sbsgolf1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NzE2MjEsInBhdGgiOiIvc2JzZ29sZjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJkZDUwZjljNy1hOTlhLTQzMjQtYmM0Mi03NTc5ZDdkZjVhODUiLCJpYXQiOjE3OTc3NjQ0MjF9.G9msIg-wm6GEgOl3EbUy-2K5qmJmEblv-ICPSj3A1oQ
+#EXTINF:-1 tvg-id="815006.naver" tvg-name="SBS Golf2" tvg-logo="https://test.760515.xyz/logo/SBS Golf2.png" group-title="한국-지상파",SBS Golf2
+https://tvlive.sbs.co.kr/sbsgolf2/sbsgolf21.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NzE2MjQsInBhdGgiOiIvc2JzZ29sZjIxLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiZGM5NWE1OGEtZDdhYi00ZTg0LTlmNGYtYzA2ODgxODc5NWYyIiwiaWF0IjoxNzk3NzY0NDI0fQ.1oMS6nu7EyAhuL8DPiy_nQ6m-G3t0n8bRbHL0D1lm04
+#EXTINF:-1 tvg-name="SBS스포츠" tvg-logo="https://test.760515.xyz/logo/SBS스포츠.png" group-title="한국-지상파",SBS스포츠
+https://tvlive.sbs.co.kr/sbsespn/sbsespn1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NzE2MTgsInBhdGgiOiIvc2JzZXNwbjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI1MTRhMzFlZC02MDk3LTRhMjItYTlhOC1jZWZiNDgxNzNiZTMiLCJpYXQiOjE3OTc3NjQ0MTh9.Wr7SdO2gWpIOIJXGszXzuNSxqLbmx1VLbudZdJAmVes
+#EXTINF:-1 tvg-id="814910.naver" tvg-name="SBS Biz" tvg-logo="https://test.760515.xyz/logo/SBS Biz.png" group-title="한국-지상파",SBS Biz
+https://tvlive.sbs.co.kr/sbscnbc/sbscnbc1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NzE2MDgsInBhdGgiOiIvc2JzY25iYzEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI3OTI0OWU0ZS03ODFlLTRjMjctOTAzMS05NjZjNDljYTUzY2MiLCJpYXQiOjE3OTc3NjQ0MDh9._N2R2okYw_-bnp_Oku5yLwLBUX0tNHQhrGmWybTAmC8
+#EXTINF:-1 tvg-id="814588.naver" tvg-name="MBC" tvg-logo="https://test.760515.xyz/logo/MBC.png" group-title="한국-지상파",MBC
 https://backup.760515.xyz/playlist/MBC-playlist.m3u8
-#EXTINF:-1 tvg-id="814768.naver" tvg-name="MBC드라마넷" tvg-logo="https://backup.760515.xyz/logo/MBC드라마넷.png" group-title="한국-지상파",MBC드라마넷
-https://dramaottsd.imbc.com/plus_drama_sd/_definst_/drama_sd.stream/chunklist.m3u8?_lsu_sa_=67418B1D736F3AC4DA40D54E3F214E4E15A93DC5F702921F3090C6aC96A9395677aC13C13012F04F60A03D9154bF4183393908FC8C1E18A7D69EECBAE550AC27DF7F9506C09843697954E8BB4C9F19F3BA5979E4FC67825261CEB35C26343633EFA1DD3381E7C886F2279D8B42C54E13458616624CA911C8567DAB562011D3D7&v=3
-#EXTINF:-1 tvg-name="MBC에브리원" tvg-logo="https://backup.760515.xyz/logo/MBC에브리원.png" group-title="한국-지상파",MBC에브리원
-https://every1ottsd.imbc.com/plus_every1_sd/_definst_/every1_sd.stream/chunklist.m3u8?_lsu_sa_=66516F1FF36C3854B24E654A38810A4E350935F59F02B2933000CFa8760139E6D6a9237B3792414670403521FFbF9174081EF756320F016104A7026DE38A03114FA131485A8F243FD1F6DD792B3C3EE5212E37BBFE7620244407BE1A916906D5EB334E4A1D7E0A59371F6F0C633497D673CB9E8D9F3EDC5BD51F2EFEB915AC70&v=3
-#EXTINF:-1 tvg-id="814870.naver" tvg-name="MBC M" tvg-logo="https://backup.760515.xyz/logo/MBC M.png" group-title="한국-지상파",MBC M
-https://mbcmottsd.imbc.com/plus_mbcm_sd/_definst_/mbcm_sd.stream/chunklist.m3u8?_lsu_sa_=68B1D81523E532641E43E5AB3811464295D931352E06927731D074aD46093A163Aa8938030E2324D30E53231FCb0810892B4753BE1994BBF7B5BF9FE9DB63EBDCDD03AAE61092D2ABA7F28DCBE13002C350B91B7F1B2ADBCC3AC71EAB2EB0D8B1710E2B80136441AFA598C36CBECB5EA&v=3
-#EXTINF:-1 tvg-id="814944.naver" tvg-name="MBC ON" tvg-logo="https://backup.760515.xyz/logo/MBC ON.png" group-title="한국-지상파",MBC ON
-https://mbconottsd.imbc.com/plus_mbcon_sd/_definst_/mbcon_sd.stream/chunklist.m3u8?_lsu_sa_=64A1221883743E94DE47959130813741B57A32B53A09529638306Aa086473286C9a3130C3C52D24EE0CB3A81DFb431FC5E46055B9FA28090E550F92A838F6BA0C443C9B392E56B8EC060DE8D6D11CFAD125DB3456CF4C9EA6BB9B98179209E4FBE4CF27E7F6FEF876DD6B725E92BC3F827A14298E338E75EBC7512964AD7BBDA&v=3
-#EXTINF:-1 tvg-id="815052.naver" tvg-name="MBCNET" tvg-logo="https://backup.760515.xyz/logo/MBCNET.png" group-title="한국-지상파",MBCNET
-https://m-mbcnetlive.imbc.com/mbcnet_onair/_definst_/mbcnet_500k.stream/chunklist.m3u8?_lsu_sa_=6EE1AD13535E30C4FC4F45543C21EA4865513DB5280CA2EE3ED0B3a696FB3146EBaDC3673482034A5054364148b721FB212BB2AAD3C53FA3311C6CF8D5881F175B615399EEC11B7744E320953DBCBFDB1870FEACE14CDA9E7D0B04E66951301BDCB8C935B890C8F18321F35B63F2925DCC36524E9C0A89197FC0E7D99ACDB3EF&v=3
+#EXTINF:-1 tvg-id="814768.naver" tvg-name="MBC드라마넷" tvg-logo="https://test.760515.xyz/logo/MBC드라마넷.png" group-title="한국-지상파",MBC드라마넷
+https://dramaottsd.imbc.com/plus_drama_sd/_definst_/drama_sd.stream/chunklist.m3u8?_lsu_sa_=6981BA1AA31E3E446B4995553F51C54695023805720EF25D3010A9aAE6563A9626a3A34D3DA25F4F20E732A164b8214C06C8288AC429DE5BE5C89DC02DAD747455A93ABF9A60633FAD4B75208D8D3FBC03F565308BF1C9230415855B6FE6766DD13B7F8453605614D6292A977C41A7B946CD9B3F175B8AADB8245B7D9052A6BD&v=3
+#EXTINF:-1 tvg-name="MBC에브리원" tvg-logo="https://test.760515.xyz/logo/MBC에브리원.png" group-title="한국-지상파",MBC에브리원
+https://every1ottsd.imbc.com/plus_every1_sd/_definst_/every1_sd.stream/chunklist.m3u8?_lsu_sa_=65E14217B3213834A04AA5F83E819147455339C56408E2DA35D0BDa4664D389653aA63903722674700CD3C9111b821E5CAC4FE42E55E831BF41F6B168F42ADB329F88BFADF47E3463A6A3663C008F1B71A58D6E38189D8EC2F09FAE2A2897780D46DA0460B78C86217E4C54E119FC5FAFDFF15967C60E15C163B1296CF81AE86&v=3
+#EXTINF:-1 tvg-id="814870.naver" tvg-name="MBC M" tvg-logo="https://test.760515.xyz/logo/MBC M.png" group-title="한국-지상파",MBC M
+https://mbcmottsd.imbc.com/plus_mbcm_sd/_definst_/mbcm_sd.stream/chunklist.m3u8?_lsu_sa_=6C71A017B34B3BA4A241C53339516F44254E3A05710442DB39C043aBA6F733B608aF13B837529D4C20DF396140bDD107AB879180E7CEE3588F99FFC3338AECBD0DAB53DF948454DD2265CD856DEA5E844CB6B4DD4C22154032F7D5688A46FE8DC93BF8BB21A1F58B8510A049EC858DD9&v=3
+#EXTINF:-1 tvg-id="814944.naver" tvg-name="MBC ON" tvg-logo="https://test.760515.xyz/logo/MBC ON.png" group-title="한국-지상파",MBC ON
+https://mbconottsd.imbc.com/plus_mbcon_sd/_definst_/mbcon_sd.stream/chunklist.m3u8?_lsu_sa_=6711FF1D13D13DF49247B5EC3E118B4DB54933A54402422C376012aBC670395696a9E39E3372A34720E93581E0bD21D08B0E4060D19C550E325C79A9CCF0E31E700C95E4A0D071EC5B7DDAEF29176BF9F758DB86C9B5898C7863DB50BD3A93B4CCA3A1C49408ACDC1B36F9EEC2906B342C21275223BE9FF24D1D6AB0E7EBAC39&v=3
+#EXTINF:-1 tvg-id="815052.naver" tvg-name="MBCNET" tvg-logo="https://test.760515.xyz/logo/MBCNET.png" group-title="한국-지상파",MBCNET
+https://m-mbcnetlive.imbc.com/mbcnet_onair/_definst_/mbcnet_500k.stream/chunklist.m3u8?_lsu_sa_=60F1771AC32534249F43B56A3F41F74025013C65050462C0317066a636D13D268Aa323E131026C40A0E734F1FAbE213A6C972692CDA296B933EC9C1DE6689594B2D5E02FD22D9C45CB9267C7A6B210B5B8CEA01ADEAB7E74362765F6350879733619BD2E7B1DD28263A609E65EC8A791676C1B7B950F1052E21391C38BE57C85&v=3
 #EXTINF:-1 tvg-id="C00593.tving" tvg-name="YTN" tvg-logo="https://pjytv.760515.xyz/logo/YTN.png" group-title="한국-종합편성",YTN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://backup.760515.xyz/playlist/YTN-playlist.m3u8
@@ -129,27 +129,27 @@ https://backup.760515.xyz/playlist/%ED%88%AC%EB%8B%88%EB%B2%84%EC%8A%A4-playlist
 https://epg.pw/stream/f71b00bffdc25476502479870351e7f801879a9b7bbce6bc77332b7f8b0dbd7a.m3u8
 #EXTINF:-1 tvg-name="TBSTV" group-title="한국-기타",TBSTV
 https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="ABN" tvg-logo="https://backup.760515.xyz/logo/ABN.png" group-title="한국-기타",ABN
+#EXTINF:-1 tvg-name="ABN" tvg-logo="https://test.760515.xyz/logo/ABN.png" group-title="한국-기타",ABN
 https://vod2.abn.co.kr/IPHONE/abn.m3u8
-#EXTINF:-1 tvg-name="농협TV" tvg-logo="https://backup.760515.xyz/logo/농협TV.png" group-title="한국-기타",농협TV
+#EXTINF:-1 tvg-name="농협TV" tvg-logo="https://test.760515.xyz/logo/농협TV.png" group-title="한국-기타",농협TV
 http://nonghyup.flive.skcdn.com/nonghyup/_definst_/nhlive/playlist.m3u8
 #EXTINF:-1 tvg-id="815087.naver" tvg-name="복지TV" group-title="한국-기타",복지TV
 https://cdnlive179.smartucc.kr/smartlive/312/46324be24454bd98f785039457ac695d/playlist.m3u8
-#EXTINF:-1 tvg-name="국민방송" tvg-logo="https://backup.760515.xyz/logo/국민방송.png" group-title="한국-기타",국민방송
+#EXTINF:-1 tvg-name="국민방송" tvg-logo="https://test.760515.xyz/logo/국민방송.png" group-title="한국-기타",국민방송
 https://mlive.ktv.go.kr/live/klive_m.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="문화유산채널" tvg-logo="https://backup.760515.xyz/logo/문화유산채널.png" group-title="한국-기타",문화유산채널
+#EXTINF:-1 tvg-name="문화유산채널" tvg-logo="https://test.760515.xyz/logo/문화유산채널.png" group-title="한국-기타",문화유산채널
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=14
-#EXTINF:-1 tvg-name="방송대학TV" tvg-logo="https://backup.760515.xyz/logo/방송대학TV.png" group-title="한국-기타",방송대학TV
+#EXTINF:-1 tvg-name="방송대학TV" tvg-logo="https://test.760515.xyz/logo/방송대학TV.png" group-title="한국-기타",방송대학TV
 https://live.knou.ac.kr/knou1/live1/playlist.m3u8
-#EXTINF:-1 tvg-id="C00772.tving" tvg-name="EBS1" tvg-logo="https://backup.760515.xyz/logo/EBS1.png" group-title="한국-기타",EBS1
+#EXTINF:-1 tvg-id="C00772.tving" tvg-name="EBS1" tvg-logo="https://test.760515.xyz/logo/EBS1.png" group-title="한국-기타",EBS1
 https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
-#EXTINF:-1 tvg-id="2438226.naver" tvg-name="EBS2" tvg-logo="https://backup.760515.xyz/logo/EBS2.png" group-title="한국-기타",EBS2
+#EXTINF:-1 tvg-id="2438226.naver" tvg-name="EBS2" tvg-logo="https://test.760515.xyz/logo/EBS2.png" group-title="한국-기타",EBS2
 https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
-#EXTINF:-1 tvg-name="EBS+1" tvg-logo="https://backup.760515.xyz/logo/EBS+1.png" group-title="한국-기타",EBS+1
+#EXTINF:-1 tvg-name="EBS+1" tvg-logo="https://test.760515.xyz/logo/EBS+1.png" group-title="한국-기타",EBS+1
 https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
-#EXTINF:-1 tvg-name="EBS+2" tvg-logo="https://backup.760515.xyz/logo/EBS+2.png" group-title="한국-기타",EBS+2
+#EXTINF:-1 tvg-name="EBS+2" tvg-logo="https://test.760515.xyz/logo/EBS+2.png" group-title="한국-기타",EBS+2
 https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
-#EXTINF:-1 tvg-id="814963.naver" tvg-name="EBS English" tvg-logo="https://backup.760515.xyz/logo/EBS English.png" group-title="한국-기타",EBS English
+#EXTINF:-1 tvg-id="814963.naver" tvg-name="EBS English" tvg-logo="https://test.760515.xyz/logo/EBS English.png" group-title="한국-기타",EBS English
 https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
 #EXTINF:-1 tvg-name="한국영화1" group-title="한국-영화",한국영화1
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=595
@@ -157,41 +157,41 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=595
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=743
 #EXTINF:-1 tvg-name="한국영화3" group-title="한국-영화",한국영화3
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=742
-#EXTINF:-1 tvg-id="1" tvg-name="CCTV1" tvg-logo="https://backup.760515.xyz/logo/CCTV-1 综合.png" group-title="中国-央视",CCTV1
+#EXTINF:-1 tvg-id="1" tvg-name="CCTV1" tvg-logo="https://test.760515.xyz/logo/CCTV-1 综合.png" group-title="中国-央视",CCTV1
 http://173.208.234.146/live/cctv1.m3u8
-#EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://backup.760515.xyz/logo/CCTV-2 财经.png" group-title="中国-央视",CCTV2
+#EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://test.760515.xyz/logo/CCTV-2 财经.png" group-title="中国-央视",CCTV2
 http://107.150.60.122/live/cctv2hd.m3u8
-#EXTINF:-1 tvg-id="3" tvg-name="CCTV3" tvg-logo="https://backup.760515.xyz/logo/CCTV-3 综艺.png" group-title="中国-央视",CCTV3
+#EXTINF:-1 tvg-id="3" tvg-name="CCTV3" tvg-logo="https://test.760515.xyz/logo/CCTV-3 综艺.png" group-title="中国-央视",CCTV3
 http://173.208.234.146/live/cctv3.m3u8
-#EXTINF:-1 tvg-id="4" tvg-name="CCTV4" tvg-logo="https://backup.760515.xyz/logo/CCTV-4 中文国际.png" group-title="中国-央视",CCTV4
+#EXTINF:-1 tvg-id="4" tvg-name="CCTV4" tvg-logo="https://test.760515.xyz/logo/CCTV-4 中文国际.png" group-title="中国-央视",CCTV4
 http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="5" tvg-name="CCTV5" tvg-logo="https://backup.760515.xyz/logo/CCTV-5 体育.png" group-title="中国-央视",CCTV5
+#EXTINF:-1 tvg-id="5" tvg-name="CCTV5" tvg-logo="https://test.760515.xyz/logo/CCTV-5 体育.png" group-title="中国-央视",CCTV5
 http://107.150.60.122/live/cctv5hd.m3u8
-#EXTINF:-1 tvg-id="6" tvg-name="CCTV5+" tvg-logo="https://backup.760515.xyz/logo/CCTV-5+ 体育赛事.png" group-title="中国-央视",CCTV5+
+#EXTINF:-1 tvg-id="6" tvg-name="CCTV5+" tvg-logo="https://test.760515.xyz/logo/CCTV-5+ 体育赛事.png" group-title="中国-央视",CCTV5+
 http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="7" tvg-name="CCTV6" tvg-logo="https://backup.760515.xyz/logo/CCTV-6 电影.png" group-title="中国-央视",CCTV6
+#EXTINF:-1 tvg-id="7" tvg-name="CCTV6" tvg-logo="https://test.760515.xyz/logo/CCTV-6 电影.png" group-title="中国-央视",CCTV6
 http://104.152.209.49:8181/720p/cctv6.m3u8
-#EXTINF:-1 tvg-id="8" tvg-name="CCTV7" tvg-logo="https://backup.760515.xyz/logo/CCTV-7 国防军事.png" group-title="中国-央视",CCTV7
+#EXTINF:-1 tvg-id="8" tvg-name="CCTV7" tvg-logo="https://test.760515.xyz/logo/CCTV-7 国防军事.png" group-title="中国-央视",CCTV7
 http://107.150.60.122/live/cctv7hd.m3u8
-#EXTINF:-1 tvg-id="9" tvg-name="CCTV8" tvg-logo="https://backup.760515.xyz/logo/CCTV-8 电视剧.png" group-title="中国-央视",CCTV8
+#EXTINF:-1 tvg-id="9" tvg-name="CCTV8" tvg-logo="https://test.760515.xyz/logo/CCTV-8 电视剧.png" group-title="中国-央视",CCTV8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
-#EXTINF:-1 tvg-id="10" tvg-name="CCTV9" tvg-logo="https://backup.760515.xyz/logo/CCTV-9 纪录.png" group-title="中国-央视",CCTV9
+#EXTINF:-1 tvg-id="10" tvg-name="CCTV9" tvg-logo="https://test.760515.xyz/logo/CCTV-9 纪录.png" group-title="中国-央视",CCTV9
 http://192.151.150.154/live/cctv9hd.m3u8
-#EXTINF:-1 tvg-id="11" tvg-name="CCTV10" tvg-logo="https://backup.760515.xyz/logo/CCTV-10 科教.png" group-title="中国-央视",CCTV10
+#EXTINF:-1 tvg-id="11" tvg-name="CCTV10" tvg-logo="https://test.760515.xyz/logo/CCTV-10 科教.png" group-title="中国-央视",CCTV10
 http://173.208.234.146/live/cctv10.m3u8
-#EXTINF:-1 tvg-id="12" tvg-name="CCTV11" tvg-logo="https://backup.760515.xyz/logo/CCTV-11 戏曲.png" group-title="中国-央视",CCTV11
+#EXTINF:-1 tvg-id="12" tvg-name="CCTV11" tvg-logo="https://test.760515.xyz/logo/CCTV-11 戏曲.png" group-title="中国-央视",CCTV11
 http://192.151.150.154/live/cctv11hd.m3u8
-#EXTINF:-1 tvg-id="13" tvg-name="CCTV12" tvg-logo="https://backup.760515.xyz/logo/CCTV-12 社会与法.png" group-title="中国-央视",CCTV12
+#EXTINF:-1 tvg-id="13" tvg-name="CCTV12" tvg-logo="https://test.760515.xyz/logo/CCTV-12 社会与法.png" group-title="中国-央视",CCTV12
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv12hd
-#EXTINF:-1 tvg-id="14" tvg-name="CCTV13" tvg-logo="https://backup.760515.xyz/logo/CCTV-13 新闻.png" group-title="中国-央视",CCTV13
+#EXTINF:-1 tvg-id="14" tvg-name="CCTV13" tvg-logo="https://test.760515.xyz/logo/CCTV-13 新闻.png" group-title="中国-央视",CCTV13
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd
-#EXTINF:-1 tvg-id="15" tvg-name="CCTV14" tvg-logo="https://backup.760515.xyz/logo/CCTV-14 少儿.png" group-title="中国-央视",CCTV14
+#EXTINF:-1 tvg-id="15" tvg-name="CCTV14" tvg-logo="https://test.760515.xyz/logo/CCTV-14 少儿.png" group-title="中国-央视",CCTV14
 http://173.208.234.146/live/cctv14.m3u8
-#EXTINF:-1 tvg-id="16" tvg-name="CCTV15" tvg-logo="https://backup.760515.xyz/logo/CCTV-15 音乐.png" group-title="中国-央视",CCTV15
+#EXTINF:-1 tvg-id="16" tvg-name="CCTV15" tvg-logo="https://test.760515.xyz/logo/CCTV-15 音乐.png" group-title="中国-央视",CCTV15
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd
-#EXTINF:-1 tvg-id="17" tvg-name="CCTV16" tvg-logo="https://backup.760515.xyz/logo/CCTV-16 奥林匹克.png" group-title="中国-央视",CCTV16
+#EXTINF:-1 tvg-id="17" tvg-name="CCTV16" tvg-logo="https://test.760515.xyz/logo/CCTV-16 奥林匹克.png" group-title="中国-央视",CCTV16
 http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="18" tvg-name="CCTV17" tvg-logo="https://backup.760515.xyz/logo/CCTV-17 农业农村.png" group-title="中国-央视",CCTV17
+#EXTINF:-1 tvg-id="18" tvg-name="CCTV17" tvg-logo="https://test.760515.xyz/logo/CCTV-17 农业农村.png" group-title="中国-央视",CCTV17
 http://192.151.150.154/live/cctv17hd.m3u8
 #EXTINF:-1 tvg-id="19" tvg-name="CCTV4K" group-title="中国-央视",CCTV4K
 http://192.151.150.154/live/cctv4k.m3u8
@@ -231,85 +231,85 @@ https://0472.org/hls/cgtn.m3u8
 http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
 #EXTINF:-1 tvg-id="26" tvg-name="CGTN俄语" group-title="中国-央视",CGTN俄语
 http://russian-livews.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd.m3u8
-#EXTINF:-1 tvg-id="76" tvg-name="延边卫视" tvg-logo="https://backup.760515.xyz/logo/延边1台(朝鲜语综合).png" group-title="中国-卫视",延边卫视
+#EXTINF:-1 tvg-id="76" tvg-name="延边卫视" tvg-logo="https://test.760515.xyz/logo/延边1台(朝鲜语综合).png" group-title="中国-卫视",延边卫视
 https://srs.iyb983.cn/video/ybtv1/index.m3u8
-#EXTINF:-1 tvg-name="延边2台" tvg-logo="https://backup.760515.xyz/logo/延边2台(汉语综合).png" group-title="中国-卫视",延边2台
+#EXTINF:-1 tvg-name="延边2台" tvg-logo="https://test.760515.xyz/logo/延边2台(汉语综合).png" group-title="中国-卫视",延边2台
 https://srs.iyb983.cn/video/ybtv2/index.m3u8
-#EXTINF:-1 tvg-name="延边1台" tvg-logo="https://backup.760515.xyz/logo/延边卫视.png" group-title="中国-卫视",延边1台
+#EXTINF:-1 tvg-name="延边1台" tvg-logo="https://test.760515.xyz/logo/延边卫视.png" group-title="中国-卫视",延边1台
 https://srs.iyb983.cn/video/CYS/index.m3u8
-#EXTINF:-1 tvg-id="43" tvg-name="北京卫视" tvg-logo="https://backup.760515.xyz/logo/北京卫视.png" group-title="中国-卫视",北京卫视
+#EXTINF:-1 tvg-id="43" tvg-name="北京卫视" tvg-logo="https://test.760515.xyz/logo/北京卫视.png" group-title="中国-卫视",北京卫视
 http://173.208.212.130:8181/720p/bjwshd.m3u8
 #EXTINF:-1 tvg-name="北京体育" group-title="中国-卫视",北京体育
 http://114.242.62.109:888/hls/22/index.m3u8
-#EXTINF:-1 tvg-id="39" tvg-name="湖南卫视" tvg-logo="https://backup.760515.xyz/logo/湖南卫视.png" group-title="中国-卫视",湖南卫视
+#EXTINF:-1 tvg-id="39" tvg-name="湖南卫视" tvg-logo="https://test.760515.xyz/logo/湖南卫视.png" group-title="中国-卫视",湖南卫视
 http://173.208.212.130:8181/1080p/hnwshd.m3u8
-#EXTINF:-1 tvg-id="40" tvg-name="浙江卫视" tvg-logo="https://backup.760515.xyz/logo/浙江卫视.png" group-title="中国-卫视",浙江卫视
+#EXTINF:-1 tvg-id="40" tvg-name="浙江卫视" tvg-logo="https://test.760515.xyz/logo/浙江卫视.png" group-title="中国-卫视",浙江卫视
 http://107.150.60.122/live/zjws4k.m3u8
-#EXTINF:-1 tvg-id="42" tvg-name="东方卫视" tvg-logo="https://backup.760515.xyz/logo/东方卫视.png" group-title="中国-卫视",东方卫视
+#EXTINF:-1 tvg-id="42" tvg-name="东方卫视" tvg-logo="https://test.760515.xyz/logo/东方卫视.png" group-title="中国-卫视",东方卫视
 http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-#EXTINF:-1 tvg-id="41" tvg-name="江苏卫视" tvg-logo="https://backup.760515.xyz/logo/江苏卫视.png" group-title="中国-卫视",江苏卫视
+#EXTINF:-1 tvg-id="41" tvg-name="江苏卫视" tvg-logo="https://test.760515.xyz/logo/江苏卫视.png" group-title="中国-卫视",江苏卫视
 http://173.208.212.130:8181/720p/jsws.m3u8
-#EXTINF:-1 tvg-id="49" tvg-name="天津卫视" tvg-logo="https://backup.760515.xyz/logo/天津卫视.png" group-title="中国-卫视",天津卫视
+#EXTINF:-1 tvg-id="49" tvg-name="天津卫视" tvg-logo="https://test.760515.xyz/logo/天津卫视.png" group-title="中国-卫视",天津卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd
-#EXTINF:-1 tvg-id="44" tvg-name="深圳卫视" tvg-logo="https://backup.760515.xyz/logo/深圳卫视.png" group-title="中国-卫视",深圳卫视
+#EXTINF:-1 tvg-id="44" tvg-name="深圳卫视" tvg-logo="https://test.760515.xyz/logo/深圳卫视.png" group-title="中国-卫视",深圳卫视
 http://192.151.150.154/live/szwshd.m3u8
-#EXTINF:-1 tvg-id="52" tvg-name="重庆卫视" tvg-logo="https://backup.760515.xyz/logo/重庆卫视.png" group-title="中国-卫视",重庆卫视
+#EXTINF:-1 tvg-id="52" tvg-name="重庆卫视" tvg-logo="https://test.760515.xyz/logo/重庆卫视.png" group-title="中国-卫视",重庆卫视
 http://198.204.228.26/live/cqwshd.m3u8
-#EXTINF:-1 tvg-id="53" tvg-name="黑龙江卫视" tvg-logo="https://backup.760515.xyz/logo/黑龙江卫视.png" group-title="中国-卫视",黑龙江卫视
+#EXTINF:-1 tvg-id="53" tvg-name="黑龙江卫视" tvg-logo="https://test.760515.xyz/logo/黑龙江卫视.png" group-title="中国-卫视",黑龙江卫视
 http://110.40.170.5:8890/diai/live_iptv.php?id=39&token=sfjfd78tfk
-#EXTINF:-1 tvg-id="51" tvg-name="辽宁卫视" tvg-logo="https://backup.760515.xyz/logo/辽宁卫视.png" group-title="中国-卫视",辽宁卫视
+#EXTINF:-1 tvg-id="51" tvg-name="辽宁卫视" tvg-logo="https://test.760515.xyz/logo/辽宁卫视.png" group-title="中国-卫视",辽宁卫视
 http://198.204.228.26/live/lnwshd.m3u8
-#EXTINF:-1 tvg-id="47" tvg-name="山东卫视" tvg-logo="https://backup.760515.xyz/logo/山东卫视.png" group-title="中国-卫视",山东卫视
+#EXTINF:-1 tvg-id="47" tvg-name="山东卫视" tvg-logo="https://test.760515.xyz/logo/山东卫视.png" group-title="中国-卫视",山东卫视
 http://124.90.45.52:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="48" tvg-name="安徽卫视" tvg-logo="https://backup.760515.xyz/logo/安徽卫视.png" group-title="中国-卫视",安徽卫视
+#EXTINF:-1 tvg-id="48" tvg-name="安徽卫视" tvg-logo="https://test.760515.xyz/logo/安徽卫视.png" group-title="中国-卫视",安徽卫视
 http://192.151.150.154/live/ahwshd.m3u8
-#EXTINF:-1 tvg-id="45" tvg-name="广东卫视" tvg-logo="https://backup.760515.xyz/logo/广东卫视.png" group-title="中国-卫视",广东卫视
+#EXTINF:-1 tvg-id="45" tvg-name="广东卫视" tvg-logo="https://test.760515.xyz/logo/广东卫视.png" group-title="中国-卫视",广东卫视
 http://173.208.212.130:8181/720p/gdws.m3u8
-#EXTINF:-1 tvg-id="61" tvg-name="广西卫视" tvg-logo="https://backup.760515.xyz/logo/广西卫视.png" group-title="中国-卫视",广西卫视
+#EXTINF:-1 tvg-id="61" tvg-name="广西卫视" tvg-logo="https://test.760515.xyz/logo/广西卫视.png" group-title="中国-卫视",广西卫视
 http://124.90.45.52:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="46" tvg-name="四川卫视" tvg-logo="https://backup.760515.xyz/logo/四川卫视.png" group-title="中国-卫视",四川卫视
+#EXTINF:-1 tvg-id="46" tvg-name="四川卫视" tvg-logo="https://test.760515.xyz/logo/四川卫视.png" group-title="中国-卫视",四川卫视
 http://120.237.39.10:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-id="50" tvg-name="湖北卫视" tvg-logo="https://backup.760515.xyz/logo/湖北卫视.png" group-title="中国-卫视",湖北卫视
+#EXTINF:-1 tvg-id="50" tvg-name="湖北卫视" tvg-logo="https://test.760515.xyz/logo/湖北卫视.png" group-title="中国-卫视",湖北卫视
 http://192.151.150.154/live/hbwshd.m3u8
-#EXTINF:-1 tvg-id="63" tvg-name="江西卫视" tvg-logo="https://backup.760515.xyz/logo/江西卫视.png" group-title="中国-卫视",江西卫视
+#EXTINF:-1 tvg-id="63" tvg-name="江西卫视" tvg-logo="https://test.760515.xyz/logo/江西卫视.png" group-title="中国-卫视",江西卫视
 http://107.150.60.122/live/jxwshd.m3u8
-#EXTINF:-1 tvg-id="64" tvg-name="河北卫视" tvg-logo="https://backup.760515.xyz/logo/河北卫视.png" group-title="中国-卫视",河北卫视
+#EXTINF:-1 tvg-id="64" tvg-name="河北卫视" tvg-logo="https://test.760515.xyz/logo/河北卫视.png" group-title="中国-卫视",河北卫视
 http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="65" tvg-name="河南卫视" tvg-logo="https://backup.760515.xyz/logo/河南卫视.png" group-title="中国-卫视",河南卫视
+#EXTINF:-1 tvg-id="65" tvg-name="河南卫视" tvg-logo="https://test.760515.xyz/logo/河南卫视.png" group-title="中国-卫视",河南卫视
 http://38.75.136.137:98/gslb/dsdqbv/hawshd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="66" tvg-name="海南卫视" tvg-logo="https://backup.760515.xyz/logo/海南卫视.png" group-title="中国-卫视",海南卫视
+#EXTINF:-1 tvg-id="66" tvg-name="海南卫视" tvg-logo="https://test.760515.xyz/logo/海南卫视.png" group-title="中国-卫视",海南卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708822.m3u8
-#EXTINF:-1 tvg-id="54" tvg-name="东南卫视" tvg-logo="https://backup.760515.xyz/logo/东南卫视.png" group-title="中国-卫视",东南卫视
+#EXTINF:-1 tvg-id="54" tvg-name="东南卫视" tvg-logo="https://test.760515.xyz/logo/东南卫视.png" group-title="中国-卫视",东南卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
-#EXTINF:-1 tvg-id="69" tvg-name="贵州卫视" tvg-logo="https://backup.760515.xyz/logo/贵州卫视.png" group-title="中国-卫视",贵州卫视
+#EXTINF:-1 tvg-id="69" tvg-name="贵州卫视" tvg-logo="https://test.760515.xyz/logo/贵州卫视.png" group-title="中国-卫视",贵州卫视
 http://124.90.45.52:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="58" tvg-name="吉林卫视" tvg-logo="https://backup.760515.xyz/logo/吉林卫视.png" group-title="中国-卫视",吉林卫视
+#EXTINF:-1 tvg-id="58" tvg-name="吉林卫视" tvg-logo="https://test.760515.xyz/logo/吉林卫视.png" group-title="中国-卫视",吉林卫视
 http://49.87.154.246:85/tsfile/live/0116_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-id="67" tvg-name="甘肃卫视" tvg-logo="https://backup.760515.xyz/logo/甘肃卫视.png" group-title="中国-卫视",甘肃卫视
+#EXTINF:-1 tvg-id="67" tvg-name="甘肃卫视" tvg-logo="https://test.760515.xyz/logo/甘肃卫视.png" group-title="中国-卫视",甘肃卫视
 http://120.198.86.186:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="60" tvg-name="山西卫视" tvg-logo="https://backup.760515.xyz/logo/山西卫视.png" group-title="中国-卫视",山西卫视
+#EXTINF:-1 tvg-id="60" tvg-name="山西卫视" tvg-logo="https://test.760515.xyz/logo/山西卫视.png" group-title="中国-卫视",山西卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd
-#EXTINF:-1 tvg-id="56" tvg-name="内蒙古卫视" tvg-logo="https://backup.760515.xyz/logo/内蒙古卫视.png" group-title="中国-卫视",内蒙古卫视
+#EXTINF:-1 tvg-id="56" tvg-name="内蒙古卫视" tvg-logo="https://test.760515.xyz/logo/内蒙古卫视.png" group-title="中国-卫视",内蒙古卫视
 http://107.150.60.122/live/nmgws.m3u8
-#EXTINF:-1 tvg-id="70" tvg-name="陕西卫视" tvg-logo="https://backup.760515.xyz/logo/陕西卫视.png" group-title="中国-卫视",陕西卫视
+#EXTINF:-1 tvg-id="70" tvg-name="陕西卫视" tvg-logo="https://test.760515.xyz/logo/陕西卫视.png" group-title="中国-卫视",陕西卫视
 http://192.151.150.154/live/snwshd.m3u8
-#EXTINF:-1 tvg-id="55" tvg-name="云南卫视" tvg-logo="https://backup.760515.xyz/logo/云南卫视.png" group-title="中国-卫视",云南卫视
+#EXTINF:-1 tvg-id="55" tvg-name="云南卫视" tvg-logo="https://test.760515.xyz/logo/云南卫视.png" group-title="中国-卫视",云南卫视
 http://107.150.60.122/live/ynwshd.m3u8
-#EXTINF:-1 tvg-id="59" tvg-name="宁夏卫视" tvg-logo="https://backup.760515.xyz/logo/宁夏卫视.png" group-title="中国-卫视",宁夏卫视
+#EXTINF:-1 tvg-id="59" tvg-name="宁夏卫视" tvg-logo="https://test.760515.xyz/logo/宁夏卫视.png" group-title="中国-卫视",宁夏卫视
 http://58.56.162.102:4466/newlive/live/hls/43/live.m3u8
-#EXTINF:-1 tvg-id="71" tvg-name="青海卫视" tvg-logo="https://backup.760515.xyz/logo/青海卫视.png" group-title="中国-卫视",青海卫视
+#EXTINF:-1 tvg-id="71" tvg-name="青海卫视" tvg-logo="https://test.760515.xyz/logo/青海卫视.png" group-title="中国-卫视",青海卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708825.m3u8
-#EXTINF:-1 tvg-id="62" tvg-name="新疆卫视" tvg-logo="https://backup.760515.xyz/logo/新疆卫视.png" group-title="中国-卫视",新疆卫视
+#EXTINF:-1 tvg-id="62" tvg-name="新疆卫视" tvg-logo="https://test.760515.xyz/logo/新疆卫视.png" group-title="中国-卫视",新疆卫视
 https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-id="73" tvg-name="三沙卫视" tvg-logo="https://backup.760515.xyz/logo/三沙卫视.png" group-title="中国-卫视",三沙卫视
+#EXTINF:-1 tvg-id="73" tvg-name="三沙卫视" tvg-logo="https://test.760515.xyz/logo/三沙卫视.png" group-title="中国-卫视",三沙卫视
 http://110.40.170.5:8890/diai/live_iptv.php?id=18&token=sfjfd78tfk
-#EXTINF:-1 tvg-id="72" tvg-name="兵团卫视" tvg-logo="https://backup.760515.xyz/logo/兵团卫视.png" group-title="中国-卫视",兵团卫视
+#EXTINF:-1 tvg-id="72" tvg-name="兵团卫视" tvg-logo="https://test.760515.xyz/logo/兵团卫视.png" group-title="中国-卫视",兵团卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btws
-#EXTINF:-1 tvg-id="483" tvg-name="凤凰中文" tvg-logo="https://backup.760515.xyz/logo/凤凰中文.png" group-title="中国-港台",凤凰中文
+#EXTINF:-1 tvg-id="483" tvg-name="凤凰中文" tvg-logo="https://test.760515.xyz/logo/凤凰中文.png" group-title="中国-港台",凤凰中文
 http://120.238.84.45:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="484" tvg-name="凤凰资讯" tvg-logo="https://backup.760515.xyz/logo/凤凰资讯.png" group-title="中国-港台",凤凰资讯
+#EXTINF:-1 tvg-id="484" tvg-name="凤凰资讯" tvg-logo="https://test.760515.xyz/logo/凤凰资讯.png" group-title="中国-港台",凤凰资讯
 http://183.236.161.115:8960/live1171.m3u8
-#EXTINF:-1 tvg-id="485" tvg-name="凤凰香港" tvg-logo="https://backup.760515.xyz/logo/凤凰香港.png" group-title="中国-港台",凤凰香港
+#EXTINF:-1 tvg-id="485" tvg-name="凤凰香港" tvg-logo="https://test.760515.xyz/logo/凤凰香港.png" group-title="中国-港台",凤凰香港
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx
 #EXTINF:-1 tvg-name="TVB无线新闻" group-title="中国-港台",TVB无线新闻
 http://74.91.26.218:82/live/inews.m3u8

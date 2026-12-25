@@ -706,292 +706,6 @@
 		}
 	},
 	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/EBS2.png",
-		"name": "EBS2",
-		"title": "EBS2",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/2I/0000000E07/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMkkvMDAwMDAwMEUwNy8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MDc2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=nWV8uoz2VSmtlTOnXBcZiq6HJgpt5qs0r5dl5W-9T2uEmknzaFyE2meQ620JKtSzguAoB28TAuTcVqWLEWb2Cd-mAcifH9n870bDvXVxTo9Hisu1ZZti3rDI599mrqirvYm9EutErQdx7OmNBVlTMuErglqaHFs58IhQNR0IYJI_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/MBCDrama.png",
-		"name": "MBCDrama",
-		"title": "MBCDrama",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M02/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTA3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=EKrr6DpcufgH7AsIq9GhznuuELH8cJlqwCL5Y2mzqkcMQZ5J30EhJ7aJxbopwUxXURYlMw0-OfJQJnReQgad4XrlpEdvQo1GNb964sXuzIBGnwKQFgCEjIsZtnQN7kIUDlkaj9gUmqqb-sX9PIj0nQgEvwoPhiAaV6cmHGmLPiU_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/MBCEvery1.jpg",
-		"name": "MBCEvery1",
-		"title": "MBCEvery1",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M03/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0wMy8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTA5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=k36nzNYlKXeXtBRcE8xlsmXpR~ggymknNpmnPulI9q0D3rXJsHgOIQaD~~EA0tR4k0Q3P2hlimVhSYVgndz0GrSETUG0XopWwE7-qbX1b5oV-fB0jsEmXhmJk~KXYShFl1AWjkHt-pc64qIVwQXOg8h-72hbpDF7Wcc4tFy9zrg_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/MBCM.png",
-		"name": "MBCM",
-		"title": "MBCM",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M06/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0wNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTEyfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=PcvXK3kQ8I0Xbxe6FVTpaq7shXZV95VZoYg3rdjPWXp3QFWNN5WEcX2MmbkAFN1GNDCKBVdL0N7B6s7q6Gxb3HqxMcub6tIuHetl7qtdRROeOWG6WknPLoiM1H7VtV6M7LCFvHZ~VUwuldh3hWBFLNuxb~F52TjQMAEZp3A4LGo_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/MBCON.png",
-		"name": "MBCON",
-		"title": "MBCON",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M14/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0xNC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTE0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=S3Qezc8gNq3FxRQUK9p9XXWoBE1X8L1dcL-M1z1UONwkBGUoOEoYKFg1QGr4Snd8bQnkxLGB77ghVZ2YibB1hZLCSGnCSP1vgtFzTvnDrM1WtJqtWYS-rVzDWkieRYtqOHuQ9lAMXgVX1HmuU08~akD16wmz1~OkZqb-0mQwJBw_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/Thekpop.jpg",
-		"name": "TheKPop",
-		"title": "TheKPop",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/5L/0000000S14/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNUwvMDAwMDAwMFMxNC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTIxfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=V6lhdDfd9eeyanfy7ZTtc2mQ4g8VIH6Iu6jgLJi~vQlqiq3r9kK1A7VVcAtukrWPzg4Mc0wrNe29IKWhI1H3pKGsvYEBlXllTbN2qLhFGMlO-OZSNDqtekCnzbzR-8XvJPpKMkfaACO1JcclI5uzcPbmFst3POTl1~05mZqrxWg_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/Kstar.png",
-		"name": "K-STAR",
-		"title": "K-STAR",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/40/00000F6301/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNDAvMDAwMDBGNjMwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTI0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=UpWnOHLjBxjmfgxvizEq03diZYyRUJ9mSJk-E4QeZahN3zHcmm~zscPyenfb0P0kgt~RsyP~SHsoZxI378SOv~SVomuZVhDlwQK-vrzfTfvLRzVVHvdNR6x0dlLfX5Mnzn0FgVOeqPSkmYxKpJ7u68O-KMinCJxx0bPCcnAn~~U_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/EBSKids.png",
-		"name": "EBS 키즈",
-		"title": "EBS 키즈",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/2I/0000000E05/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMkkvMDAwMDAwMEUwNS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTMxfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=mIDk5ycwDxJkBzhUI0959oGeudMSPY9urzcqJzUw47SsDQ-sUhaQ5kagjKEDjXTi~oxkm10Uj6WDiD3RlbReOTYonUnML4nmcMRyjyvFFvIrMhCm8lnQZ-YodcNUlVQcPssrygPTpa-flAujz~V1tjAriIjq0hQzVqTA4ijMpbg_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/Anione.png",
-		"name": "ANIONE",
-		"title": "ANIONE",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/6F/00000C4402/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNkYvMDAwMDBDNDQwMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTMzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=Mpvmhns59SzAIZbkua9Pw1nZq1Rvwj-hyykMFY-2Zh9B23qaOer9zmcIMdQVV0-qFUrQ4MtyuEbYMGijx32FRuoBECeg8t97c8cCwae1yKVqwabn9RUork3u3R3gUfTy8BwerlkvHqTzHKjxSXbSA9tCjLyjpjhf3Hk08MkpN~o_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/bravokids.png",
-		"name": "브라보키즈",
-		"title": "브라보키즈",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/11/00000C6802/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMTEvMDAwMDBDNjgwMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTM2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=OtACkzDpKElRtKCOb7lVJk1sYs3aDeSY8oHQFDaqIr3wHFwUjVqA9gYH4Me1ukxeQycvDYOxO3SoPAuYhiveIhBPhDuZ49jVLw0J7dchayv2iM6Xje8fP825c6u4nB9~YkT7KNZFrSMfTXhK-A5e9FyIQjWSyfgEc1GLj7XNPF8_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/CARTOONITO.png",
-		"name": "CARTOONITO",
-		"title": "CARTOONITO",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/HL/00000J2801/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvSEwvMDAwMDBKMjgwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTM4fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=XDOobHCs~~lheXDvMHfZL8LOJFO8C4-9sdQ6sdMqR8QMyB6s0n~Ra6ZMkHsZwdKzhY7QLT4sPj2M-Wax28j42YTMqcxPTE3GjbVY-W8V6tfB8f9C-PYY~ZXpmSevU7blQxr0NERer8EhbAQv5kBY5bACPGkDIJP2IVMgVFWXZfM_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/SBSBiz.png",
-		"name": "SBSBiz",
-		"title": "SBSBiz",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/5L/0000000S06/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNUwvMDAwMDAwMFMwNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTQwfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=cqszaJEjJ7CXVNvm1l7PEFItjET6ik4UKfLjZ--pU-LMITvf3oRaJqyM-pCXR9Xo4VpRg~0SeSmttkMlkfb6VPlTSxdv19eoK1JN9iLrqJvZXYZkKwp0i26w4TRrsyv3LJtIQBBVu1w27bQ1XtwWNdDw3~1HZvM7JMTAXS-0c4U_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%EB%A7%A4%EC%9D%BC%EA%B2%BD%EC%A0%9CTV.png",
-		"name": "매일경제TV",
-		"title": "매일경제TV",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/61/00000F2001/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjEvMDAwMDBGMjAwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTQzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=XSzbNB6SU-7LyZHmjttR22~KmSwmkiryaykvmZcJoFSyscaAab74-ZM6xvWwtKDe~ElaMQ1n7JC0uhv0C0R51-WcEfjUGk3Sbqq-kVDCCffG3F~mCDOQZuFc2qtR1QYspLIdFAf9Wr24nknNVsrqyaXzWwVjRIOYLaW7u9ugXFg_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9CTV.png",
-		"name": "한국경제TV",
-		"title": "한국경제TV",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/33/00000F2101/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMzMvMDAwMDBGMjEwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTQ1fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=ZcFpWbuP3VGjWzdACT~SyZIl1VBVhpv-CHHUyc6ElTR9O1GeKfKIc5cfyAK3bZyLGMKFydG0uOqAh14DRZeyw-w-XHkogn1PwifHvYdDjeOOdlyObj-lzrZPfUia11CsQRj~5uL3afgG5ZnDJ42uZWiUAZZtYzwpkTKQvmr3Njk_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%EB%A8%B8%EB%8B%88%ED%88%AC%EB%8D%B0%EC%9D%B4%EB%B0%A9%EC%86%A1.jpg",
-		"name": "머니투데이방송",
-		"title": "머니투데이방송",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/6F/00000C4401/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNkYvMDAwMDBDNDQwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTQ3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=lNvaOZgRNxDJY942aW9KZiN6hbqf7Vgagos3ViVlfBZLHBhr2NJ1OUeP~ZO7-YJ4QUiBtgy93Ate2z5m7xJV1OlRAB6SzjbXudKUeopVanMCtZnIkj11ToCeeOFvMQy6LIlOb6lGPmAlJHy4Tcn~HE2A0hSiCdf8Su82N6jCJAM_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%ED%98%84%EB%8C%80%ED%99%88%EC%87%BC%ED%95%91.png",
-		"name": "현대홈쇼핑",
-		"title": "현대홈쇼핑",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/64/00000C4101/SDR_AVC-HD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjQvMDAwMDBDNDEwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTUwfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=iFAM-2DC~s5DCuAENzQnLg3aXHaKC1VL2G9B5M7NqKj9iypdkPx0C78kv3UCjmhJaS-GPXcNu9O~NX~PQvNlGjQqtgeJkN0fmwF6mHU1GQwBM9YsRx-uKgo0IV84CEK9yN9SrbVM~xyfbuu7o7t1RGCx8BxA4VNE3gTNRDCHM1I_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%EB%A1%AF%EB%8D%B0%ED%99%88%EC%87%BC%ED%95%91.png",
-		"name": "롯데홈쇼핑",
-		"title": "롯데홈쇼핑",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/66/00000C5601/SDR_AVC-HD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjYvMDAwMDBDNTYwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTUyfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=B-u80ZUJta1~Te~37Gbu8Lg7JyC-~o9xJJY7lx4zOnvrRFeHmzevT5UROAk6aeMZi6TM1FmhIdGfKmk4tUmqSmfik5Y7ipp3omdxGxrPO6Irbq3wPZftGVT9BB1fvFImu8LCO8h9IFSeOz0CxO0s8JOth19uA9nPXMpapyfMMzo_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/GS%20SHOP.png",
-		"name": "GS SHOP",
-		"title": "GS SHOP",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/63/00000C4201/SDR_AVC-HD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjMvMDAwMDBDNDIwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTU1fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=USXpPr2bHN3toAJeADd~l73wOTD4qj4yMDTCfrXSIqIGBQq~tG5T2kcsDAmjjZqALvr9jbQmFYKSLFaywf9EAV7ruKKgTOGwzoiv5fhp6o7a1aZsrdhZa9N1qJ2IlLbleIcRGEUYVhj0g1eC1qKxVobiLYbIhp67Hc7C1xvL0GU_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/NS%ED%99%88%EC%87%BC%ED%95%91.png",
-		"name": "NS홈쇼핑",
-		"title": "NS홈쇼핑",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/65/00000C8301/SDR_AVC-FHD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjUvMDAwMDBDODMwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTU3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=ROpzzBopROi0O5uR6oq7-PzxRw-rYXq5mByG7FspEIzcHZdU0KSQRS3p0IkafBrQWOk2z4mecheb1rXBshVSHiKhkVerjT6rokZVgvJ5opZrQAcuF8dmLVRefXxkFsUOhRvHt15vIovWkAtg9c6qviQIWhzh3hxq8D2RdGhrRKs_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/1%EB%B0%95%202%EC%9D%BC.png",
-		"name": "1박 2일",
-		"title": "1박 2일",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/4Y/0000000K15/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNFkvMDAwMDAwMEsxNS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTYyfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=JsqUdWNgliGwc6NLZxndh~Aq65e5auJdkgzKpSs5mRLN665tyRF9-dwcIg-zp1Nz0YBnifOEGlEQnoTN5qQCc3vAva0B3KIiNk9CHU75qfmYddcTTOobxOriWpRKVMDbvR886GHP14tK6SK9nvrKOaYb4z5w3CUZotzwtsIKXNU_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%EB%9D%BC%EB%94%94%EC%98%A4%EC%8A%A4%ED%83%80.png",
-		"name": "라디오스타",
-		"title": "라디오스타",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M12/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0xMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTY0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=hNY2HLNH4~4tWkTJPVQKri9QOooKoI~~uFM4TeXRiZNIoNSDq7KXVS4h2ox7GkRRTl7DkKScWWDKNG--z76gYVnN9I2Cz5rJrNGKeB0bjaTWhm6aVe2NPQweBPrFZgr96Of2reC82dUPzVeJ4o5R5Jll1qMPGaXkIzUTMGzH8Uk_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
-		"group": "한국-생방송",
-		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%EB%82%98%20%ED%98%BC%EC%9E%90%20%EC%82%B0%EB%8B%A4.png",
-		"name": "나 혼자 산다",
-		"title": "나 혼자 산다",
-		"uris": [
-			"https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000PM2/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36",
-			"cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwMFBNMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjE0MTY2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=qtJ4m9YSx-y77s9HNHJuFlTDgMfbanHLxcyyvE~iZ6NS2PnD~I-nRhi4Z3mQe6cWcy0DkBOmQohv0kilwU-CETibXg-rO6yY~JGyRThXR3OZK-rD370rwOzKRCuyxczacgGHhsiuUV6O5b6FN5U9vDOElSMY3uKFDqosxDIxY5g_; Key-Pair-Id=pub_wavve.skcdn.net"
-		}
-	},
-	{
 		"group": "생방송-테스트",
 		"logo": "https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/JTBC.png",
 		"name": "JTBC-테스트",
@@ -2793,6 +2507,18 @@
 	},
 	{
 		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52439.jpg",
+		"name": "버추얼 토크쇼 V+ 음악중심 제2회 26/12/25",
+		"title": "버추얼 토크쇼 V+ 음악중심 제2회 26/12/25",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/버추얼 토크쇼 V+ 음악중심_제2회 26_12_25.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/42092.jpg",
 		"name": "구해줘! 홈즈 제385회 26/12/25",
 		"title": "구해줘! 홈즈 제385회 26/12/25",
@@ -3885,18 +3611,6 @@
 	},
 	{
 		"group": "예능(다시보기)",
-		"logo": "https://www.kdrama.pw/img/videos/200x285/52439.jpg",
-		"name": "버추얼 토크쇼 V+ 음악중심 제1회 26/12/18",
-		"title": "버추얼 토크쇼 V+ 음악중심 제1회 26/12/18",
-		"uris": [
-			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/버추얼 토크쇼 V+ 음악중심_제1회 26_12_18.m3u8"
-		],
-		"headers": {
-			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-		}
-	},
-	{
-		"group": "예능(다시보기)",
 		"logo": "https://www.kdrama.pw/img/videos/200x285/51486.jpg",
 		"name": "더 시즌즈-성시경의 고막남친 제36회 26/12/19",
 		"title": "더 시즌즈-성시경의 고막남친 제36회 26/12/19",
@@ -3986,6 +3700,18 @@
 		"title": "THE 맛있는 녀석들 제127회 26/12/18",
 		"uris": [
 			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/THE 맛있는 녀석들_제127회 26_12_18.m3u8"
+		],
+		"headers": {
+			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
+		}
+	},
+	{
+		"group": "예능(다시보기)",
+		"logo": "https://www.kdrama.pw/img/videos/200x285/52439.jpg",
+		"name": "버추얼 토크쇼 V+ 음악중심 제1회 26/12/18",
+		"title": "버추얼 토크쇼 V+ 음악중심 제1회 26/12/18",
+		"uris": [
+			"https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/버추얼 토크쇼 V+ 음악중심_제1회 26_12_18.m3u8"
 		],
 		"headers": {
 			"user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"

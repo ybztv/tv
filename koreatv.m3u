@@ -30,11 +30,11 @@ https://tvlive.sbs.co.kr/sbskpop/sbskpop1.stream/playlist.m3u8?token=eyJ0eXAiOiJ
 #EXTINF:-1 tvg-name="SBS골프" tvg-logo="https://test.760515.xyz/logo/SBS골프.png" group-title="한국-지상파",SBS골프
 https://tvlive.sbs.co.kr/sbsgolf/sbsgolf1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgzNTQ4MjcsInBhdGgiOiIvc2JzZ29sZjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiIzMjRkYTliZS00OWEwLTRmNzktYjMxMS1lNjQ4MDBjYmVmYWYiLCJpYXQiOjE3OTgzNDc2Mjd9.lnlLltRDHH5lEOWb0TxuLUH6RqD6a_4fTZ15Ira-TUI
 #EXTINF:-1 tvg-id="815006.naver" tvg-name="SBS Golf2" tvg-logo="https://test.760515.xyz/logo/SBS Golf2.png" group-title="한국-지상파",SBS Golf2
-https://tvlive.sbs.co.kr/sbsgolf2/sbsgolf21.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgzNTQ4MzEsInBhdGgiOiIvc2JzZ29sZjIxLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiMDljZWRiNTctNmMwMy00OWM4LWE0YWQtNjM2MDVlNWFhYWFjIiwiaWF0IjoxNzk4MzQ3NjMxfQ.Z-w_fYvPvV3j10sb6zOV-tudDGirNnleXDeZBUEG5Zk
+https://tvlive.sbs.co.kr/sbsgolf2/sbsgolf21.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgzNjkyMzYsInBhdGgiOiIvc2JzZ29sZjIxLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiYTMxNDdjODUtZGJkNS00YjM3LWE3YTYtMTMzMGMyOWMwZjljIiwiaWF0IjoxNzk4MzYyMDM2fQ.25uzuNj46LVwPqOcUp17p-I5Jup4LzJmA2GL8P_OFnI
 #EXTINF:-1 tvg-name="SBS스포츠" tvg-logo="https://test.760515.xyz/logo/SBS스포츠.png" group-title="한국-지상파",SBS스포츠
 https://tvlive.sbs.co.kr/sbsespn/sbsespn1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNTA0NTgsInBhdGgiOiIvc2JzZXNwbjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJkMjMzNTVhZS0zZWMxLTRhZGQtOGQ0OS00ZGVjMjkwMzA4MzIiLCJpYXQiOjE3OTgyNDMyNTh9.X0PXagTa5kv_HkNG8q_yKFqi3hFYyFKIi9bpqrd2e3U
 #EXTINF:-1 tvg-id="814910.naver" tvg-name="SBS Biz" tvg-logo="https://test.760515.xyz/logo/SBS Biz.png" group-title="한국-지상파",SBS Biz
-https://tvlive.sbs.co.kr/sbscnbc/sbscnbc1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgzNTQ4MTAsInBhdGgiOiIvc2JzY25iYzEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiIyMWQ5Nzc2OC05ZWI0LTQxMzQtOTJiNS1jMjIxMTU2NzI0MmIiLCJpYXQiOjE3OTgzNDc2MTB9._zL3G1noT7J6c3VbfJT6I6JB1U7hO9pSJ6-yoDFbA8E
+https://tvlive.sbs.co.kr/sbscnbc/sbscnbc1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgzNjkyMTMsInBhdGgiOiIvc2JzY25iYzEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJkZTg4ZTM0OC04MzcxLTQxYTMtYjYxYy0wZGVjNmIzMTU2MDUiLCJpYXQiOjE3OTgzNjIwMTN9.CNCsJ14Gdfop3dUzUHTX6PLfGKbqQI74pRGMAuXDr_s
 #EXTINF:-1 tvg-id="814588.naver" tvg-name="MBC" tvg-logo="https://test.760515.xyz/logo/MBC.png" group-title="한국-지상파",MBC
 https://backup.760515.xyz/playlist/MBC-playlist.m3u8
 #EXTINF:-1 tvg-id="814768.naver" tvg-name="MBC드라마넷" tvg-logo="https://test.760515.xyz/logo/MBC드라마넷.png" group-title="한국-지상파",MBC드라마넷

@@ -328,28 +328,28 @@
 		"logo": "https://test.760515.xyz/logo/SBS.png",
 		"name": "SBS",
 		"title": "SBS",
-		"uris": ["https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNjEyMDIsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjE4MGMxNDA4LWI2ZmQtNGNlOC1iZTljLTA3ZTU2NjM0ZWQ0MSIsImlhdCI6MTc5ODI1NDAwMn0.vKtAJFcxWa6bourG0kKvVYKb6GUcrJ2fIZ3UUzqoVeQ"]
+		"uris": ["https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgzNTQ4MDIsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjNhNWQxMjQ5LTJiZGItNDQxYi1hZjBkLWY3YzBkNWQ2NDg5NiIsImlhdCI6MTc5ODM0NzYwMn0.YA2soUuSStqxuJOd3p2Ik_kuZFR5QV0-fLZ52muI4h8"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://test.760515.xyz/logo/SBS플러스.png",
 		"name": "SBS플러스",
 		"title": "SBS플러스",
-		"uris": ["https://tvlive.sbs.co.kr/sbspluspc/sbsplus1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNjEyMDUsInBhdGgiOiIvc2JzcGx1czEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJhMzkyMTc4NC03ZDI3LTQxZjctYmYwNC05MjM3ZTM1YjFiNGEiLCJpYXQiOjE3OTgyNTQwMDV9.jLV_ocSbqwuKzyw1zRtte9tUI4knrEECqXeW2vMIe9A"]
+		"uris": ["https://tvlive.sbs.co.kr/sbspluspc/sbsplus1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgzNTQ4MDYsInBhdGgiOiIvc2JzcGx1czEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI2MDg3ZTExYy0zODBlLTRjZDktYjE0Mi1kMmVjYmVmOGNiMGIiLCJpYXQiOjE3OTgzNDc2MDZ9.a8Cz_mrHsC1mVooMx662BWvxsCkf26foN5DSd3cxIaI"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://test.760515.xyz/logo/SBS퍼니.png",
 		"name": "SBS퍼니",
 		"title": "SBS퍼니",
-		"uris": ["https://tvlive.sbs.co.kr/sbsetvpc/sbsetv1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNjEyMTIsInBhdGgiOiIvc2JzZXR2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjAwZmM2YWQyLTg5MGEtNGMwZi05ZTJkLWMyMGU3YWQyYzQ2YSIsImlhdCI6MTc5ODI1NDAxMn0.4zhBOZEUM5AIVt1CnL_xeKgWSStr4G7S1LeUdH_M51Q"]
+		"uris": ["https://tvlive.sbs.co.kr/sbsetvpc/sbsetv1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgzNTQ4MTQsInBhdGgiOiIvc2JzZXR2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImU4OTU0ZGNlLTQxNmMtNDMyMS1iMjQwLWU2ZGE3YWMyMzhmNCIsImlhdCI6MTc5ODM0NzYxNH0.lvxeFkM3kx_LkoxIRe4AUTAsd70emplmVf41i7Wf4u8"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://test.760515.xyz/logo/SBS LIFE.png",
 		"name": "SBS LIFE",
 		"title": "SBS LIFE",
-		"uris": ["https://tvlive.sbs.co.kr/sbsfil/sbsfil1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNjEyMTUsInBhdGgiOiIvc2JzZmlsMS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjYyMzM5ZjE4LTVhZDItNDYzZS05YzU4LTJkNjIzMmQxMjM2YSIsImlhdCI6MTc5ODI1NDAxNX0.a9yNO3aqBGq5vnF3sm3di_HMhnPAd9tsr30uUnKZprA"]
+		"uris": ["https://tvlive.sbs.co.kr/sbsfil/sbsfil1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgzNTQ4MTksInBhdGgiOiIvc2JzZmlsMS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImM1ZmM2ODFkLWVjOTQtNDkxNS1hNTA0LTg5NDNjN2E2ZmQ1NiIsImlhdCI6MTc5ODM0NzYxOX0.wFL0FC6APnHSu7y8gEO8Zx2SAmH8A8f1Z9_BW3MxTQY"]
 	},
 	{
 		"group": "한국-지상파",
@@ -363,14 +363,14 @@
 		"logo": "https://test.760515.xyz/logo/SBS골프.png",
 		"name": "SBS골프",
 		"title": "SBS골프",
-		"uris": ["https://tvlive.sbs.co.kr/sbsgolf/sbsgolf1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNjEyMjIsInBhdGgiOiIvc2JzZ29sZjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI3YTE0NzBhNC1mMjVjLTRmNDUtOTI2Mi1iYWU3OTFjNGQzMGQiLCJpYXQiOjE3OTgyNTQwMjJ9.HmElemjzBA8J6ZXhMjBl4poK-rsRSiKv1lydsiDMEUA"]
+		"uris": ["https://tvlive.sbs.co.kr/sbsgolf/sbsgolf1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgzNTQ4MjcsInBhdGgiOiIvc2JzZ29sZjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiIzMjRkYTliZS00OWEwLTRmNzktYjMxMS1lNjQ4MDBjYmVmYWYiLCJpYXQiOjE3OTgzNDc2Mjd9.lnlLltRDHH5lEOWb0TxuLUH6RqD6a_4fTZ15Ira-TUI"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://test.760515.xyz/logo/SBS Golf2.png",
 		"name": "SBS Golf2",
 		"title": "SBS Golf2",
-		"uris": ["https://tvlive.sbs.co.kr/sbsgolf2/sbsgolf21.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNjEyMjYsInBhdGgiOiIvc2JzZ29sZjIxLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiNGE5MzAzZTctMjhlNi00NjkwLTljNDAtMDY0YjQwMmE5YzY4IiwiaWF0IjoxNzk4MjU0MDI2fQ.B6yPndzvT-sBDCX7xufh8xSON2Hkeg7UUJju-y4O2xA"]
+		"uris": ["https://tvlive.sbs.co.kr/sbsgolf2/sbsgolf21.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgzNTQ4MzEsInBhdGgiOiIvc2JzZ29sZjIxLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiMDljZWRiNTctNmMwMy00OWM4LWE0YWQtNjM2MDVlNWFhYWFjIiwiaWF0IjoxNzk4MzQ3NjMxfQ.Z-w_fYvPvV3j10sb6zOV-tudDGirNnleXDeZBUEG5Zk"]
 	},
 	{
 		"group": "한국-지상파",
@@ -384,7 +384,7 @@
 		"logo": "https://test.760515.xyz/logo/SBS Biz.png",
 		"name": "SBS Biz",
 		"title": "SBS Biz",
-		"uris": ["https://tvlive.sbs.co.kr/sbscnbc/sbscnbc1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNjEyMDksInBhdGgiOiIvc2JzY25iYzEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJjZGZkN2IyZS05YTA5LTQxM2YtYWJkZC0wMjY1ZTEyYTNlZjIiLCJpYXQiOjE3OTgyNTQwMDl9.O_WQcE5LZe6VoL3nuyX8TDi-MXShnna4gHTSwpeRn3A"]
+		"uris": ["https://tvlive.sbs.co.kr/sbscnbc/sbscnbc1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgzNTQ4MTAsInBhdGgiOiIvc2JzY25iYzEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiIyMWQ5Nzc2OC05ZWI0LTQxMzQtOTJiNS1jMjIxMTU2NzI0MmIiLCJpYXQiOjE3OTgzNDc2MTB9._zL3G1noT7J6c3VbfJT6I6JB1U7hO9pSJ6-yoDFbA8E"]
 	},
 	{
 		"group": "한국-지상파",
@@ -573,7 +573,7 @@
 		"logo": "https://test.760515.xyz/logo/CCTV-5 体育.png",
 		"name": "CCTV5",
 		"title": "CCTV-5 体育",
-		"uris": ["http://107.150.60.122/live/cctv5hd.m3u8"]
+		"uris": ["http://gmxw.7766.org:808/hls/93/index.m3u8"]
 	},
 	{
 		"group": "中国-央视",
@@ -601,7 +601,7 @@
 		"logo": "https://test.760515.xyz/logo/CCTV-8 电视剧.png",
 		"name": "CCTV8",
 		"title": "CCTV-8 电视剧",
-		"uris": ["http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k"]
+		"uris": ["http://gmxw.7766.org:808/hls/96/index.m3u8"]
 	},
 	{
 		"group": "中国-央视",
@@ -650,14 +650,14 @@
 		"logo": "https://test.760515.xyz/logo/CCTV-15 音乐.png",
 		"name": "CCTV15",
 		"title": "CCTV-15 音乐",
-		"uris": ["http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd"]
+		"uris": ["http://gmxw.7766.org:808/hls/102/index.m3u8"]
 	},
 	{
 		"group": "中国-央视",
 		"logo": "https://test.760515.xyz/logo/CCTV-16 奥林匹克.png",
 		"name": "CCTV16",
 		"title": "CCTV-16 奥林匹克",
-		"uris": ["http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009"]
+		"uris": ["http://gmxw.7766.org:808/hls/169/index.m3u8"]
 	},
 	{
 		"group": "中国-央视",
@@ -685,7 +685,7 @@
 		"logo": "",
 		"name": "CCTV风云足球",
 		"title": "CCTV风云足球",
-		"uris": ["http://173.208.212.130:8181/1080p/fyzq.m3u8"]
+		"uris": ["http://dassby.qqff.top:99/live/%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83/index.m3u8"]
 	},
 	{
 		"group": "中国-央视",
@@ -706,42 +706,42 @@
 		"logo": "",
 		"name": "CCTV风云剧场",
 		"title": "CCTV风云剧场",
-		"uris": ["http://206.187.210.30/sf/yt.php?l=0&type=play&id=fyjc"]
+		"uris": ["http://221.7.49.226:50085/tsfile/live/0017_7.m3u8?key=txiptv&playlive=1&authid=0"]
 	},
 	{
 		"group": "中国-央视",
 		"logo": "",
 		"name": "CCTV第一剧场",
 		"title": "CCTV第一剧场",
-		"uris": ["http://47.97.252.137:8088/daili/dyjc.m3u8?line=0"]
+		"uris": ["http://dassby.qqff.top:99/live/%E7%AC%AC%E4%B8%80%E5%89%A7%E5%9C%BA/index.m3u8"]
 	},
 	{
 		"group": "中国-央视",
 		"logo": "",
 		"name": "CCTV怀旧剧场",
 		"title": "CCTV怀旧剧场",
-		"uris": ["http://107.150.60.122/live/hjjc.m3u8"]
+		"uris": ["http://120.238.84.45:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0"]
 	},
 	{
 		"group": "中国-央视",
 		"logo": "",
 		"name": "CCTV世界地理",
 		"title": "CCTV世界地理",
-		"uris": ["http://192.151.150.154/live/sjdl.m3u8"]
+		"uris": ["http://120.76.248.139/live/bfgd/4200000177.m3u8"]
 	},
 	{
 		"group": "中国-央视",
 		"logo": "",
 		"name": "CCTV女性时尚",
 		"title": "CCTV女性时尚",
-		"uris": ["http://47.97.252.137:8088/daili/nxss.m3u8?line=0"]
+		"uris": ["http://dassby.qqff.top:99/live/%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A/index.m3u8"]
 	},
 	{
 		"group": "中国-央视",
 		"logo": "",
 		"name": "CCTV风云音乐",
 		"title": "CCTV风云音乐",
-		"uris": ["http://173.208.212.130:8181/1080p/fyyy.m3u8"]
+		"uris": ["http://221.7.49.226:50085/tsfile/live/0017_8.m3u8?key=txiptv&playlive=1&authid=0"]
 	},
 	{
 		"group": "中国-央视",
@@ -755,7 +755,7 @@
 		"logo": "",
 		"name": "CCTV兵器科技",
 		"title": "CCTV兵器科技",
-		"uris": ["http://107.150.60.122/live/gfjs.m3u8"]
+		"uris": ["http://120.238.84.45:9901/tsfile/live/1096_1.m3u8?key=txiptv&playlive=1&authid=0"]
 	},
 	{
 		"group": "中国-央视",
@@ -769,7 +769,7 @@
 		"logo": "",
 		"name": "CCTV电视指南",
 		"title": "CCTV电视指南",
-		"uris": ["http://47.97.252.137:8088/daili/dszn.m3u8?line=0"]
+		"uris": ["http://120.76.248.139/live/bfgd/4200000164.m3u8"]
 	},
 	{
 		"group": "中国-央视",
@@ -783,7 +783,7 @@
 		"logo": "",
 		"name": "CGTN纪录",
 		"title": "CGTN纪录",
-		"uris": ["https://0472.org/hls/cgtn.m3u8"]
+		"uris": ["https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8"]
 	},
 	{
 		"group": "中国-央视",
@@ -846,7 +846,7 @@
 		"logo": "https://test.760515.xyz/logo/浙江卫视.png",
 		"name": "浙江卫视",
 		"title": "浙江卫视",
-		"uris": ["http://107.150.60.122/live/zjws4k.m3u8"]
+		"uris": ["http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8"]
 	},
 	{
 		"group": "中国-卫视",
@@ -874,7 +874,7 @@
 		"logo": "https://test.760515.xyz/logo/深圳卫视.png",
 		"name": "深圳卫视",
 		"title": "深圳卫视",
-		"uris": ["http://192.151.150.154/live/szwshd.m3u8"]
+		"uris": ["http://gmxw.7766.org:808/hls/45/index.m3u8"]
 	},
 	{
 		"group": "中国-卫视",
@@ -888,7 +888,7 @@
 		"logo": "https://test.760515.xyz/logo/黑龙江卫视.png",
 		"name": "黑龙江卫视",
 		"title": "黑龙江卫视",
-		"uris": ["http://110.40.170.5:8890/diai/live_iptv.php?id=39&token=sfjfd78tfk"]
+		"uris": ["http://36.110.54.118:866/hls/25/index.m3u8"]
 	},
 	{
 		"group": "中国-卫视",
@@ -909,7 +909,7 @@
 		"logo": "https://test.760515.xyz/logo/安徽卫视.png",
 		"name": "安徽卫视",
 		"title": "安徽卫视",
-		"uris": ["http://192.151.150.154/live/ahwshd.m3u8"]
+		"uris": ["http://gmxw.7766.org:808/hls/40/index.m3u8"]
 	},
 	{
 		"group": "中国-卫视",
@@ -944,7 +944,7 @@
 		"logo": "https://test.760515.xyz/logo/江西卫视.png",
 		"name": "江西卫视",
 		"title": "江西卫视",
-		"uris": ["http://107.150.60.122/live/jxwshd.m3u8"]
+		"uris": ["http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0"]
 	},
 	{
 		"group": "中国-卫视",
@@ -1000,14 +1000,14 @@
 		"logo": "https://test.760515.xyz/logo/山西卫视.png",
 		"name": "山西卫视",
 		"title": "山西卫视",
-		"uris": ["http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd"]
+		"uris": ["https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671ed43f16&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk"]
 	},
 	{
 		"group": "中国-卫视",
 		"logo": "https://test.760515.xyz/logo/内蒙古卫视.png",
 		"name": "内蒙古卫视",
 		"title": "内蒙古卫视",
-		"uris": ["http://107.150.60.122/live/nmgws.m3u8"]
+		"uris": ["http://8.138.7.223/so/tool/live/20261201111421_00011.m3u8"]
 	},
 	{
 		"group": "中国-卫视",
@@ -1028,7 +1028,7 @@
 		"logo": "https://test.760515.xyz/logo/宁夏卫视.png",
 		"name": "宁夏卫视",
 		"title": "宁夏卫视",
-		"uris": ["http://58.56.162.102:4466/newlive/live/hls/43/live.m3u8"]
+		"uris": ["https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk"]
 	},
 	{
 		"group": "中国-卫视",
@@ -1049,7 +1049,7 @@
 		"logo": "https://test.760515.xyz/logo/三沙卫视.png",
 		"name": "三沙卫视",
 		"title": "三沙卫视",
-		"uris": ["http://110.40.170.5:8890/diai/live_iptv.php?id=18&token=sfjfd78tfk"]
+		"uris": ["http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8"]
 	},
 	{
 		"group": "中国-卫视",
@@ -1098,7 +1098,7 @@
 		"logo": "",
 		"name": "TVB明珠",
 		"title": "TVB明珠",
-		"uris": ["http://8.218.84.3:8885/live/NlAhgdR475_p9pHeKE1G1rILoVl18Qqe36jUsiWqY5S26LQzNA-82o0LSiNo13OG6N_9Sxh8KQOfU_hyixKd9p3RIjy9Vegh_fQh33K2M2NZraQQ1HZdgnhMv-nAGJ-d4MbxOxzqnvZPnAic8L4i1ZYyIUsjL0Mb_JYCTfOEeYG4a4ZmNxH1PapVrrrSAMArc5rJg-WYPBvhMY1MKjlc6-X5SNSqoDF5Tup-0St4sKsbOeHdQlunrOCJHDiDSYN2nf8xW_Lta052t6RMBoKETw.m3u8?u=1757123819"]
+		"uris": ["http://116.77.33.98:44330/tsfile/live/1009_1.m3u8?key=txiptv&playlive=0&authid=0"]
 	},
 	{
 		"group": "中国-港台",
